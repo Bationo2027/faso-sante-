@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08783e">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="description" content="Faso Santé : comprendre sa santé et trouver une structure sanitaire au Burkina Faso.">
+<title>Faso Santé — La santé pour tous</title>
+<style>
+:root{--g:#08783e;--gd:#075b32;--r:#d9272e;--y:#f2c51b;--ink:#17251d;--muted:#64736a;--bg:#f5f8f5;--line:#e1e9e2;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(135deg,var(--gd),var(--g));color:#fff;padding:20px 17px 27px;border-bottom:5px solid var(--y)}
+.wrap{max-width:900px;margin:auto}.brand{display:flex;align-items:center;gap:11px}.logo{width:53px;height:53px;flex:none}
+.brand h1{font-size:23px;line-height:1.1;margin:0}.tag{font-size:12px;color:#e2f1e7;margin-top:4px}.free{margin-left:auto;border:1px solid #ffffff80;border-radius:20px;padding:7px 10px;font-size:11px;white-space:nowrap}
+.hero{margin-top:27px}.hero h2{font-size:clamp(26px,6vw,37px);line-height:1.1;margin:0 0 10px}.hero p{margin:0;color:#e5f2e9;line-height:1.55;font-size:15px}
+main{max-width:900px;margin:auto;padding:18px 15px 100px}
+.search{display:flex;gap:8px;margin-bottom:20px}.search input{min-width:0;flex:1;border:1px solid var(--line);border-radius:13px;background:white;padding:14px;font:inherit;font-size:15px}
+button{font:inherit;cursor:pointer}.search button,.primary{border:0;border-radius:12px;background:var(--g);color:white;padding:12px 15px;font-weight:700}
+.heading{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:22px 0 12px}.heading h3{font-size:18px;margin:0}.muted{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile{border:1px solid var(--line);background:white;border-radius:16px;padding:15px;text-align:left;min-height:130px;box-shadow:0 2px 8px #163c1d08}.tile:active{transform:scale(.985)}.emoji{font-size:25px;display:block;margin-bottom:8px}.tile strong{font-size:14px;display:block;margin-bottom:5px}.tile small{font-size:12px;color:var(--muted);line-height:1.4;display:block}
+.banner{margin-top:17px;border:1px solid #d4e8d9;background:#e8f3eb;border-radius:15px;padding:15px}.banner strong{display:block;margin-bottom:5px}.banner p{margin:0;color:#52645a;font-size:13px;line-height:1.5}
+.panel{display:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:16px}.panel.active{display:block}.panel h3{margin:0 0 8px;font-size:19px}.panel p{font-size:14px;color:var(--muted);line-height:1.55}.panel ul{padding-left:20px;color:#405047;font-size:14px;line-height:1.8}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.chip{border:1px solid var(--line);background:#f8fbf8;border-radius:20px;padding:7px 10px;font-size:12px}
+.note{background:#fff8dc;border-left:4px solid var(--y);padding:11px;border-radius:8px;color:#594d20;font-size:12px;line-height:1.5}
+.results{display:none;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin:-8px 0 18px}.results.show{display:block}.result{padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}.result:last-child{border:0}.result button{border:0;background:none;color:var(--g);font-weight:700;padding:0;text-align:left}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#ffffffed;backdrop-filter:blur(10px);border-top:1px solid var(--line);z-index:4}.navin{max-width:900px;margin:auto;display:flex;justify-content:space-around;padding:7px 3px calc(7px + env(safe-area-inset-bottom))}.nav button{background:none;border:0;color:var(--muted);font-size:11px;padding:4px 12px;display:grid;justify-items:center;gap:3px}.nav button b{font-size:19px;font-weight:500}.nav button.active{color:var(--g);font-weight:800}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:20px 0 3px}
+@media(min-width:650px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}header{padding-left:25px;padding-right:25px}main{padding-left:25px;padding-right:25px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 64 64" role="img" aria-label="Emblème Faso Santé">
+      <rect x="1" y="1" width="62" height="62" rx="18" fill="#fff"/>
+      <path d="M32 51C25 44 10 34 10 23c0-9 11-14 19-5l3 4 3-4c8-9 19-4 19 5 0 11-15 21-22 28Z" fill="none" stroke="#d9272e" stroke-width="4"/>
+      <path d="M28 15h8v11h11v8H36v11h-8V34H17v-8h11Z" fill="#08783e"/>
+      <path d="M15 52h34" stroke="#08783e" stroke-width="3" stroke-linecap="round"/>
+      <path d="M28 52h8" stroke="#f2c51b" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+    <div><h1>Faso Santé</h1><div class="tag">Ensemble pour une meilleure santé</div></div>
+    <div class="free">Accès libre · Gratuit</div>
+  </div>
+  <div class="hero"><h2>La santé, mieux comprise.</h2><p>Des informations utiles pour prendre soin de soi et trouver une structure de santé au Burkina Faso.</p></div>
+</div></header>
+<main>
+  <div class="search"><input id="q" type="search" placeholder="Ex. paludisme, stress, glycémie…" aria-label="Rechercher un sujet"><button id="go">Rechercher</button></div>
+  <div id="results" class="results" aria-live="polite"></div>
+  <div class="heading"><h3>Que recherchez-vous ?</h3><span class="muted">Prototype v0.2</span></div>
+  <div class="grid">
+    <button class="tile" data-panel="health"><span class="emoji">📚</span><strong>Bibliothèque santé</strong><small>Maladies, symptômes et informations médicales.</small></button>
+    <button class="tile" data-panel="prevention"><span class="emoji">🛡️</span><strong>Prévention</strong><small>Conseils de santé publique et habitudes protectrices.</small></button>
+    <button class="tile" data-panel="sexual"><span class="emoji">❤️</span><strong>Santé sexuelle</strong><small>Puberté, santé reproductive, consentement et IST.</small></button>
+    <button class="tile" data-panel="mental"><span class="emoji">🧠</span><strong>Santé mentale</strong><small>Stress, sommeil, bien-être et accompagnement.</small></button>
+    <button class="tile" data-panel="exams"><span class="emoji">🔬</span><strong>Examens médicaux</strong><small>Comprendre les analyses et examens prescrits.</small></button>
+    <button class="tile" data-panel="map"><span class="emoji">📍</span><strong>Carte sanitaire</strong><small>Rechercher les établissements de santé.</small></button>
+    <button class="tile" data-panel="faq"><span class="emoji">💬</span><strong>Questions fréquentes</strong><small>Des réponses claires, sans jugement.</small></button>
+    <button class="tile" data-panel="help"><span class="emoji">🤝</span><strong>Trouver de l'aide</strong><small>S'orienter vers une structure adaptée.</small></button>
+  </div>
+
+  <section id="health" class="panel"><h3>📚 Bibliothèque santé</h3><p>Des fiches en français simple, préparées à partir de sources fiables et validées par des professionnels qualifiés.</p><div class="chips"><span class="chip">Paludisme</span><span class="chip">Diabète</span><span class="chip">Hypertension</span><span class="chip">Anémie</span><span class="chip">Infections</span></div><div class="note">Les fiches médicales détaillées seront publiées après vérification des sources et validation professionnelle.</div></section>
+  <section id="prevention" class="panel"><h3>🛡️ Prévention</h3><p>Des informations pratiques adaptées aux réalités du Burkina Faso.</p><ul><li>Hygiène et assainissement</li><li>Vaccination</li><li>Alimentation et nutrition</li><li>Prévention des maladies infectieuses</li></ul></section>
+  <section id="sexual" class="panel"><h3>❤️ Santé sexuelle et reproductive</h3><p>Des informations scientifiques, respectueuses et adaptées aux différents âges.</p><ul><li>Puberté et changements du corps</li><li>Menstruations et santé reproductive</li><li>Prévention des infections sexuellement transmissibles</li><li>Consentement et respect</li><li>Contraception et grossesse</li></ul></section>
+  <section id="mental" class="panel"><h3>🧠 Santé mentale</h3><p>Comprendre le bien-être psychologique et savoir quand demander de l'aide.</p><ul><li>Stress et anxiété</li><li>Sommeil et équilibre de vie</li><li>Dépression et signes nécessitant une consultation</li><li>Où trouver un accompagnement</li></ul></section>
+  <section id="exams" class="panel"><h3>🔬 Examens médicaux</h3><p>Des explications accessibles sur les examens prescrits par les professionnels de santé.</p><div class="chips"><span class="chip">Prise de sang</span><span class="chip">Glycémie</span><span class="chip">ENMG</span><span class="chip">Scanner</span><span class="chip">Échographie</span></div></section>
+  <section id="map" class="panel"><h3>📍 Carte sanitaire</h3><p>Le répertoire pilote couvrira Ouagadougou, Bobo-Dioulasso et Koudougou, avant une extension aux 13 régions.</p><div class="note">Les adresses, coordonnées GPS, contacts et horaires seront vérifiés avant publication. Cette maquette ne contient pas encore de fiches d'établissements réels.</div></section>
+  <section id="faq" class="panel"><h3>💬 Questions fréquentes</h3><p>Des réponses documentées, accessibles sans compte et sans publication publique des questions personnelles.</p><div class="note">La version de démonstration ne collecte aucune question. La future version devra protéger la confidentialité et expliquer les limites de l'anonymat technique.</div></section>
+  <section id="help" class="panel"><h3>🤝 Trouver de l'aide</h3><p>Une orientation vers les structures sanitaires et les services adaptés.</p><div class="note">En cas de danger immédiat ou de symptômes graves, contactez les services d'urgence locaux ou rendez-vous dans la structure de santé la plus proche.</div></section>
+  <div class="banner"><strong>🇧🇫 Pensé pour le Burkina Faso</strong><p>Faso Santé sera conçu pour les connexions limitées, avec des contenus téléchargeables pour consultation hors ligne.</p></div>
+  <footer>Faso Santé · Prototype de travail v0.2 · Contenus médicaux à valider avant publication.</footer>
+</main>
+<nav class="nav" aria-label="Navigation principale"><div class="navin">
+  <button class="active" data-home><b>⌂</b>Accueil</button>
+  <button data-panel="health"><b>▤</b>Santé</button>
+  <button data-panel="map"><b>⌖</b>Carte</button>
+  <button data-panel="help"><b>♡</b>Aide</button>
+</div></nav>
+<script>
+const panels=[...document.querySelectorAll('.panel')],nav=[...document.querySelectorAll('.nav button')];
+function show(id){panels.forEach(p=>p.classList.toggle('active',p.id===id));nav.forEach(b=>b.classList.toggle('active',b.dataset.panel===id||(!id&&b.hasAttribute('data-home'))));if(id)document.getElementById(id)?.scrollIntoView({behavior:'smooth',block:'nearest'});}
+document.querySelectorAll('[data-panel]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.panel)));
+document.querySelector('[data-home]').addEventListener('click',()=>show(null));
+const index=[
+['paludisme','Bibliothèque santé','health'],['diabète','Bibliothèque santé','health'],['hypertension','Bibliothèque santé','health'],['anémie','Bibliothèque santé','health'],
+['prévention','Prévention','prevention'],['vaccination','Prévention','prevention'],['nutrition','Prévention','prevention'],
+['puberté','Santé sexuelle et reproductive','sexual'],['menstruation','Santé sexuelle et reproductive','sexual'],['ist','Santé sexuelle et reproductive','sexual'],['contraception','Santé sexuelle et reproductive','sexual'],['consentement','Santé sexuelle et reproductive','sexual'],
+['stress','Santé mentale','mental'],['anxiété','Santé mentale','mental'],['sommeil','Santé mentale','mental'],['dépression','Santé mentale','mental'],
+['glycémie','Examens médicaux','exams'],['prise de sang','Examens médicaux','exams'],['enmg','Examens médicaux','exams'],['scanner','Examens médicaux','exams'],
+['carte','Carte sanitaire','map'],['hôpital','Carte sanitaire','map'],['csps','Carte sanitaire','map'],['koudougou','Carte sanitaire','map'],['bobo','Carte sanitaire','map'],['ouagadougou','Carte sanitaire','map'],
+['question','Questions fréquentes','faq'],['aide','Trouver de l’aide','help']
+];
+function search(){const q=document.getElementById('q').value.trim().toLocaleLowerCase('fr'),box=document.getElementById('results');box.innerHTML='';if(!q){box.classList.remove('show');return;}
+const found=index.filter(([word])=>word.includes(q)||q.includes(word)).slice(0,6);
+box.classList.add('show');
+if(!found.length){box.innerHTML='<strong>Aucun résultat dans cette maquette.</strong><p class="muted">La recherche sera enrichie avec la bibliothèque médicale complète.</p>';return;}
+box.innerHTML='<strong>Résultats de recherche</strong>'+found.map(([word,label,id])=>`<div class="result"><button type="button" data-open="${id}">${label} — ${word}</button></div>`).join('');
+box.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{show(b.dataset.open);box.classList.remove('show');}));
+}
+document.getElementById('go').addEventListener('click',search);
+document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')search();});
+</script>
+
+<script>
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("Faso Santé : service worker activé."))
+      .catch(err => console.warn("Service worker non activé :", err));
+  });
+}
+</script>
+
+</body></html>

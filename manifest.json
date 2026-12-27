@@ -1,0 +1,19 @@
+{
+  "name": "Faso Santé",
+  "short_name": "Faso Santé",
+  "description": "Informations de santé et orientation sanitaire au Burkina Faso.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f8f5",
+  "theme_color": "#08783e",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

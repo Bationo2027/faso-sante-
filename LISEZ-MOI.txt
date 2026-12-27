@@ -1,0 +1,13 @@
+FASO SANTÉ — PACK PWA PROTOTYPE v0.2
+
+Fichiers :
+- index.html : interface actuelle
+- manifest.json : identité et paramètres d'installation PWA
+- service-worker.js : cache des fichiers essentiels pour consultation hors connexion
+- icon.svg : icône vectorielle
+
+IMPORTANT :
+Une PWA et son service worker nécessitent une origine sécurisée HTTPS (ou localhost pour les tests).
+Ouvrir index.html directement depuis un chemin content:// ou file:// ne permet pas d'activer le service worker.
+Il faut donc héberger ces fichiers ensemble sur un hébergement HTTPS avant de tester l'installation et le mode hors connexion.
+Ce pack est un prototype technique : il ne contient pas encore de base médicale réelle, de backend, de carte réelle ni de synchronisation de contenus médicaux.
