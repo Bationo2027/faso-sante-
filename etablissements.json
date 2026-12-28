@@ -1,0 +1,399 @@
+{
+  "schema_version": "1.0",
+  "project": "Faso Santé",
+  "last_updated": "2026-12-28",
+  "notes": [
+    "Répertoire de travail : ne pas considérer les fiches comme publiables sans validation.",
+    "Les champs inconnus restent null ou vides ; ne jamais inventer une adresse, un téléphone, des coordonnées GPS ou des services.",
+    "Le statut 'partiel' signifie que certaines informations sont sourcées mais que la fiche n'est pas complète.",
+    "Les coordonnées GPS ne doivent être ajoutées qu'après vérification de l'emplacement exact."
+  ],
+  "verification_statuses": {
+    "confirmed": "Information confirmée par une source fiable et récente.",
+    "partial": "Une partie des informations est sourcée ; fiche incomplète.",
+    "to_verify": "Piste issue d'une source ancienne ou insuffisante.",
+    "unverified": "Aucune source suffisante pour confirmer l'information."
+  },
+  "facility_types": [
+    "CHU",
+    "Hôpital",
+    "CMA",
+    "CMU",
+    "CSPS",
+    "Centre médical",
+    "Clinique"
+  ],
+  "facilities": [
+    {
+      "id": "BF-OUA-CHU-YALGADO",
+      "name": "CHU Yalgado Ouédraogo",
+      "type": "CHU",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": null,
+      "address": "Ouagadougou 03 (adresse postale : 03 BP 7022)",
+      "gps": null,
+      "phones": ["25 31 16 55", "25 31 16 56", "25 31 16 57"],
+      "email": "chuyobf@gmail.com",
+      "website": "https://chuyobf.org/contact/",
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Coordonnées téléphoniques et adresse postale publiées sur la page institutionnelle ; adresse physique détaillée et services à compléter.",
+      "sources": [
+        {
+          "title": "CHU Yalgado Ouédraogo - Contact",
+          "url": "https://chuyobf.org/contact/",
+          "source_type": "official",
+          "date_or_period": "consultée lors du recensement de décembre 2026"
+        }
+      ],
+      "last_verified": null
+    },
+    {
+      "id": "BF-OUA-CHU-BOGODOGO",
+      "name": "CHU de Bogodogo",
+      "type": "CHU",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "to_verify",
+      "verification_note": "Établissement identifié ; adresse exacte et numéro général de contact non confirmés. Ne pas utiliser le numéro du laboratoire comme numéro central.",
+      "sources": [
+        {
+          "title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
+          "url": "https://www.assembleenationale.bf/171",
+          "source_type": "institutional",
+          "date_or_period": "15 avril 2025"
+        }
+      ],
+      "last_verified": null
+    },
+    {
+      "id": "BF-OUA-CHU-CDG",
+      "name": "CHU pédiatrique Charles-de-Gaulle",
+      "type": "CHU",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "to_verify",
+      "verification_note": "Établissement identifié ; coordonnées de contact et adresse détaillée à confirmer auprès d'une source institutionnelle.",
+      "sources": [
+        {
+          "title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
+          "url": "https://www.assembleenationale.bf/171",
+          "source_type": "institutional",
+          "date_or_period": "15 avril 2025"
+        }
+      ],
+      "last_verified": null
+    },
+    {
+      "id": "BF-OUA-CHU-TENGANDOGO",
+      "name": "CHU de Tengandogo",
+      "type": "CHU",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "to_verify",
+      "verification_note": "Établissement identifié ; coordonnées et services généraux à vérifier. Une source institutionnelle récente documente notamment son centre de cancérologie, sans suffire à décrire tous les services de l'hôpital.",
+      "sources": [
+        {
+          "title": "Présidence du Faso - Inauguration du centre de cancérologie du CHU Tengandogo",
+          "url": "https://www.presidencedufaso.bf/inauguration-du-centre-de-cancerologie-du-chu-tengandogo/",
+          "source_type": "official",
+          "date_or_period": "16 décembre 2026"
+        }
+      ],
+      "last_verified": null
+    },
+    {
+      "id": "BF-OUA-CMA-PISSY",
+      "name": "CMA de Pissy",
+      "type": "CMA",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Boulmiougou",
+      "sector": null,
+      "address": "Arrondissement 6, localisation précise à confirmer",
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Le statut de CMA et son activité sont confirmés par une source parlementaire récente ; adresse précise, contacts et services à compléter.",
+      "sources": [
+        {
+          "title": "Assemblée nationale - Informations sur le CMA de Pissy",
+          "url": "https://www.an.bf/1007",
+          "source_type": "institutional",
+          "date_or_period": "29 novembre 2026"
+        },
+        {
+          "title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
+          "url": "https://www.assembleenationale.bf/171",
+          "source_type": "institutional",
+          "date_or_period": "15 avril 2025"
+        }
+      ],
+      "last_verified": null
+    },
+    {
+      "id": "BF-OUA-CMA-KOSSODO",
+      "name": "CMA de Kossodo",
+      "type": "CMA",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Nongr-Massom",
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "to_verify",
+      "verification_note": "Mentionné dans le répertoire régional de 2021 ; statut et fonctionnement actuels à confirmer.",
+      "sources": [
+        {
+          "title": "Répertoire des centres de santé de la région du Centre",
+          "url": "https://www.exteriores.gob.es/Embajadas/bamako/es/Comunicacion/Noticias/Documents/20210609_CENTROS%20DE%20SALUD%20EN%20REGI%C3%93N%20CENTRO_2.pdf",
+          "source_type": "institutional_document",
+          "date_or_period": "2 juin 2021"
+        }
+      ],
+      "last_verified": null
+    },
+    {
+      "id": "BF-OUA-CMA-PAUL-VI",
+      "name": "Centre médical Paul VI",
+      "type": "CMA",
+      "ownership": "private_nonprofit",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 22",
+      "address": "Secteur 22, route de Ouagadougou-Kongoussi",
+      "gps": null,
+      "phones": ["50 35 00 65", "50 50 85 52", "70 26 86 01"],
+      "email": "cmapaul6@yahoo.fr",
+      "website": null,
+      "services": [
+        "Laboratoire",
+        "Radiologie",
+        "Échographie",
+        "ECG",
+        "Rééducation et orthopédie",
+        "ORL",
+        "Soins dentaires",
+        "Maternité",
+        "Santé maternelle et infantile",
+        "Chirurgie",
+        "Cardiologie",
+        "Pédiatrie",
+        "Urgences médicales"
+      ],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Informations institutionnelles publiées par l'Archidiocèse de Ouagadougou ; confirmer les contacts et l'offre de services avant publication définitive.",
+      "sources": [
+        {
+          "title": "Archidiocèse de Ouagadougou - Centre médical Paul VI",
+          "url": "https://catholique.bf/archidiocese/9-paroisses-et-institutions/12-institutions/82-centre-medical-paul-vi/234-le-centre-medical-paul-vi-oeuvre-de-l-eglise-diocesaine-de-ouagadougou-au-service-de-l-homme",
+          "source_type": "official_institutional",
+          "date_or_period": "page institutionnelle consultée lors du recensement"
+        }
+      ],
+      "last_verified": null
+    },
+    {
+      "id": "BF-OUA-HOPITAL-SAINT-CAMILLE",
+      "name": "Hôpital Saint Camille",
+      "type": "Hôpital",
+      "ownership": "private_nonprofit",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 23",
+      "address": "23 avenue Babanguida, 1200 Logements, secteur 23, Ouagadougou",
+      "gps": null,
+      "phones": ["25 36 15 64"],
+      "email": "contact@saintcamillebf.net",
+      "website": "https://www.saintcamillebf.net/",
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Adresse et contact repris de la page officielle ; services détaillés à compléter à partir de sources institutionnelles.",
+      "sources": [
+        {
+          "title": "Hôpital Saint Camille - Contact",
+          "url": "https://www.saintcamillebf.net/contactez-nous/",
+          "source_type": "official",
+          "date_or_period": "page institutionnelle consultée lors du recensement"
+        }
+      ],
+      "last_verified": null
+    },
+    {
+      "id": "BF-OUA-HOPITAL-SCHIPHRA",
+      "name": "Hôpital Protestant Schiphra",
+      "type": "Hôpital",
+      "ownership": "private_nonprofit",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": null,
+      "address": "BP 01 BP 121, Ouagadougou 01 (adresse physique précise à confirmer)",
+      "gps": null,
+      "phones": ["25 33 32 29", "25 30 09 86", "25 30 09 87"],
+      "email": "contact@schiphra.org",
+      "website": "https://schiphra.org/",
+      "services": [],
+      "opening_hours": "Le site institutionnel annonce une ouverture 7j/7 et 24h/24 ; à reconfirmer avant publication.",
+      "verification_status": "partial",
+      "verification_note": "Coordonnées reprises de la page officielle ; adresse physique détaillée et services à compléter.",
+      "sources": [
+        {
+          "title": "Hôpital Protestant Schiphra - Contact",
+          "url": "https://schiphra.org/contact/",
+          "source_type": "official",
+          "date_or_period": "page institutionnelle consultée lors du recensement"
+        }
+      ],
+      "last_verified": null
+    },
+    {
+      "id": "BF-OUA-CMU-POGBI",
+      "name": "CMU Pogbi",
+      "type": "CMU",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Baskuy",
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Structure visitée par une mission parlementaire en avril 2025 ; adresse, contacts et services à compléter.",
+      "sources": [
+        {
+          "title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
+          "url": "https://www.assembleenationale.bf/171",
+          "source_type": "institutional",
+          "date_or_period": "15 avril 2025"
+        }
+      ],
+      "last_verified": null
+    },
+    {
+      "id": "BF-OUA-CMU-NONGR-MASSOM",
+      "name": "CMU de Nongr-Massom",
+      "type": "CMU",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Nongr-Massom",
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Structure visitée par une mission parlementaire en avril 2025 ; adresse, contacts et services à compléter.",
+      "sources": [
+        {
+          "title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
+          "url": "https://www.assembleenationale.bf/171",
+          "source_type": "institutional",
+          "date_or_period": "15 avril 2025"
+        }
+      ],
+      "last_verified": null
+    },
+    {
+      "id": "BF-OUA-CMU-SIG-NONGHIN",
+      "name": "CMU Sig-Nongin",
+      "type": "CMU",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Sig-Nonghin",
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Structure visitée par une mission parlementaire en avril 2025 ; orthographe exacte du nom, adresse, contacts et services à confirmer.",
+      "sources": [
+        {
+          "title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
+          "url": "https://www.assembleenationale.bf/171",
+          "source_type": "institutional",
+          "date_or_period": "15 avril 2025"
+        }
+      ],
+      "last_verified": null
+    },
+    {
+      "id": "BF-OUA-CSPS-BISSIGHIN",
+      "name": "CSPS de Bissighin",
+      "type": "CSPS",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Sig-Nonghin",
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "to_verify",
+      "verification_note": "Mentionné dans le répertoire régional de 2021 ; existence, statut et fonctionnement actuels à confirmer.",
+      "sources": [
+        {
+          "title": "Répertoire des centres de santé de la région du Centre",
+          "url": "https://www.exteriores.gob.es/Embajadas/bamako/es/Comunicacion/Noticias/Documents/20210609_CENTROS%20DE%20SALUD%20EN%20REGI%C3%93N%20CENTRO_2.pdf",
+          "source_type": "institutional_document",
+          "date_or_period": "2 juin 2021"
+        }
+      ],
+      "last_verified": null
+    }
+  ]
+}
