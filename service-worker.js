@@ -1,10 +1,12 @@
-const CACHE_NAME = "faso-sante-v0-3";
+const CACHE_NAME = "faso-sante-v0-4";
 
 const APP_FILES = [
-"./",
-"./index.html",
-"./manifest.json",
-"./icon.svg"
+  "./",
+  "./index.html",
+  "./manifest.json",
+  "./icon.svg",
+  "./etablissements.json",
+  "./repertoire.js"
 ];
 
 self.addEventListener("install", event => {
