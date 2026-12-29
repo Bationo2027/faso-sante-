@@ -322,6 +322,7 @@
 
       facilities = data.facilities;
 window.fasoFacilities = facilities;
+window.dispatchEvent(new Event("fasoFacilitiesReady"));
 
       const types = [...new Set(
         facilities.map(f => f.type).filter(Boolean)
