@@ -182,6 +182,10 @@ function search() {
     box.appendChild(div);
   });
 }
+window.addEventListener("fasoFacilitiesReady", () => {
+  const input = document.getElementById("q");
+  if (input && input.value.trim()) search();
+});
 document.getElementById('go').addEventListener('click',search);
 document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')search();});
 document.getElementById('language').addEventListener('change',e=>{document.getElementById('language-note').hidden=e.target.value==='fr';});
