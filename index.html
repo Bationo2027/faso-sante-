@@ -182,12 +182,7 @@ function search() {
     box.appendChild(div);
   });
 }
-const found=index.filter(([word])=>word.includes(q)||q.includes(word)).slice(0,6);
-box.classList.add('show');
-if(!found.length){box.innerHTML='<strong>Aucun résultat dans cette maquette.</strong><p class="muted">La recherche sera enrichie avec la bibliothèque médicale complète.</p>';return;}
-box.innerHTML='<strong>Résultats de recherche</strong>'+found.map(([word,label,id])=>`<div class="result"><button type="button" data-open="${id}">${label} — ${word}</button></div>`).join('');
-box.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{show(b.dataset.open);box.classList.remove('show');}));
-}
+
 document.getElementById('go').addEventListener('click',search);
 document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')search();});
 document.getElementById('language').addEventListener('change',e=>{document.getElementById('language-note').hidden=e.target.value==='fr';});
