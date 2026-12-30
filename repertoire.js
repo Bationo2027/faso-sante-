@@ -251,6 +251,13 @@ if (facility.ownership) {
     if (facility.opening_hours) {
       addText(card, "p", "Horaires : " + facility.opening_hours);
     }
+if (facility.last_verified) {
+  addText(
+    card,
+    "p",
+    "Dernière vérification : " + facility.last_verified
+  );
+}
 
     if (facility.verification_note) {
       addText(card, "p", facility.verification_note);
