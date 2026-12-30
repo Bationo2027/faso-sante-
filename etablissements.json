@@ -29,6 +29,12 @@
 {
   "id": "BF-OUA-CHU-YALGADO",
   "name": "Centre Hospitalier Universitaire Yalgado Ouédraogo",
+"aliases": [
+  "Yalgado",
+  "CHU Yalgado",
+  "Hôpital Yalgado"
+],
+"type": "CHU",
   "type": "CHU",
   "ownership": "public",
   "city": "Ouagadougou",
