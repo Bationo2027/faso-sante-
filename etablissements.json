@@ -87,7 +87,12 @@
 },
 {
   "id": "BF-OUA-CHU-BOGODOGO",
-  "name": "Centre Hospitalier Universitaire de Bogodogo",
+    "name": "Centre Hospitalier Universitaire de Bogodogo",
+  "aliases": [
+    "CHU Bogodogo",
+    "Hôpital de Bogodogo",
+    "Bogodogo"
+  ],
   "type": "CHU",
   "ownership": "public",
   "city": "Ouagadougou",
