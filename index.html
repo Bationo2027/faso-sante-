@@ -106,8 +106,16 @@ const index=[
 ['carte','Carte sanitaire','map'],['hôpital','Carte sanitaire','map'],['csps','Carte sanitaire','map'],['koudougou','Carte sanitaire','map'],['bobo','Carte sanitaire','map'],['ouagadougou','Carte sanitaire','map'],
 ['question','Questions fréquentes','faq'],['aide','Trouver de l’aide','help']
 ];
+function normalizeSearchText(value) {
+  return String(value || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLocaleLowerCase("fr")
+    .trim()
+    .replace(/\s+/g, " ");
+}
 function search() {
-  const q = document.getElementById("q").value.trim().toLocaleLowerCase("fr");
+  const q = normalizeSearchText(document.getElementById("q").value);
   const box = document.getElementById("results");
 
   box.innerHTML = "";
