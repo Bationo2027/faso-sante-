@@ -186,6 +186,19 @@
       .join(" · ");
 
     addText(card, "p", type);
+if (facility.ownership) {
+  const ownershipLabels = {
+    public: "Établissement public",
+    private: "Établissement privé",
+    private_nonprofit: "Établissement privé à but non lucratif"
+  };
+
+  addText(
+    card,
+    "p",
+    ownershipLabels[facility.ownership] || facility.ownership
+  );
+}
 
     const status = document.createElement("span");
     status.className = "facility-status";
