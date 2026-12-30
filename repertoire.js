@@ -259,6 +259,14 @@
   }
 
   let facilities = [];
+function normalizeText(value) {
+  return String(value || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLocaleLowerCase("fr")
+    .trim()
+    .replace(/\s+/g, " ");
+}
 
   function displayFacilities() {
     const query = searchInput.value.trim().toLocaleLowerCase("fr");
