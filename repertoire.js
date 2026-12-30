@@ -274,14 +274,15 @@ function normalizeText(value) {
     const selectedStatus = statusSelect.value;
 
     const filtered = facilities.filter(facility => {
-      const searchable = [
-        facility.name,
-        facility.type,
-        facility.city,
-        facility.district,
-        facility.sector,
-        facility.address
-      ].filter(Boolean).join(" ").toLocaleLowerCase("fr");
+      const searchable = normalizeText([
+  facility.name,
+  facility.type,
+  facility.city,
+  facility.district,
+  facility.sector,
+  facility.address,
+  ...(facility.aliases || [])
+].filter(Boolean).join(" "));
 
       return (
         searchable.includes(query) &&
