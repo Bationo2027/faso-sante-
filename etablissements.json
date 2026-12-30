@@ -15,14 +15,16 @@
     "unverified": "Aucune source suffisante pour confirmer l'information."
   },
   "facility_types": [
-    "CHU",
-    "Hôpital",
-    "CMA",
-    "CMU",
-    "CSPS",
-    "Centre médical",
-    "Clinique"
-  ],
+  "CHU",
+  "CHR",
+  "Hôpital",
+  "CMA",
+  "CMC",
+  "CMU",
+  "CSPS",
+  "Centre médical",
+  "Clinique"
+],
   "facilities": [
     {
       "id": "BF-OUA-CHU-YALGADO",
