@@ -269,7 +269,7 @@ function normalizeText(value) {
 }
 
   function displayFacilities() {
-    const query = searchInput.value.trim().toLocaleLowerCase("fr");
+    const query = normalizeText(searchInput.value);
     const selectedType = typeSelect.value;
     const selectedStatus = statusSelect.value;
 
