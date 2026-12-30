@@ -201,7 +201,13 @@
 },
 {
   "id": "BF-OUA-CHU-TENGANDOG0",
-  "name": "Centre Hospitalier Universitaire de Tengandogo",
+    "name": "Centre Hospitalier Universitaire de Tengandogo",
+  "aliases": [
+    "CHU Tengandogo",
+    "Hôpital de Tengandogo",
+    "Tengandogo",
+    "Hôpital national Blaise Compaoré"
+  ],
   "type": "CHU",
   "ownership": "public",
   "city": "Ouagadougou",
