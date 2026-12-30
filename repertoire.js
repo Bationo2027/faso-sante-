@@ -305,11 +305,11 @@ function normalizeText(value) {
 ].filter(Boolean).join(" "));
 
       return (
-        searchable.includes(query) &&
-        (!selectedType || facility.type === selectedType) &&
-        (!selectedStatus ||
-          facility.verification_status === selectedStatus)
-      );
+  query.split(" ").every(word => searchable.includes(word)) &&
+  (!selectedType || facility.type === selectedType) &&
+  (!selectedStatus ||
+    facility.verification_status === selectedStatus)
+);
     });
 
     list.replaceChildren();
