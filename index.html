@@ -130,12 +130,16 @@ function search() {
   ).slice(0, 6);
 
   const facilities = (window.fasoFacilities || []).filter(f =>
-    [f.name, f.city, f.district, f.sector, f.address]
-      .filter(Boolean)
-      .join(" ")
-      .toLocaleLowerCase("fr")
-      .includes(q)
-  ).slice(0, 6);
+  normalizeSearchText([
+    f.name,
+    f.type,
+    f.city,
+    f.district,
+    f.sector,
+    f.address,
+    ...(f.aliases || [])
+  ].filter(Boolean).join(" ")).includes(q)
+).slice(0, 6);
 
   box.classList.add("show");
 
