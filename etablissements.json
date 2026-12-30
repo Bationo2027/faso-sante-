@@ -145,7 +145,13 @@
 },
 {
   "id": "BF-OUA-CHU-CDG",
-  "name": "Centre Hospitalier Universitaire Pédiatrique Charles de Gaulle",
+    "name": "Centre Hospitalier Universitaire Pédiatrique Charles de Gaulle",
+  "aliases": [
+    "CHU Charles de Gaulle",
+    "Hôpital pédiatrique Charles de Gaulle",
+    "Hôpital Charles de Gaulle",
+    "CHUP-CDG"
+  ],
   "type": "CHU",
   "ownership": "public",
   "city": "Ouagadougou",
