@@ -129,8 +129,8 @@ function search() {
     word.includes(q) || q.includes(word)
   ).slice(0, 6);
 
-  const facilities = (window.fasoFacilities || []).filter(f =>
-  normalizeSearchText([
+  const facilities = (window.fasoFacilities || []).filter(f => {
+  const searchable = normalizeSearchText([
     f.name,
     f.type,
     f.city,
@@ -138,8 +138,10 @@ function search() {
     f.sector,
     f.address,
     ...(f.aliases || [])
-  ].filter(Boolean).join(" ")).includes(q)
-).slice(0, 6);
+  ].filter(Boolean).join(" "));
+
+  return q.split(" ").every(word => searchable.includes(word));
+}).slice(0, 6);
 
   box.classList.add("show");
 
