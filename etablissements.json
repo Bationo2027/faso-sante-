@@ -26,114 +26,226 @@
   "Clinique"
 ],
   "facilities": [
+{
+  "id": "BF-OUA-CHU-YALGADO",
+  "name": "Centre Hospitalier Universitaire Yalgado Ouédraogo",
+  "type": "CHU",
+  "ownership": "public",
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": null,
+  "address": null,
+  "gps": null,
+  "phones": [
+    "+226 25 31 16 55",
+    "+226 25 31 16 56",
+    "+226 25 31 16 57"
+  ],
+  "email": "chuyobf@gmail.com",
+  "website": "https://chuyobf.org",
+  "services": [
+    "Médecine et spécialités",
+    "Chirurgie et spécialités",
+    "Laboratoires",
+    "Radiologie et médecine nucléaire",
+    "Anesthésie-réanimation",
+    "Odonto-stomatologie",
+    "Gynécologie-obstétrique",
+    "Pédiatrie",
+    "Pharmacie hospitalière",
+    "Santé publique"
+  ],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Coordonnées de contact issues de la page officielle. Adresse physique exacte non retenue en raison de divergences entre annuaires. Coordonnées GPS et horaires à confirmer.",
+  "sources": [
     {
-      "id": "BF-OUA-CHU-YALGADO",
-      "name": "CHU Yalgado Ouédraogo",
-      "type": "CHU",
-      "ownership": "public",
-      "city": "Ouagadougou",
-      "district": null,
-      "sector": null,
-      "address": "Ouagadougou 03 (adresse postale : 03 BP 7022)",
-      "gps": null,
-      "phones": ["25 31 16 55", "25 31 16 56", "25 31 16 57"],
-      "email": "chuyobf@gmail.com",
-      "website": "https://chuyobf.org/contact/",
-      "services": [],
-      "opening_hours": null,
-      "verification_status": "partial",
-      "verification_note": "Coordonnées téléphoniques et adresse postale publiées sur la page institutionnelle ; adresse physique détaillée et services à compléter.",
-      "sources": [
-        {
-          "title": "CHU Yalgado Ouédraogo - Contact",
-          "url": "https://chuyobf.org/contact/",
-          "source_type": "official",
-          "date_or_period": "consultée lors du recensement de décembre 2026"
-        }
-      ],
-      "last_verified": null
+      "title": "CHU Yalgado Ouédraogo - Contact",
+      "url": "https://chuyobf.org/contact/",
+      "source_type": "official",
+      "date_or_period": "Page consultée dans la recherche du 30 décembre 2026"
     },
     {
-      "id": "BF-OUA-CHU-BOGODOGO",
-      "name": "CHU de Bogodogo",
-      "type": "CHU",
-      "ownership": "public",
-      "city": "Ouagadougou",
-      "district": null,
-      "sector": null,
-      "address": null,
-      "gps": null,
-      "phones": [],
-      "email": null,
-      "website": null,
-      "services": [],
-      "opening_hours": null,
-      "verification_status": "to_verify",
-      "verification_note": "Établissement identifié ; adresse exacte et numéro général de contact non confirmés. Ne pas utiliser le numéro du laboratoire comme numéro central.",
-      "sources": [
-        {
-          "title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
-          "url": "https://www.assembleenationale.bf/171",
-          "source_type": "institutional",
-          "date_or_period": "15 avril 2025"
-        }
-      ],
-      "last_verified": null
+      "title": "Medpages - CHU Yalgado Ouédraogo",
+      "url": "https://www.medpages.info/sf/index.php?page=organisation&orgcode=375764",
+      "source_type": "directory",
+      "date_or_period": "Date non précisée"
     },
     {
-      "id": "BF-OUA-CHU-CDG",
-      "name": "CHU pédiatrique Charles-de-Gaulle",
-      "type": "CHU",
-      "ownership": "public",
-      "city": "Ouagadougou",
-      "district": null,
-      "sector": null,
-      "address": null,
-      "gps": null,
-      "phones": [],
-      "email": null,
-      "website": null,
-      "services": [],
-      "opening_hours": null,
-      "verification_status": "to_verify",
-      "verification_note": "Établissement identifié ; coordonnées de contact et adresse détaillée à confirmer auprès d'une source institutionnelle.",
-      "sources": [
-        {
-          "title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
-          "url": "https://www.assembleenationale.bf/171",
-          "source_type": "institutional",
-          "date_or_period": "15 avril 2025"
-        }
-      ],
-      "last_verified": null
+      "title": "AllAfrica - Actualité du CHU Yalgado",
+      "url": "https://fr.allafrica.com/stories/202602020800.html",
+      "source_type": "press",
+      "date_or_period": "Février 2026"
+    }
+  ],
+  "last_verified": "2026-12-30"
+},
+{
+  "id": "BF-OUA-CHU-BOGODOGO",
+  "name": "Centre Hospitalier Universitaire de Bogodogo",
+  "type": "CHU",
+  "ownership": "public",
+  "city": "Ouagadougou",
+  "district": "Bogodogo",
+  "sector": "51",
+  "address": "Secteur 51, arrondissement 11, côté est de l'ancien Laboratoire National de Santé Publique (Karpala)",
+  "gps": null,
+  "phones": [
+    "+226 25 37 10 16",
+    "+226 25 37 10 17"
+  ],
+  "email": "infos@chubogodogo.gov.bf",
+  "website": "https://chubogodogo.gov.bf",
+  "services": [
+    "Urgences",
+    "Pédiatrie",
+    "Néonatologie",
+    "Médecine interne",
+    "Chirurgie",
+    "Imagerie médicale",
+    "Réanimation",
+    "Cardiologie",
+    "Neurologie",
+    "Oncologie-hématologie"
+  ],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Coordonnées et localisation administrative rapportées par le site officiel. GPS non confirmé. Certaines sources secondaires donnent des coordonnées ou adresses contradictoires. Horaires à confirmer.",
+  "sources": [
+    {
+      "title": "CHU de Bogodogo - Site officiel",
+      "url": "https://chubogodogo.gov.bf/",
+      "source_type": "official",
+      "date_or_period": "Page consultée dans la recherche du 30 décembre 2026"
     },
     {
-      "id": "BF-OUA-CHU-TENGANDOGO",
-      "name": "CHU de Tengandogo",
-      "type": "CHU",
-      "ownership": "public",
-      "city": "Ouagadougou",
-      "district": null,
-      "sector": null,
-      "address": null,
-      "gps": null,
-      "phones": [],
-      "email": null,
-      "website": null,
-      "services": [],
-      "opening_hours": null,
-      "verification_status": "to_verify",
-      "verification_note": "Établissement identifié ; coordonnées et services généraux à vérifier. Une source institutionnelle récente documente notamment son centre de cancérologie, sans suffire à décrire tous les services de l'hôpital.",
-      "sources": [
-        {
-          "title": "Présidence du Faso - Inauguration du centre de cancérologie du CHU Tengandogo",
-          "url": "https://www.presidencedufaso.bf/inauguration-du-centre-de-cancerologie-du-chu-tengandogo/",
-          "source_type": "official",
-          "date_or_period": "16 décembre 2026"
-        }
-      ],
-      "last_verified": null
+      "title": "Joffres - Document relatif au CHU Bogodogo",
+      "url": "https://www.joffres.net/appeloffre/appel-d-offres-ouvert-pour-le-recrutement-d-un-bureau-d-etudes-ou-groupement-de-bureaux-d-etudes-pour-la-realisation-d-etudes-techniques-et-suivi-controle-des-travaux-d-amenagement-des-caniveaux-exterieurs-au-profit-du-chu-bogodogo",
+      "source_type": "institutional",
+      "date_or_period": "Date à confirmer"
     },
+    {
+      "title": "AllAfrica - Actualité du CHU Bogodogo",
+      "url": "https://fr.allafrica.com/stories/202602020800.html",
+      "source_type": "press",
+      "date_or_period": "Février 2026"
+    }
+  ],
+  "last_verified": "2026-12-30"
+},
+{
+  "id": "BF-OUA-CHU-CDG",
+  "name": "Centre Hospitalier Universitaire Pédiatrique Charles de Gaulle",
+  "type": "CHU",
+  "ownership": "public",
+  "city": "Ouagadougou",
+  "district": "Bogodogo",
+  "sector": "44",
+  "address": "Intersection du boulevard des Tansoba et de l'avenue Charles de Gaulle",
+  "gps": null,
+  "phones": [
+    "+226 25 36 67 76",
+    "+226 25 36 67 79"
+  ],
+  "email": null,
+  "website": "http://hopitalpediatrique.bf",
+  "services": [
+    "Urgences pédiatriques",
+    "Chirurgie pédiatrique",
+    "Imagerie médicale",
+    "Médecine",
+    "Laboratoire",
+    "Réanimation",
+    "Bloc opératoire"
+  ],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Localisation et services rapportés par le site de l'établissement. Numéros de téléphone issus d'un annuaire et à confirmer directement. Des divergences existent entre les sources concernant le secteur et l'arrondissement. Activité actuelle à confirmer.",
+  "sources": [
+    {
+      "title": "Hôpital pédiatrique Charles de Gaulle - Présentation",
+      "url": "http://hopitalpediatrique.bf/spip.php?article2",
+      "source_type": "official",
+      "date_or_period": "Date non précisée"
+    },
+    {
+      "title": "Vista Assurances - Annuaire des établissements",
+      "url": "https://vista-assurances.com/bf/wp-content/uploads/sites/2/2026/09/13071_VISTA_ASSURANCES_WEBSITE_DEVELOPMENT_2025_Contents-Page_A4_May_P_FR_V7_HR.pdf",
+      "source_type": "directory",
+      "date_or_period": "Septembre 2026"
+    },
+    {
+      "title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
+      "url": "https://www.assembleenationale.bf/171",
+      "source_type": "institutional",
+      "date_or_period": "15 avril 2025"
+    }
+  ],
+  "last_verified": "2026-12-30"
+},
+{
+  "id": "BF-OUA-CHU-TENGANDOG0",
+  "name": "Centre Hospitalier Universitaire de Tengandogo",
+  "type": "CHU",
+  "ownership": "public",
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": null,
+  "address": "Tengandogo, entrée sud de Ouagadougou",
+  "gps": null,
+  "phones": [
+    "+226 25 49 09 00"
+  ],
+  "email": "info@hnbc-bf.org",
+  "website": "http://www.hnbc-bf.org",
+  "services": [
+    "Urgences",
+    "Médecine et spécialités",
+    "Chirurgie et spécialités",
+    "Chirurgie cardiaque",
+    "Neurochirurgie",
+    "Imagerie médicale",
+    "Pharmacie",
+    "Laboratoire"
+  ],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Activité documentée par une source de presse en février 2025. Téléphone, email, site web et liste des services à confirmer auprès de l'établissement. Coordonnées GPS et localisation administrative précises non confirmées.",
+  "sources": [
+    {
+      "title": "Journées scientifiques du CHU de Tengandogo",
+      "url": "https://journees-scientifiques-du-chut.org/",
+      "source_type": "institutional",
+      "date_or_period": "Date à confirmer"
+    },
+    {
+      "title": "KinaMap - CHU Tengandogo",
+      "url": "https://www.kinamap.com/burkina-faso/ouagadougou/chu-tingandogo",
+      "source_type": "directory",
+      "date_or_period": "Date non précisée"
+    },
+    {
+      "title": "Santé Tropicale - CHU de Tengandogo",
+      "url": "https://www.santetropicale.com/actus.asp?id=11482&action=lire",
+      "source_type": "press",
+      "date_or_period": "Octobre 2010"
+    },
+    {
+      "title": "AllAfrica - Actualité du CHU de Tengandogo",
+      "url": "https://fr.allafrica.com/stories/202502280284.html",
+      "source_type": "press",
+      "date_or_period": "Février 2025"
+    },
+    {
+      "title": "Présidence du Faso - Inauguration du centre de cancérologie du CHU Tengandogo",
+      "url": "https://www.presidencedufaso.bf/inauguration-du-centre-de-cancerologie-du-chu-tengandogo/",
+      "source_type": "official",
+      "date_or_period": "Date à confirmer"
+    }
+  ],
+  "last_verified": "2026-12-30"
+}
+,
     {
       "id": "BF-OUA-CMA-PISSY",
       "name": "CMA de Pissy",
