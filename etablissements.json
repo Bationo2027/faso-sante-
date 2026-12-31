@@ -899,6 +899,48 @@
   "last_verified": "2026-12-31"
 },
 
+{
+  "id": "BF-OUA-CSPS-SECTEUR-17",
+  "name": "CSPS du secteur 17 (Tanghin)",
+  "aliases": [
+    "CSPS secteur 17",
+    "CSPS de Tanghin secteur 17",
+    "Centre de santé de Tanghin",
+    "CMU du secteur 17 Tanghin",
+    "Centre médical urbain du secteur 17"
+  ],
+  "type": "CSPS",
+  "ownership": "public",
+  "city": "Ouagadougou",
+  "district": "Nongr-Massom",
+  "sector": "Secteur 17",
+  "address": "Quartier Tanghin, arrondissement 4 (localisation précise à confirmer)",
+  "gps": null,
+  "phones": [],
+  "email": null,
+  "website": null,
+  "services": [],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Une étude environnementale publiée par la Banque européenne d'investissement documente un CSPS du secteur 17 à Tanghin et un projet visant à le transformer en CMU. La réalisation du reclassement n'est pas établie. Un annuaire non daté emploie le nom Centre médical urbain du secteur 17 Tanghin, sans preuve suffisante de son statut opérationnel actuel. Arrondissement 4 et district sanitaire de Nongr-Massom selon l'étude. Adresse précise, GPS, contacts, services actuels et horaires non vérifiés.",
+  "sources": [
+    {
+      "title": "Banque européenne d'investissement – Étude environnementale du projet",
+      "url": "https://www.eib.org/attachments/registers/130936396.pdf",
+      "source_type": "institutional_document",
+      "date_or_period": "Date non déterminée"
+    },
+    {
+      "title": "Annuaire Faso Santé – Centre médical urbain du secteur 17 Tanghin",
+      "url": "https://www.fasosante.ytsamy.name/pharmacie/view/centre-medical-urbain-du-sect-17-tanghin-ouagadougou",
+      "source_type": "directory",
+      "date_or_period": "Non daté"
+    }
+  ],
+  "last_verified": "2026-12-31"
+},
+
+
     
 {
   "id": "BF-OUA-CSPS-BISSIGHIN",
