@@ -721,32 +721,36 @@
 "last_verified": "2026-12-31"
 },
     {
-      "id": "BF-OUA-CMU-NONGR-MASSOM",
-      "name": "CMU de Nongr-Massom",
-      "type": "CMU",
-      "ownership": "public",
-      "city": "Ouagadougou",
-      "district": "Nongr-Massom",
-      "sector": null,
-      "address": null,
-      "gps": null,
-      "phones": [],
-      "email": null,
-      "website": null,
-      "services": [],
-      "opening_hours": null,
-      "verification_status": "partial",
-      "verification_note": "Structure visitée par une mission parlementaire en avril 2025 ; adresse, contacts et services à compléter.",
-      "sources": [
-        {
-          "title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
-          "url": "https://www.assembleenationale.bf/171",
-          "source_type": "institutional",
-          "date_or_period": "15 avril 2025"
-        }
-      ],
-      "last_verified": null
-    },
+"id": "BF-OUA-CMU-NONGR-MASSOM",
+"name": "CMU de Nongr-Massom",
+"aliases": [
+"CMU Nongr-Massom",
+"CMU de Nongr-Masson"
+],
+"type": "CMU",
+"ownership": null,
+"city": "Ouagadougou",
+"district": null,
+"sector": null,
+"address": null,
+"gps": null,
+"phones": [],
+"email": null,
+"website": null,
+"services": [],
+"opening_hours": null,
+"verification_status": "partial",
+"verification_note": "Existence attestée par une visite de l'Assemblée nationale dans le cadre du suivi de la gratuité des soins, les 14 ou 15 avril 2025. La source emploie l'orthographe « CMU de Nongr-Masson ». Statut public probable mais non explicitement confirmé pour cet établissement. District sanitaire, quartier, secteur, arrondissement, adresse, GPS, contacts, services et horaires non établis. Ne pas confondre avec l'Hôpital de district de Nongr-Massom, ancien CMA de Kossodo, ni avec le CMU du secteur 17 Tanghin dont l'identité reste à vérifier.",
+"sources": [
+{
+"title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
+"url": "https://www.assembleenationale.bf/171",
+"source_type": "institutional",
+"date_or_period": "15 avril 2025"
+}
+],
+"last_verified": "2026-12-31"
+},
     {
       "id": "BF-OUA-CMU-SIG-NONGHIN",
       "name": "CMU Sig-Nongin",
