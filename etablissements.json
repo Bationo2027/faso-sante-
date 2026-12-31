@@ -812,7 +812,7 @@
   "type": "CSPS",
   "ownership": "public",
   "city": "Ouagadougou",
-  "district": "Sig-Noghin",
+  "district": null,
   "sector": "Secteur 35 (à confirmer)",
   "address": "Arrondissement 8, secteur 35, Ouagadougou (adresse précise à confirmer)",
   "gps": null,
