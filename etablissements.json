@@ -806,6 +806,48 @@
 "last_verified": "2026-12-31"
 },
 {
+  "id": "BF-OUA-CM-SAINTE-ROSALIE",
+  "name": "Centre Médical Sainte Rosalie",
+  "aliases": [
+    "Centre Médical Ste Rosalie",
+    "Centre médical Sainte-Rosalie",
+    "CM Sainte Rosalie",
+    "Sainte Rosalie Tanghin"
+  ],
+  "type": "Centre médical",
+  "ownership": null,
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": "Secteur 17",
+  "address": "Quartier Tanghin, face au marché ARB Yaare (localisation précise à confirmer)",
+  "gps": null,
+  "phones": [
+    "51 52 38 38",
+    "01 24 02 13"
+  ],
+  "email": "cmmesaro@gmail.com",
+  "website": null,
+  "services": [],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Le nom Centre Médical Sainte Rosalie apparaît sur une page Facebook au nom du centre et dans un annuaire non daté. La page Facebook situe l'établissement à Tanghin, secteur 17, face au marché ARB Yaare. Un annuaire le présente comme privé, mais ce statut n'est pas confirmé par une source officielle. Les numéros 51 52 38 38 et 01 24 02 13 ainsi que l'adresse électronique cmmesaro@gmail.com sont publiés, mais n'ont pas été testés. Aucune preuve datée d'activité actuelle, aucun service, horaire, GPS, arrondissement ou district sanitaire n'ont été confirmés.",
+  "sources": [
+    {
+      "title": "Facebook – Centre Médical Sainte Rosalie",
+      "url": "https://www.facebook.com/people/Centre-M%C3%A9dical-Sainte-Rosalie/100071320985546/",
+      "source_type": "social_media",
+      "date_or_period": "Date non déterminée"
+    },
+    {
+      "title": "Faso Santé – Annuaire Centre Médical Ste Rosalie",
+      "url": "https://www.fasosante.ytsamy.name/pharmacie/view/centre-medical-ste-rosalie-ouagadougou",
+      "source_type": "directory",
+      "date_or_period": "Non daté"
+    }
+  ],
+  "last_verified": "2026-12-31"
+},
+{
   "id": "BF-OUA-CMA-COMPASSION",
   "name": "Centre médical avec antenne chirurgicale La Compassion",
   "aliases": [
