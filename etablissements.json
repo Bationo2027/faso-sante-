@@ -309,6 +309,10 @@
     {
       "id": "BF-OUA-CMA-KOSSODO",
       "name": "CMA de Kossodo",
+"aliases": [
+  "CMA Kossodo",
+  "Kossodo"
+],
       "type": "CMA",
       "ownership": "public",
       "city": "Ouagadougou",
