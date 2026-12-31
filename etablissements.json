@@ -807,6 +807,47 @@
 },
 
 {
+  "id": "BF-OUA-CSPS-WAYALGHIN",
+  "name": "CSPS de Wayalghin",
+  "aliases": [
+    "CSPS Wayalghin",
+    "CSPS Wayalguin",
+    "Centre de santé de Wayalghin",
+    "CMU de Wayalghin"
+  ],
+  "type": "CSPS",
+  "ownership": null,
+  "city": "Ouagadougou",
+  "district": "Nongr-Massom",
+  "sector": "Secteur 21",
+  "address": null,
+  "gps": null,
+  "phones": [],
+  "email": null,
+  "website": null,
+  "services": [],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Existence du CSPS de Wayalghin documentée par la presse en 2026 et par l'UNICEF en 2020. Le secteur 21 et le district sanitaire de Nongr-Massom sont documentés pour la situation de 2020. L'appellation CMU de Wayalghin apparaît dans un article de 2026, mais le reclassement officiel de la structure n'est pas établi. Statut public probable mais non confirmé. Adresse précise, GPS, contacts, services actuels et horaires non vérifiés.",
+  "sources": [
+    {
+      "title": "Mousso News – Journée d'hygiène au CSPS de Wayalghin",
+      "url": "https://www.moussonews.com/ouagadougou-jeune-chercheur-du-sahel-ignace-kiendrebeogo-mobilise-la-communaute-pour-ameliorer-lhygiene-au-csps-de-wayalghin/",
+      "source_type": "press",
+      "date_or_period": "31 octobre 2026"
+    },
+    {
+      "title": "UNICEF Burkina Faso – Lancement des Journées vitamine",
+      "url": "https://www.unicef.org/burkinafaso/communiques-de-presse/lancement-des-journees-vitamine-au-burkina-faso-plus-de-3-millions-denfants",
+      "source_type": "institutional",
+      "date_or_period": "Décembre 2020"
+    }
+  ],
+  "last_verified": "2026-12-31"
+},
+
+
+{
   "id": "BF-OUA-CMU-SECTEUR-52",
   "name": "CMU du secteur 52",
   "aliases": [
