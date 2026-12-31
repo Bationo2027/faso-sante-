@@ -940,6 +940,45 @@
   "last_verified": "2026-12-31"
 },
 
+{
+  "id": "BF-OUA-CSPS-BEOG-NONMA",
+  "name": "CSPS Beog Nonma",
+  "aliases": [
+    "Centre de santé et de promotion sociale Beog Nonma",
+    "CSPS de Beog Nonma",
+    "Beog Nonma"
+  ],
+  "type": "CSPS",
+  "ownership": "private",
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": "Secteur 17",
+  "address": "Quartier Noghin, arrondissement 4 (adresse précise à confirmer)",
+  "gps": null,
+  "phones": [],
+  "email": null,
+  "website": null,
+  "services": [],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Le CNAMU identifie le Centre de santé et de promotion sociale Beog Nonma comme un CSPS privé situé dans l'arrondissement 4, secteur 17, quartier Noghin. La liste est liée aux structures sanitaires privées concernées par la formation aux outils du RAMU. Le rattachement au district sanitaire de Nongr-Massom est probable mais non confirmé pour cet établissement. Adresse précise, GPS, contacts, services, horaires et convention RAMU en vigueur non vérifiés.",
+  "sources": [
+    {
+      "title": "CNAMU – Liste des structures sanitaires privées de la région du Kadiogo",
+      "url": "https://cnamu.bf/index.php/blog/actualite/prestations-du-ramu-liste-des-structures-sanitaires-privees-de-la-region-du-kadiogo",
+      "source_type": "institutional",
+      "date_or_period": "Date non déterminée"
+    },
+    {
+      "title": "Banque européenne d'investissement – Étude environnementale du projet",
+      "url": "https://www.eib.org/attachments/registers/130936396.pdf",
+      "source_type": "institutional_document",
+      "date_or_period": "Date non déterminée"
+    }
+  ],
+  "last_verified": "2026-12-31"
+},
+
 
     
 {
