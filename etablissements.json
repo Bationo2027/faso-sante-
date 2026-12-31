@@ -375,46 +375,85 @@
 "last_verified": "2026-12-31"
 },
     {
-      "id": "BF-OUA-CMA-PAUL-VI",
-      "name": "Centre médical Paul VI",
-      "type": "CMA",
-      "ownership": "private_nonprofit",
-      "city": "Ouagadougou",
-      "district": null,
-      "sector": "Secteur 22",
-      "address": "Secteur 22, route de Ouagadougou-Kongoussi",
-      "gps": null,
-      "phones": ["50 35 00 65", "50 50 85 52", "70 26 86 01"],
-      "email": "cmapaul6@yahoo.fr",
-      "website": null,
-      "services": [
-        "Laboratoire",
-        "Radiologie",
-        "Échographie",
-        "ECG",
-        "Rééducation et orthopédie",
-        "ORL",
-        "Soins dentaires",
-        "Maternité",
-        "Santé maternelle et infantile",
-        "Chirurgie",
-        "Cardiologie",
-        "Pédiatrie",
-        "Urgences médicales"
-      ],
-      "opening_hours": null,
-      "verification_status": "partial",
-      "verification_note": "Informations institutionnelles publiées par l'Archidiocèse de Ouagadougou ; confirmer les contacts et l'offre de services avant publication définitive.",
-      "sources": [
-        {
-          "title": "Archidiocèse de Ouagadougou - Centre médical Paul VI",
-          "url": "https://catholique.bf/archidiocese/9-paroisses-et-institutions/12-institutions/82-centre-medical-paul-vi/234-le-centre-medical-paul-vi-oeuvre-de-l-eglise-diocesaine-de-ouagadougou-au-service-de-l-homme",
-          "source_type": "official_institutional",
-          "date_or_period": "page institutionnelle consultée lors du recensement"
-        }
-      ],
-      "last_verified": null
-    },
+"id": "BF-OUA-CMA-PAUL-VI",
+"name": "Hôpital Paul VI",
+"aliases": [
+"Centre médical Paul VI",
+"CMA Paul VI",
+"Hôpital Paul VI Ouagadougou"
+],
+"type": "Hôpital",
+"ownership": "private_nonprofit",
+"city": "Ouagadougou",
+"district": null,
+"sector": "Secteur 22",
+"address": "Axe Ouagadougou-Kongoussi, quartier Tampouy, secteur 22 (à confirmer)",
+"gps": null,
+"phones": [],
+"email": null,
+"website": null,
+"services": [
+"Chirurgie",
+"Imagerie médicale",
+"Ophtalmologie",
+"Consultations spécialisées",
+"Laboratoire"
+],
+"opening_hours": null,
+"verification_status": "partial",
+"verification_note": "Le passage du CMA Paul VI au statut d'hôpital a été annoncé par ses responsables vers 2019. Une publication de mars 2026 rapporte un nouveau bloc opératoire, un scanner et des équipements de radiologie. Les services indiqués sont rapportés par des sources de 2026, mais leur disponibilité actuelle reste à confirmer directement. Anciennes coordonnées téléphoniques contradictoires : ne pas publier avant confirmation. District sanitaire, arrondissement, GPS exact, horaires et modalités d'accueil à vérifier.",
+"sources": [
+{
+"title": "Sidwaya - Le CMA Paul VI érigé en hôpital",
+"url": "https://www.sidwaya.info/sante-publique-le-cma-paul-vi-erige-en-hopital/",
+"source_type": "news_article",
+"date_or_period": "vers 2019"
+},
+{
+"title": "Domipresen - Mission des sœurs de la communauté Paul-Hélène de Kossoghin",
+"url": "https://www.domipresen.com/index.php/fr/nouvelles-evenements/3199-mission-des-soeurs-de-la-communaute-paul-helene-de-kossoghin-fr",
+"source_type": "institutional_publication",
+"date_or_period": "mars 2026"
+},
+{
+"title": "Lefaso.net - Équipements et modernisation de l'Hôpital Paul VI",
+"url": "https://lefaso.net/spip.php?article145180=",
+"source_type": "news_article",
+"date_or_period": "20 mars 2026"
+},
+{
+"title": "Archidiocèse de Ouagadougou - Centre médical Paul VI",
+"url": "https://catholique.bf/archidiocese/9-paroisses-et-institutions/12-institutions/82-centre-medical-paul-vi/234-le-centre-medical-paul-vi-oeuvre-de-l-eglise-diocesaine-de-ouagadougou-au-service-de-l-homme",
+"source_type": "official_institutional",
+"date_or_period": "page institutionnelle, date non précisée"
+},
+{
+"title": "OpenStreetMap - Localisation candidate",
+"url": "https://www.openstreetmap.org/way/30956478",
+"source_type": "mapping",
+"date_or_period": "consulté le 31 décembre 2026"
+},
+{
+"title": "Mapcarta - Localisation candidate",
+"url": "https://mapcarta.com/36146974",
+"source_type": "mapping",
+"date_or_period": "consulté le 31 décembre 2026"
+},
+{
+"title": "Go Africa Online - Annuaire du Centre médical Paul VI",
+"url": "https://www.goafricaonline.com/bf/563388-centre-medical-paul-vi-ouagadougou-burkina-faso",
+"source_type": "business_directory",
+"date_or_period": "date non précisée"
+},
+{
+"title": "Vista Assurances - Répertoire des établissements",
+"url": "https://vista-assurances.com/bf/wp-content/uploads/sites/2/2026/09/13071_VISTA_ASSURANCES_WEBSITE_DEVELOPMENT_2025_Contents-Page_A4_May_P_FR_V7_HR.pdf",
+"source_type": "institutional_document",
+"date_or_period": "septembre 2026"
+}
+],
+"last_verified": "2026-12-31"
+},
     {
       "id": "BF-OUA-HOPITAL-SAINT-CAMILLE",
       "name": "Hôpital Saint Camille",
