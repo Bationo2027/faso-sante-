@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "project": "Faso Santé",
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-31",
   "notes": [
     "Répertoire de travail : ne pas considérer les fiches comme publiables sans validation.",
     "Les champs inconnus restent null ou vides ; ne jamais inventer une adresse, un téléphone, des coordonnées GPS ou des services.",
