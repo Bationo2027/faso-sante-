@@ -1,4 +1,4 @@
-const CACHE_NAME = "faso-sante-v0-6-18";
+const CACHE_NAME = "faso-sante-v0-6-19";
 
 const APP_FILES = [
   "./",
