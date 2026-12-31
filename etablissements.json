@@ -805,6 +805,59 @@
 ],
 "last_verified": "2026-12-31"
 },
+
+{
+  "id": "BF-OUA-CMU-SECTEUR-52",
+  "name": "CMU du secteur 52",
+  "aliases": [
+    "CMU secteur 52",
+    "Centre médical urbain du secteur 52",
+    "CMU Patte d’Oie",
+    "Centre médical urbain de la Patte d’Oie"
+  ],
+  "type": "CMU",
+  "ownership": null,
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": "Secteur 52",
+  "address": "Quartier Patte d’Oie, arrondissement 12 (adresse précise à confirmer)",
+  "gps": null,
+  "phones": [],
+  "email": null,
+  "website": null,
+  "services": [],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "L’existence du Centre médical urbain du secteur 52 est documentée par des sources administratives et de presse. Le quartier Patte d’Oie est mentionné. Le secteur 52 relève de l’arrondissement 12 selon un document administratif. Le statut public reste à confirmer. Une maternité rénovée à la Patte d’Oie est signalée dans la presse, mais son rattachement à ce CMU n’est pas établi. District sanitaire, adresse précise, GPS, contacts, services actuels et horaires non vérifiés.",
+  "sources": [
+    {
+      "title": "Fonction publique du Burkina Faso – Visites médicales des retraités",
+      "url": "https://www.fonction-publique.gov.bf/accueil/actualites/details?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=801&cHash=4ba8551175f489887c10879cff8e83de",
+      "source_type": "institutional",
+      "date_or_period": "Vers 2022"
+    },
+    {
+      "title": "LeFaso.net – Article sur le CMU du secteur 52",
+      "url": "https://img1.lefaso.net/spip.php?article103420",
+      "source_type": "press",
+      "date_or_period": "Vers 2021"
+    },
+    {
+      "title": "Document administratif – Liste des DCI, secteurs et arrondissements",
+      "url": "https://businessprocedures.bf/media/liste%20des%20DCI%201.pdf",
+      "source_type": "administrative_document",
+      "date_or_period": "Non daté"
+    },
+    {
+      "title": "LeFaso.net – La maternité de la Patte-d’oie rénovée",
+      "url": "https://lefaso.net/Sante-La-maternite-de-la-Patte-d-oie-renovee-au-grand-bonheur-des-populations",
+      "source_type": "press",
+      "date_or_period": "Date non déterminée"
+    }
+  ],
+  "last_verified": "2026-12-31"
+},
+
     
 {
   "id": "BF-OUA-CSPS-BISSIGHIN",
