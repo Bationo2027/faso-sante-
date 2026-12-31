@@ -805,32 +805,57 @@
 ],
 "last_verified": "2026-12-31"
 },
+    
+{
+  "id": "BF-OUA-CSPS-BISSIGHIN",
+  "name": "CSPS de Bissighin",
+  "type": "CSPS",
+  "ownership": "public",
+  "city": "Ouagadougou",
+  "district": "Sig-Noghin",
+  "sector": "Secteur 35 (à confirmer)",
+  "address": "Arrondissement 8, secteur 35, Ouagadougou (adresse précise à confirmer)",
+  "gps": null,
+  "phones": [],
+  "email": null,
+  "website": null,
+  "services": [],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Existence et activité documentées en août 2026. Statut public mentionné dans les données historiques du portail FBR du ministère de la Santé. Localisation indiquée à l'arrondissement 8, secteur 35 par une source associative. Rattachement au district sanitaire de Sig-Noghin déduit, à confirmer officiellement. Une maternité est mentionnée dans un ancien profil, mais son fonctionnement actuel n'est pas confirmé. Une activité de planification familiale a été signalée lors d'une campagne, sans confirmation de disponibilité permanente. Le dispensaire a bénéficié d'une réfection et d'un don de matériel en août 2026. Adresse précise, GPS, contacts officiels, services actuels et horaires à vérifier.",
+  "sources": [
     {
-      "id": "BF-OUA-CSPS-BISSIGHIN",
-      "name": "CSPS de Bissighin",
-      "type": "CSPS",
-      "ownership": "public",
-      "city": "Ouagadougou",
-      "district": "Sig-Nonghin",
-      "sector": null,
-      "address": null,
-      "gps": null,
-      "phones": [],
-      "email": null,
-      "website": null,
-      "services": [],
-      "opening_hours": null,
-      "verification_status": "to_verify",
-      "verification_note": "Mentionné dans le répertoire régional de 2021 ; existence, statut et fonctionnement actuels à confirmer.",
-      "sources": [
-        {
-          "title": "Répertoire des centres de santé de la région du Centre",
-          "url": "https://www.exteriores.gob.es/Embajadas/bamako/es/Comunicacion/Noticias/Documents/20210609_CENTROS%20DE%20SALUD%20EN%20REGI%C3%93N%20CENTRO_2.pdf",
-          "source_type": "institutional_document",
-          "date_or_period": "2 juin 2021"
-        }
-      ],
-      "last_verified": null
+      "title": "Burkina24 - Solidarité : les natifs d'août mettent leur anniversaire au service du CSPS de Bissighin",
+      "url": "https://burkina24.com/2026/08/30/solidarite-les-natifs-daout-mettent-leur-anniversaire-au-service-du-csps-de-bissighin/",
+      "source_type": "press",
+      "date_or_period": "30 août 2026"
+    },
+    {
+      "title": "Programme Genre - Article relatif au CSPS de Bissighin",
+      "url": "https://programme-genre.org/spip.php?article331=",
+      "source_type": "association_website",
+      "date_or_period": "Date non précisée"
+    },
+    {
+      "title": "Portail FBR du ministère de la Santé - Fiche établissement 507",
+      "url": "http://www.fbrburkina.org/data/showentity/507",
+      "source_type": "institutional_database",
+      "date_or_period": "Données 2014-2017"
+    },
+    {
+      "title": "Amicaall - Profil de l'arrondissement de Sig-Noghin",
+      "url": "http://www.amicaall.org/publications/profiles/Burkina_profiles/Brukina_profiles%202/Profil%20Sig-Noghin.pdf",
+      "source_type": "institutional_document",
+      "date_or_period": "Ancien document, date non précisée"
+    },
+    {
+      "title": "Page Facebook du district sanitaire de Sig-Noghin",
+      "url": "https://www.facebook.com/profile.php?id=100084896941909",
+      "source_type": "official_social_media",
+      "date_or_period": "Date non précisée"
     }
+  ],
+  "last_verified": "2026-12-31"
+}
   ]
 }
