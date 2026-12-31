@@ -271,7 +271,12 @@
     {
       "id": "BF-OUA-CMA-PISSY",
       "name": "CMA de Pissy",
-      "type": "CMA",
+"aliases": [
+  "CMA Pissy",
+  "Centre médical avec antenne chirurgicale de Pissy",
+  "Centre médical de Pissy"
+],
+"type": "CMA",
       "ownership": "public",
       "city": "Ouagadougou",
       "district": "Boulmiougou",
