@@ -752,32 +752,59 @@
 "last_verified": "2026-12-31"
 },
     {
-      "id": "BF-OUA-CMU-SIG-NONGHIN",
-      "name": "CMU Sig-Nongin",
-      "type": "CMU",
-      "ownership": "public",
-      "city": "Ouagadougou",
-      "district": "Sig-Nonghin",
-      "sector": null,
-      "address": null,
-      "gps": null,
-      "phones": [],
-      "email": null,
-      "website": null,
-      "services": [],
-      "opening_hours": null,
-      "verification_status": "partial",
-      "verification_note": "Structure visitée par une mission parlementaire en avril 2025 ; orthographe exacte du nom, adresse, contacts et services à confirmer.",
-      "sources": [
-        {
-          "title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
-          "url": "https://www.assembleenationale.bf/171",
-          "source_type": "institutional",
-          "date_or_period": "15 avril 2025"
-        }
-      ],
-      "last_verified": null
-    },
+"id": "BF-OUA-CMU-SIG-NONGHIN",
+"name": "CMU de Sig-Nonghin",
+"aliases": [
+"CMU Sig-Nonghin",
+"CMU Sig-Nongin",
+"CMU Sigh-Nonghin",
+"CMU du secteur 15",
+"CMU du secteur 15-Tampouy"
+],
+"type": "CMU",
+"ownership": null,
+"city": "Ouagadougou",
+"district": null,
+"sector": "Secteur 15",
+"address": "Arrondissement 3, Ouagadougou (quartier et adresse précise à confirmer)",
+"gps": null,
+"phones": [],
+"email": null,
+"website": null,
+"services": [
+"Maternité"
+],
+"opening_hours": null,
+"verification_status": "partial",
+"verification_note": "Existence et activité attestées par une visite parlementaire en avril 2025. Une publication de Sidwaya du 4 avril 2025 documente la maternité et un don de hangar, poubelles et chaise. Localisation au secteur 15, arrondissement 3. Les sources utilisent plusieurs orthographes : Sig-Nongin et Sigh-Nonghin ; le nom administratif exact reste à confirmer. L'appellation CMU du secteur 15-Tampouy est probablement liée au même établissement, sans confirmation définitive. Statut public probable, district sanitaire vraisemblablement Sig-Noghin mais rattachement non établi. Adresse précise, GPS, contacts, autres services et horaires non trouvés. Des difficultés de capacité d'accueil et des équipements défectueux avaient été signalés en 2025 ; situation actuelle inconnue.",
+"sources": [
+{
+"title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
+"url": "https://www.assembleenationale.bf/171",
+"source_type": "institutional",
+"date_or_period": "15 avril 2025"
+},
+{
+"title": "Sidwaya - La maternité du centre médical urbain de Sigh-Nonghin reçoit un hangar",
+"url": "https://www.sidwaya.info/journees-nationales-dengagement-patriotique-et-de-participation-citoyenne-la-veille-citoyenne-dote-la-maternite-du-centre-medical-urbain-de-sigh-nonghin-dun-hangar/",
+"source_type": "public_press",
+"date_or_period": "avril 2025"
+},
+{
+"title": "AllAfrica - Reprise de l'article sur la maternité de Sigh-Nonghin",
+"url": "https://fr.allafrica.com/stories/202504070297.html",
+"source_type": "press_aggregator",
+"date_or_period": "7 avril 2025"
+},
+{
+"title": "Ministère de la Fonction publique - Hôpital de district de Nongr-Massom",
+"url": "https://www.fonction-publique.gov.bf/accueil/actualites/details?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=503&cHash=6a4ea3bd101dede91fab1b75f71154b9",
+"source_type": "institutional",
+"date_or_period": "mars 2021"
+}
+],
+"last_verified": "2026-12-31"
+},
     {
       "id": "BF-OUA-CSPS-BISSIGHIN",
       "name": "CSPS de Bissighin",
