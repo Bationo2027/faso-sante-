@@ -455,32 +455,105 @@
 "last_verified": "2026-12-31"
 },
     {
-      "id": "BF-OUA-HOPITAL-SAINT-CAMILLE",
-      "name": "Hôpital Saint Camille",
-      "type": "Hôpital",
-      "ownership": "private_nonprofit",
-      "city": "Ouagadougou",
-      "district": null,
-      "sector": "Secteur 23",
-      "address": "23 avenue Babanguida, 1200 Logements, secteur 23, Ouagadougou",
-      "gps": null,
-      "phones": ["25 36 15 64"],
-      "email": "contact@saintcamillebf.net",
-      "website": "https://www.saintcamillebf.net/",
-      "services": [],
-      "opening_hours": null,
-      "verification_status": "partial",
-      "verification_note": "Adresse et contact repris de la page officielle ; services détaillés à compléter à partir de sources institutionnelles.",
-      "sources": [
-        {
-          "title": "Hôpital Saint Camille - Contact",
-          "url": "https://www.saintcamillebf.net/contactez-nous/",
-          "source_type": "official",
-          "date_or_period": "page institutionnelle consultée lors du recensement"
-        }
-      ],
-      "last_verified": null
-    },
+"id": "BF-OUA-HOPITAL-SAINT-CAMILLE",
+"name": "Hôpital Saint Camille de Ouagadougou",
+"aliases": [
+"Hôpital Saint Camille",
+"Saint Camille",
+"HOSCO"
+],
+"type": "Hôpital",
+"ownership": "private_nonprofit",
+"city": "Ouagadougou",
+"district": null,
+"sector": "Secteur 23",
+"address": "23 avenue Babanguida, secteur 23, 1200 Logements, Ouagadougou",
+"gps": null,
+"phones": [
+"25 36 12 32",
+"25 36 15 64"
+],
+"email": "contact@saintcamillebf.net",
+"website": "https://www.saintcamillebf.net/",
+"services": [
+"Urgences",
+"Chirurgie",
+"Gynécologie-obstétrique",
+"Pédiatrie",
+"Néonatologie",
+"Médecine générale",
+"Drépanocytose",
+"Odontologie",
+"Kinésithérapie",
+"Pharmacie",
+"Laboratoire",
+"Imagerie médicale",
+"Scanner",
+"IRM",
+"Cardiologie",
+"Dermatologie",
+"Gériatrie",
+"Hématologie",
+"Infectiologie",
+"Médecine interne et diabétologie",
+"Neurologie",
+"Néphrologie",
+"Pneumologie",
+"Psychiatrie",
+"Psychologie",
+"Rhumatologie",
+"Hépato-gastroentérologie",
+"Ophtalmologie"
+],
+"opening_hours": null,
+"verification_status": "partial",
+"verification_note": "Nom, reconnaissance comme hôpital, adresse, e-mail, site et services documentés sur le site officiel, notamment dans les pages publiées ou modifiées en avril et mai 2025. Le laboratoire est annoncé ouvert 24h/24 sans rendez-vous ; les urgences pédiatriques et gynéco-obstétricales sont également annoncées 24h/24. Les consultations de gynécologie sont annoncées du lundi au vendredi de 8h à 17h et le samedi de 8h à 12h. Les visites en pédiatrie et maternité sont annoncées de 12h à 14h30 et de 18h à 20h30. Contradiction relevée dans les horaires de kinésithérapie. Numéros de téléphone à tester. District, arrondissement et GPS à confirmer. Statut juridique précis à but non lucratif non établi.",
+"sources": [
+{
+"title": "Hôpital Saint Camille - Site officiel",
+"url": "https://www.saintcamillebf.net/",
+"source_type": "official",
+"date_or_period": "modifié le 8 mai 2025"
+},
+{
+"title": "Hôpital Saint Camille - Nos services",
+"url": "https://www.saintcamillebf.net/nos-services/",
+"source_type": "official",
+"date_or_period": "16 avril 2025"
+},
+{
+"title": "Hôpital Saint Camille - À propos de nous",
+"url": "https://www.saintcamillebf.net/a-propos-de-nous/",
+"source_type": "official",
+"date_or_period": "16 avril 2025"
+},
+{
+"title": "Go Africa Online - Hôpital Saint Camille de Ouagadougou",
+"url": "https://www.goa.goafrica.syazen.cloud/bf/772338-hopital-saint-camille-de-ouagadougou",
+"source_type": "business_directory",
+"date_or_period": "date non précisée"
+},
+{
+"title": "Hôpital Saint Camille - Page Facebook",
+"url": "https://www.facebook.com/hoscobf/",
+"source_type": "official_social_media",
+"date_or_period": "date non précisée"
+},
+{
+"title": "OpenStreetMap - Localisation candidate",
+"url": "https://www.openstreetmap.org/way/154490996",
+"source_type": "mapping",
+"date_or_period": "consulté le 31 décembre 2026"
+},
+{
+"title": "Mapcarta - Localisation candidate",
+"url": "https://mapcarta.com/W154490996",
+"source_type": "mapping",
+"date_or_period": "consulté le 31 décembre 2026"
+}
+],
+"last_verified": "2026-12-31"
+},
     {
       "id": "BF-OUA-HOPITAL-SCHIPHRA",
       "name": "Hôpital Protestant Schiphra",
