@@ -646,32 +646,80 @@
 "last_verified": "2026-12-31"
 },
     {
-      "id": "BF-OUA-CMU-POGBI",
-      "name": "CMU Pogbi",
-      "type": "CMU",
-      "ownership": "public",
-      "city": "Ouagadougou",
-      "district": "Baskuy",
-      "sector": null,
-      "address": null,
-      "gps": null,
-      "phones": [],
-      "email": null,
-      "website": null,
-      "services": [],
-      "opening_hours": null,
-      "verification_status": "partial",
-      "verification_note": "Structure visitée par une mission parlementaire en avril 2025 ; adresse, contacts et services à compléter.",
-      "sources": [
-        {
-          "title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
-          "url": "https://www.assembleenationale.bf/171",
-          "source_type": "institutional",
-          "date_or_period": "15 avril 2025"
-        }
-      ],
-      "last_verified": null
-    },
+"id": "BF-OUA-CMU-POGBI",
+"name": "Centre médical urbain de Pogbi",
+"aliases": [
+"CMU Pogbi",
+"Maternité Pogbi",
+"Centre médical de Pogbi",
+"CSPS du secteur 11"
+],
+"type": "CMU",
+"ownership": "public",
+"city": "Ouagadougou",
+"district": "Baskuy",
+"sector": "Secteur 9 (donnée de 2019, à confirmer)",
+"address": "Quartier Larlé, arrondissement 2 (données à actualiser)",
+"gps": null,
+"phones": [],
+"email": null,
+"website": null,
+"services": [],
+"opening_hours": null,
+"verification_status": "partial",
+"verification_note": "Existence et activité documentées par une mission parlementaire en avril 2025 et une action de rénovation du dispensaire en septembre 2025. Structure publique de premier niveau. Localisation secteur 9, arrondissement 2 et district sanitaire de Baskuy issue de données de 2019. L'appellation ancienne CSPS du secteur 11 et le nom courant maternité Pogbi sont rapportés par différentes sources. Les services maternité, dispensaire, santé maternelle et infantile, laboratoire, dépôt pharmaceutique et état civil sont documentés en 2019, mais leur disponibilité actuelle n'est pas confirmée. GPS candidat non vérifié sur place. Téléphone, e-mail, horaires et disponibilité des urgences non trouvés.",
+"sources": [
+{
+"title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
+"url": "https://www.assembleenationale.bf/171",
+"source_type": "institutional",
+"date_or_period": "15 avril 2025"
+},
+{
+"title": "Burkina24 - Asolidarity Day : action au CMU de Pogbi",
+"url": "https://burkina24.com/2025/09/26/asolidarity-day-2e-edition-le-groupe-agl-et-ses-collaborateurs-de-ouaga-font-oeuvre-utile-au-cmu-de-pogbi/",
+"source_type": "press",
+"date_or_period": "26 septembre 2025"
+},
+{
+"title": "Médecins du Monde / CEPED - Étude sur le dépistage du cancer du col de l'utérus au Burkina Faso",
+"url": "https://www.medecinsdumonde.org/app/uploads/2026/05/Etude-Depistage-CCU-etude-mixte-Burkina-FR.pdf",
+"source_type": "institutional_report",
+"date_or_period": "Données de 2019"
+},
+{
+"title": "Journal de la SAGO - Étude sur les formations sanitaires",
+"url": "http://www.jsago.org/index.php/jsago/article/download/46/34",
+"source_type": "academic",
+"date_or_period": "2018"
+},
+{
+"title": "LeFaso.net - Article sur la maternité Pogbi",
+"url": "https://lefaso.net/spip.php?article37841=",
+"source_type": "press",
+"date_or_period": "2010"
+},
+{
+"title": "Ordre des pharmaciens du Burkina Faso - Annuaire des pharmacies",
+"url": "https://ordrepharmacien.bf/index.php/service/annuaire-pharmacie/",
+"source_type": "professional_directory",
+"date_or_period": "date non précisée"
+},
+{
+"title": "OpenStreetMap - Localisation candidate",
+"url": "https://www.openstreetmap.org/way/30950120",
+"source_type": "mapping",
+"date_or_period": "consulté le 31 décembre 2026"
+},
+{
+"title": "Mapcarta - Localisation candidate",
+"url": "https://mapcarta.com/W30950120",
+"source_type": "mapping",
+"date_or_period": "consulté le 31 décembre 2026"
+}
+],
+"last_verified": "2026-12-31"
+},
     {
       "id": "BF-OUA-CMU-NONGR-MASSOM",
       "name": "CMU de Nongr-Massom",
