@@ -555,32 +555,96 @@
 "last_verified": "2026-12-31"
 },
     {
-      "id": "BF-OUA-HOPITAL-SCHIPHRA",
-      "name": "Hôpital Protestant Schiphra",
-      "type": "Hôpital",
-      "ownership": "private_nonprofit",
-      "city": "Ouagadougou",
-      "district": null,
-      "sector": null,
-      "address": "BP 01 BP 121, Ouagadougou 01 (adresse physique précise à confirmer)",
-      "gps": null,
-      "phones": ["25 33 32 29", "25 30 09 86", "25 30 09 87"],
-      "email": "contact@schiphra.org",
-      "website": "https://schiphra.org/",
-      "services": [],
-      "opening_hours": "Le site institutionnel annonce une ouverture 7j/7 et 24h/24 ; à reconfirmer avant publication.",
-      "verification_status": "partial",
-      "verification_note": "Coordonnées reprises de la page officielle ; adresse physique détaillée et services à compléter.",
-      "sources": [
-        {
-          "title": "Hôpital Protestant Schiphra - Contact",
-          "url": "https://schiphra.org/contact/",
-          "source_type": "official",
-          "date_or_period": "page institutionnelle consultée lors du recensement"
-        }
-      ],
-      "last_verified": null
-    },
+"id": "BF-OUA-HOPITAL-SCHIPHRA",
+"name": "Hôpital Protestant Schiphra",
+"aliases": [
+"Schiphra",
+"Hôpital Schiphra",
+"Centre médical Schiphra",
+"CMA Schiphra"
+],
+"type": "Hôpital",
+"ownership": "private",
+"city": "Ouagadougou",
+"district": null,
+"sector": null,
+"address": "Secteur 17, Nongremassom, au bord du barrage de Tanghin (localisation et numérotation actuelle à confirmer). Adresse postale : 01 BP 121 Ouagadougou 01.",
+"gps": null,
+"phones": [
+"25 33 32 29",
+"25 30 09 86",
+"25 30 09 87",
+"03 86 40 95"
+],
+"email": "info@schiphra.org",
+"website": "https://schiphra.org/",
+"services": [
+"Urgences",
+"Médecine générale",
+"Chirurgie",
+"Gynécologie-obstétrique",
+"Pédiatrie",
+"Cardiologie",
+"Dermatologie",
+"Diabétologie",
+"Gastro-entérologie",
+"Néphrologie",
+"Neurologie",
+"Pneumologie",
+"Rhumatologie",
+"Hémobiologie",
+"Oncologie",
+"Psychiatrie",
+"ORL",
+"Ophtalmologie",
+"Odontologie",
+"Imagerie médicale",
+"Scanner",
+"Laboratoire",
+"Anatomopathologie",
+"Kinésithérapie",
+"Pharmacie",
+"Optique",
+"Prise en charge des pieds bots",
+"Transport des malades"
+],
+"opening_hours": "Selon les horaires publiés par l'établissement : urgences, chirurgie, gynécologie-obstétrique, pédiatrie, médecine générale, imagerie, laboratoire, pharmacie et transport annoncés 24h/24 et 7j/7. Plusieurs consultations spécialisées sont organisées les jours ouvrables de 7h30 à 16h30, avec certains créneaux le samedi. Horaires à reconfirmer.",
+"verification_status": "partial",
+"verification_note": "Nom, historique de fondation en 1953 et services documentés par la présentation institutionnelle. Une centrale d'oxygène a été inaugurée le 22 juillet 2026 ; elle est annoncée comme alimentant 53 lits, quatre blocs opératoires et une salle d'endoscopie. L'établissement est présenté comme confessionnel et lié aux Assemblées de Dieu, mais son statut juridique précis n'a pas été établi. L'ancienne appellation CMA Schiphra est signalée dans un annuaire. Adresse physique, secteur actuel, arrondissement, district sanitaire et GPS à confirmer. Téléphones publiés mais non testés. L'adresse info@schiphra.org figure sur la présentation institutionnelle ; contact@schiphra.org apparaît sur une ancienne page de contact. Horaires et disponibilité effective des urgences à reconfirmer directement auprès de l'hôpital.",
+"sources": [
+{
+"title": "Hôpital Protestant Schiphra - Présentation institutionnelle",
+"url": "https://schiphra.org/presentation/",
+"source_type": "official",
+"date_or_period": "date non précisée, consultée le 31 décembre 2026"
+},
+{
+"title": "Hôpital Protestant Schiphra - Ancienne page de contact",
+"url": "http://schiphra.org/contact/",
+"source_type": "official",
+"date_or_period": "date non précisée"
+},
+{
+"title": "Bulletin Santé - L'hôpital Schiphra renforce son autonomie avec une centrale d'oxygène",
+"url": "https://www.bulletinsante.net/lhopital-schiphra-renforce-son-autonomie-une-centrale-doxygene-nee-dune-urgence-devient-realite/",
+"source_type": "press",
+"date_or_period": "24 juillet 2026"
+},
+{
+"title": "KinaMap - Centre médical Schiphra",
+"url": "https://www.kinamap.com/burkina-faso/ouagadougou/centre-medical-schiphra-cma",
+"source_type": "business_directory",
+"date_or_period": "date non précisée"
+},
+{
+"title": "LeFaso.net - Article sur Schiphra",
+"url": "https://lefaso.net/spip.php?article136920=",
+"source_type": "press",
+"date_or_period": "date non précisée"
+}
+],
+"last_verified": "2026-12-31"
+},
     {
       "id": "BF-OUA-CMU-POGBI",
       "name": "CMU Pogbi",
