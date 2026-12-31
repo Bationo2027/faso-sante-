@@ -931,6 +931,54 @@
     }
   ],
   "last_verified": "2026-12-31"
+},{
+  "id": "BF-OUA-CMA-SAGLTAABA",
+  "name": "Centre médical avec antenne chirurgicale de l’association Sagltaaba pour l’épanouissement de la femme et de la jeune fille (ASEFF)",
+  "aliases": [
+    "CMA Sagltaaba",
+    "Centre médical Sagltaaba",
+    "Centre médical ASEFF",
+    "CMA ASEFF",
+    "Association Sagltaaba"
+  ],
+  "type": "CMA",
+  "ownership": "private_nonprofit",
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": "Secteur 17",
+  "address": "Tanghin, arrondissement 4 (localisation historique de 2018, à reconfirmer ; une source mentionne également Kamboincé)",
+  "gps": null,
+  "phones": [
+    "70 25 28 18",
+    "70 30 88 74"
+  ],
+  "email": null,
+  "website": null,
+  "services": [],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "L'existence du Centre médical avec antenne chirurgicale de l'association Sagltaaba pour l'épanouissement de la femme et de la jeune fille (ASEFF) est confirmée par le ministère de la Santé, qui rapporte son inauguration officielle le 11 avril 2026. Burkina24 documente son historique : CSPS autorisé en 2006 puis devenu centre médical en 2013. La localisation de Tanghin, secteur 17, arrondissement 4 provient d'une source de 2018 et reste à reconfirmer. Un ancien annuaire mentionne Kamboincé, ce qui crée une contradiction géographique. Les téléphones proviennent d'un annuaire ancien et n'ont pas été testés. Le district sanitaire, l'adresse précise, le GPS, les services actuels, les horaires et les urgences restent à vérifier.",
+  "sources": [
+    {
+      "title": "Ministère de la Santé – Inauguration du centre médical de l'association Sagltaaba",
+      "url": "https://sante.gov.bf/detail?cHash=294548bea12d276f6efaf73272f33922&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=1112",
+      "source_type": "institutional",
+      "date_or_period": "11 avril 2026"
+    },
+    {
+      "title": "Burkina24 – Santé au Burkina : gratuité de soins à l'association Sagltaaba",
+      "url": "https://burkina24.com/2018/12/20/sante-au-burkina-gratuite-de-soins-a-lassociation-sagltaaba/",
+      "source_type": "press",
+      "date_or_period": "20 décembre 2018"
+    },
+    {
+      "title": "Infossante – Centre médical Sagltaaba ASEFF",
+      "url": "https://infossante.net/centre-medical-sagltaaba-aseff-312/",
+      "source_type": "directory",
+      "date_or_period": "Ancien, date non déterminée"
+    }
+  ],
+  "last_verified": "2026-12-31"
 },
 
 
