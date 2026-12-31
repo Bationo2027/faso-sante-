@@ -805,6 +805,51 @@
 ],
 "last_verified": "2026-12-31"
 },
+{
+  "id": "BF-OUA-CMA-COMPASSION",
+  "name": "Centre médical avec antenne chirurgicale La Compassion",
+  "aliases": [
+    "CMA La Compassion",
+    "Centre médical La Compassion",
+    "Centre Médical Compassion",
+    "La Compassion Tanghin"
+  ],
+  "type": "CMA",
+  "ownership": "private",
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": "Secteur 17",
+  "address": "Quartier Tanghin, arrondissement 4 (adresse précise à confirmer)",
+  "gps": null,
+  "phones": ["25 48 24 24"],
+  "email": null,
+  "website": null,
+  "services": [],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Une étude universitaire de 2014 identifie le Centre médical avec antenne chirurgicale La Compassion, créé en 2005, situé à Tanghin, secteur 17, arrondissement 4. Elle le décrit comme privé à but humanitaire et semi-privé. Les services recensés à l'époque ne sont pas considérés comme actuels. Le CNAMU mentionne un Centre Médical Compassion dans le secteur 17, probablement le même établissement. Le numéro 25 48 24 24 provient d'un annuaire non daté et n'a pas été testé. Statut juridique exact, district sanitaire, activité actuelle, adresse précise, GPS, services et horaires à confirmer.",
+  "sources": [
+    {
+      "title": "2iE – Étude sur les formations sanitaires privées de Ouagadougou",
+      "url": "https://documentation.2ie-edu.org/cdi2ie/opac_css/doc_num.php?explnum_id=3256",
+      "source_type": "academic_document",
+      "date_or_period": "Enquête de 2014"
+    },
+    {
+      "title": "KinaMap – Centre médical La Compassion",
+      "url": "https://www.kinamap.com/burkina-faso/ouagadougou/centre-medical-la-compassion",
+      "source_type": "directory",
+      "date_or_period": "Non daté"
+    },
+    {
+      "title": "CNAMU – Liste des structures sanitaires privées de la région du Kadiogo",
+      "url": "https://cnamu.bf/index.php/blog/actualite/prestations-du-ramu-liste-des-structures-sanitaires-privees-de-la-region-du-kadiogo",
+      "source_type": "institutional",
+      "date_or_period": "Date non déterminée"
+    }
+  ],
+  "last_verified": "2026-12-31"
+},
 
 {
   "id": "BF-OUA-CSPS-WAYALGHIN",
