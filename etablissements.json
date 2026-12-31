@@ -307,36 +307,73 @@
       "last_verified": null
     },
     {
-      "id": "BF-OUA-CMA-KOSSODO",
-      "name": "CMA de Kossodo",
+"id": "BF-OUA-CMA-KOSSODO",
+"name": "CMA de Kossodo",
 "aliases": [
-  "CMA Kossodo",
-  "Kossodo"
+"CMA Kossodo",
+"Kossodo",
+"Centre médical avec antenne chirurgicale de Kossodo"
 ],
-      "type": "CMA",
-      "ownership": "public",
-      "city": "Ouagadougou",
-      "district": "Nongr-Massom",
-      "sector": null,
-      "address": null,
-      "gps": null,
-      "phones": [],
-      "email": null,
-      "website": null,
-      "services": [],
-      "opening_hours": null,
-      "verification_status": "to_verify",
-      "verification_note": "Mentionné dans le répertoire régional de 2021. District administratif, fonctionnement actuel, adresse précise, contacts, services et coordonnées GPS à confirmer.",
-      "sources": [
-        {
-          "title": "Répertoire des centres de santé de la région du Centre",
-          "url": "https://www.exteriores.gob.es/Embajadas/bamako/es/Comunicacion/Noticias/Documents/20210609_CENTROS%20DE%20SALUD%20EN%20REGI%C3%93N%20CENTRO_2.pdf",
-          "source_type": "institutional_document",
-          "date_or_period": "2 juin 2021"
-        }
-      ],
-      "last_verified": null
-    },
+"type": "CMA",
+"ownership": "public",
+"city": "Ouagadougou",
+"district": "Nongr-Massom",
+"sector": null,
+"address": null,
+"gps": null,
+"phones": [],
+"email": null,
+"website": null,
+"services": [],
+"opening_hours": null,
+"verification_status": "partial",
+"verification_note": "Existence et activité appuyées par plusieurs publications, notamment une activité liée aux visites médicales d'aptitude au Hadj en 2026 et une journée de salubrité en 2025. Le district Nongr-Massom est rapporté par les sources consultées, mais reste à confirmer officiellement. Secteur, adresse précise et coordonnées GPS non confirmés. Téléphone, e-mail, site Internet, horaires et services médicaux actuels à vérifier. La fonction chirurgicale actuelle n'est pas confirmée.",
+"sources": [
+{
+"title": "Ministère de la Santé - Publication concernant le CMA de Kossodo",
+"url": "https://www.sante.gov.bf/detail?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=702&cHash=38df9268799524e70618335999e81e07",
+"source_type": "institutional_document",
+"date_or_period": "août 2021"
+},
+{
+"title": "Sidwaya - Hadj 2026 : obtention du certificat d'aptitude",
+"url": "https://www.sidwaya.info/hadj-2026-des-pelerins-sactivent-pour-lobtention-du-certificat-daptitude/",
+"source_type": "news_article",
+"date_or_period": "2026"
+},
+{
+"title": "Burkina24 - Journée de salubrité au CMA de Kossodo",
+"url": "https://burkina24.com/2025/11/15/cma-de-kossodo-african-initiative-tient-une-journee-de-salubrite/",
+"source_type": "news_article",
+"date_or_period": "15 novembre 2025"
+},
+{
+"title": "Afrikpresse - Opération ville propre au CMA de Kossodo",
+"url": "https://afrikpresse.com/operation-ville-propre-african-initiative-et-ses-partenaires-au-cma-de-kossodo/",
+"source_type": "news_article",
+"date_or_period": "novembre 2025"
+},
+{
+"title": "Info-Clipper - Centre médical avec antenne chirurgicale de Kossodo",
+"url": "https://www.info-clipper.com/fr/entreprise/burkina-faso/centre-medical-avec-antenne-chirurgicale-de-kossodo.bfd9a8a60.html",
+"source_type": "business_directory",
+"date_or_period": null
+},
+{
+"title": "Mapcarta - Localisation cartographique de Kossodo",
+"url": "https://mapcarta.com/N8378542117",
+"source_type": "mapping",
+"date_or_period": null
+},
+{
+"title": "Kaceto - Publication mentionnant le CMA de Kossodo",
+"url": "https://kaceto.net/spip.php?article13558",
+"source_type": "news_article",
+"date_or_period": null
+}
+],
+"last_verified": "2026-12-31"
+},
     {
       "id": "BF-OUA-CMA-PAUL-VI",
       "name": "Centre médical Paul VI",
