@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "project": "Faso Santé",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "notes": [
     "Répertoire de travail : ne pas considérer les fiches comme publiables sans validation.",
     "Les champs inconnus restent null ou vides ; ne jamais inventer une adresse, un téléphone, des coordonnées GPS ou des services.",
@@ -15,268 +15,268 @@
     "unverified": "Aucune source suffisante pour confirmer l'information."
   },
   "facility_types": [
-  "CHU",
-  "CHR",
-  "Hôpital",
-  "CMA",
-  "CMC",
-  "CMU",
-  "CSPS",
-  "Centre médical",
-  "Clinique"
-],
+    "CHU",
+    "CHR",
+    "Hôpital",
+    "CMA",
+    "CMC",
+    "CMU",
+    "CSPS",
+    "Centre médical",
+    "Clinique",
+    "Polyclinique"
+  ],
   "facilities": [
-{
-  "id": "BF-OUA-CHU-YALGADO",
-  "name": "Centre Hospitalier Universitaire Yalgado Ouédraogo",
-"aliases": [
-  "Yalgado",
-  "CHU Yalgado",
-  "Hôpital Yalgado"
-],
-  "type": "CHU",
-  "ownership": "public",
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": null,
-  "address": null,
-  "gps": null,
-  "phones": [
-    "+226 25 31 16 55",
-    "+226 25 31 16 56",
-    "+226 25 31 16 57"
-  ],
-  "email": "chuyobf@gmail.com",
-  "website": "https://chuyobf.org",
-  "services": [
-    "Médecine et spécialités",
-    "Chirurgie et spécialités",
-    "Laboratoires",
-    "Radiologie et médecine nucléaire",
-    "Anesthésie-réanimation",
-    "Odonto-stomatologie",
-    "Gynécologie-obstétrique",
-    "Pédiatrie",
-    "Pharmacie hospitalière",
-    "Santé publique"
-  ],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Coordonnées de contact issues de la page officielle. Adresse physique exacte non retenue en raison de divergences entre annuaires. Coordonnées GPS et horaires à confirmer.",
-  "sources": [
     {
-      "title": "CHU Yalgado Ouédraogo - Contact",
-      "url": "https://chuyobf.org/contact/",
-      "source_type": "official",
-      "date_or_period": "Page consultée dans la recherche du 30 décembre 2026"
+      "id": "BF-OUA-CHU-YALGADO",
+      "name": "Centre Hospitalier Universitaire Yalgado Ouédraogo",
+      "aliases": [
+        "Yalgado",
+        "CHU Yalgado",
+        "Hôpital Yalgado"
+      ],
+      "type": "CHU",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [
+        "+226 25 31 16 55",
+        "+226 25 31 16 56",
+        "+226 25 31 16 57"
+      ],
+      "email": "chuyobf@gmail.com",
+      "website": "https://chuyobf.org",
+      "services": [
+        "Médecine et spécialités",
+        "Chirurgie et spécialités",
+        "Laboratoires",
+        "Radiologie et médecine nucléaire",
+        "Anesthésie-réanimation",
+        "Odonto-stomatologie",
+        "Gynécologie-obstétrique",
+        "Pédiatrie",
+        "Pharmacie hospitalière",
+        "Santé publique"
+      ],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Coordonnées de contact issues de la page officielle. Adresse physique exacte non retenue en raison de divergences entre annuaires. Coordonnées GPS et horaires à confirmer.",
+      "sources": [
+        {
+          "title": "CHU Yalgado Ouédraogo - Contact",
+          "url": "https://chuyobf.org/contact/",
+          "source_type": "official",
+          "date_or_period": "Page consultée dans la recherche du 30 décembre 2026"
+        },
+        {
+          "title": "Medpages - CHU Yalgado Ouédraogo",
+          "url": "https://www.medpages.info/sf/index.php?page=organisation&orgcode=375764",
+          "source_type": "directory",
+          "date_or_period": "Date non précisée"
+        },
+        {
+          "title": "AllAfrica - Actualité du CHU Yalgado",
+          "url": "https://fr.allafrica.com/stories/202602020800.html",
+          "source_type": "press",
+          "date_or_period": "Février 2026"
+        }
+      ],
+      "last_verified": "2026-12-30"
     },
     {
-      "title": "Medpages - CHU Yalgado Ouédraogo",
-      "url": "https://www.medpages.info/sf/index.php?page=organisation&orgcode=375764",
-      "source_type": "directory",
-      "date_or_period": "Date non précisée"
+      "id": "BF-OUA-CHU-BOGODOGO",
+      "name": "Centre Hospitalier Universitaire de Bogodogo",
+      "aliases": [
+        "CHU Bogodogo",
+        "Hôpital de Bogodogo",
+        "Bogodogo"
+      ],
+      "type": "CHU",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Bogodogo",
+      "sector": "51",
+      "address": "Secteur 51, arrondissement 11, côté est de l'ancien Laboratoire National de Santé Publique (Karpala)",
+      "gps": null,
+      "phones": [
+        "+226 25 37 10 16",
+        "+226 25 37 10 17"
+      ],
+      "email": "infos@chubogodogo.gov.bf",
+      "website": "https://chubogodogo.gov.bf",
+      "services": [
+        "Urgences",
+        "Pédiatrie",
+        "Néonatologie",
+        "Médecine interne",
+        "Chirurgie",
+        "Imagerie médicale",
+        "Réanimation",
+        "Cardiologie",
+        "Neurologie",
+        "Oncologie-hématologie"
+      ],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Coordonnées et localisation administrative rapportées par le site officiel. GPS non confirmé. Certaines sources secondaires donnent des coordonnées ou adresses contradictoires. Horaires à confirmer.",
+      "sources": [
+        {
+          "title": "CHU de Bogodogo - Site officiel",
+          "url": "https://chubogodogo.gov.bf/",
+          "source_type": "official",
+          "date_or_period": "Page consultée dans la recherche du 30 décembre 2026"
+        },
+        {
+          "title": "Joffres - Document relatif au CHU Bogodogo",
+          "url": "https://www.joffres.net/appeloffre/appel-d-offres-ouvert-pour-le-recrutement-d-un-bureau-d-etudes-ou-groupement-de-bureaux-d-etudes-pour-la-realisation-d-etudes-techniques-et-suivi-controle-des-travaux-d-amenagement-des-caniveaux-exterieurs-au-profit-du-chu-bogodogo",
+          "source_type": "institutional",
+          "date_or_period": "Date à confirmer"
+        },
+        {
+          "title": "AllAfrica - Actualité du CHU Bogodogo",
+          "url": "https://fr.allafrica.com/stories/202602020800.html",
+          "source_type": "press",
+          "date_or_period": "Février 2026"
+        }
+      ],
+      "last_verified": "2026-12-30"
     },
     {
-      "title": "AllAfrica - Actualité du CHU Yalgado",
-      "url": "https://fr.allafrica.com/stories/202602020800.html",
-      "source_type": "press",
-      "date_or_period": "Février 2026"
-    }
-  ],
-  "last_verified": "2026-12-30"
-},
-{
-  "id": "BF-OUA-CHU-BOGODOGO",
-    "name": "Centre Hospitalier Universitaire de Bogodogo",
-  "aliases": [
-    "CHU Bogodogo",
-    "Hôpital de Bogodogo",
-    "Bogodogo"
-  ],
-  "type": "CHU",
-  "ownership": "public",
-  "city": "Ouagadougou",
-  "district": "Bogodogo",
-  "sector": "51",
-  "address": "Secteur 51, arrondissement 11, côté est de l'ancien Laboratoire National de Santé Publique (Karpala)",
-  "gps": null,
-  "phones": [
-    "+226 25 37 10 16",
-    "+226 25 37 10 17"
-  ],
-  "email": "infos@chubogodogo.gov.bf",
-  "website": "https://chubogodogo.gov.bf",
-  "services": [
-    "Urgences",
-    "Pédiatrie",
-    "Néonatologie",
-    "Médecine interne",
-    "Chirurgie",
-    "Imagerie médicale",
-    "Réanimation",
-    "Cardiologie",
-    "Neurologie",
-    "Oncologie-hématologie"
-  ],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Coordonnées et localisation administrative rapportées par le site officiel. GPS non confirmé. Certaines sources secondaires donnent des coordonnées ou adresses contradictoires. Horaires à confirmer.",
-  "sources": [
-    {
-      "title": "CHU de Bogodogo - Site officiel",
-      "url": "https://chubogodogo.gov.bf/",
-      "source_type": "official",
-      "date_or_period": "Page consultée dans la recherche du 30 décembre 2026"
+      "id": "BF-OUA-CHU-CDG",
+      "name": "Centre Hospitalier Universitaire Pédiatrique Charles de Gaulle",
+      "aliases": [
+        "CHU Charles de Gaulle",
+        "Hôpital pédiatrique Charles de Gaulle",
+        "Hôpital Charles de Gaulle",
+        "CHUP-CDG"
+      ],
+      "type": "CHU",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Bogodogo",
+      "sector": "44",
+      "address": "Intersection du boulevard des Tansoba et de l'avenue Charles de Gaulle",
+      "gps": null,
+      "phones": [
+        "+226 25 36 67 76",
+        "+226 25 36 67 79"
+      ],
+      "email": null,
+      "website": "http://hopitalpediatrique.bf",
+      "services": [
+        "Urgences pédiatriques",
+        "Chirurgie pédiatrique",
+        "Imagerie médicale",
+        "Médecine",
+        "Laboratoire",
+        "Réanimation",
+        "Bloc opératoire"
+      ],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Localisation et services rapportés par le site de l'établissement. Numéros de téléphone issus d'un annuaire et à confirmer directement. Des divergences existent entre les sources concernant le secteur et l'arrondissement. Activité actuelle à confirmer.",
+      "sources": [
+        {
+          "title": "Hôpital pédiatrique Charles de Gaulle - Présentation",
+          "url": "http://hopitalpediatrique.bf/spip.php?article2",
+          "source_type": "official",
+          "date_or_period": "Date non précisée"
+        },
+        {
+          "title": "Vista Assurances - Annuaire des établissements",
+          "url": "https://vista-assurances.com/bf/wp-content/uploads/sites/2/2026/09/13071_VISTA_ASSURANCES_WEBSITE_DEVELOPMENT_2025_Contents-Page_A4_May_P_FR_V7_HR.pdf",
+          "source_type": "directory",
+          "date_or_period": "Septembre 2026"
+        },
+        {
+          "title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
+          "url": "https://www.assembleenationale.bf/171",
+          "source_type": "institutional",
+          "date_or_period": "15 avril 2025"
+        }
+      ],
+      "last_verified": "2026-12-30"
     },
     {
-      "title": "Joffres - Document relatif au CHU Bogodogo",
-      "url": "https://www.joffres.net/appeloffre/appel-d-offres-ouvert-pour-le-recrutement-d-un-bureau-d-etudes-ou-groupement-de-bureaux-d-etudes-pour-la-realisation-d-etudes-techniques-et-suivi-controle-des-travaux-d-amenagement-des-caniveaux-exterieurs-au-profit-du-chu-bogodogo",
-      "source_type": "institutional",
-      "date_or_period": "Date à confirmer"
+      "id": "BF-OUA-CHU-TENGANDOGO",
+      "name": "Centre Hospitalier Universitaire de Tengandogo",
+      "aliases": [
+        "CHU Tengandogo",
+        "Hôpital de Tengandogo",
+        "Tengandogo",
+        "Hôpital national Blaise Compaoré"
+      ],
+      "type": "CHU",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": null,
+      "address": "Tengandogo, entrée sud de Ouagadougou",
+      "gps": null,
+      "phones": [
+        "+226 25 49 09 00"
+      ],
+      "email": "info@hnbc-bf.org",
+      "website": "http://www.hnbc-bf.org",
+      "services": [
+        "Urgences",
+        "Médecine et spécialités",
+        "Chirurgie et spécialités",
+        "Chirurgie cardiaque",
+        "Neurochirurgie",
+        "Imagerie médicale",
+        "Pharmacie",
+        "Laboratoire"
+      ],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Activité documentée par une source de presse en février 2025. Téléphone, email, site web et liste des services à confirmer auprès de l'établissement. Coordonnées GPS et localisation administrative précises non confirmées.",
+      "sources": [
+        {
+          "title": "Journées scientifiques du CHU de Tengandogo",
+          "url": "https://journees-scientifiques-du-chut.org/",
+          "source_type": "institutional",
+          "date_or_period": "Date à confirmer"
+        },
+        {
+          "title": "KinaMap - CHU Tengandogo",
+          "url": "https://www.kinamap.com/burkina-faso/ouagadougou/chu-tingandogo",
+          "source_type": "directory",
+          "date_or_period": "Date non précisée"
+        },
+        {
+          "title": "Santé Tropicale - CHU de Tengandogo",
+          "url": "https://www.santetropicale.com/actus.asp?id=11482&action=lire",
+          "source_type": "press",
+          "date_or_period": "Octobre 2010"
+        },
+        {
+          "title": "AllAfrica - Actualité du CHU de Tengandogo",
+          "url": "https://fr.allafrica.com/stories/202502280284.html",
+          "source_type": "press",
+          "date_or_period": "Février 2025"
+        },
+        {
+          "title": "Présidence du Faso - Inauguration du centre de cancérologie du CHU Tengandogo",
+          "url": "https://www.presidencedufaso.bf/inauguration-du-centre-de-cancerologie-du-chu-tengandogo/",
+          "source_type": "official",
+          "date_or_period": "Date à confirmer"
+        }
+      ],
+      "last_verified": "2026-12-30"
     },
-    {
-      "title": "AllAfrica - Actualité du CHU Bogodogo",
-      "url": "https://fr.allafrica.com/stories/202602020800.html",
-      "source_type": "press",
-      "date_or_period": "Février 2026"
-    }
-  ],
-  "last_verified": "2026-12-30"
-},
-{
-  "id": "BF-OUA-CHU-CDG",
-    "name": "Centre Hospitalier Universitaire Pédiatrique Charles de Gaulle",
-  "aliases": [
-    "CHU Charles de Gaulle",
-    "Hôpital pédiatrique Charles de Gaulle",
-    "Hôpital Charles de Gaulle",
-    "CHUP-CDG"
-  ],
-  "type": "CHU",
-  "ownership": "public",
-  "city": "Ouagadougou",
-  "district": "Bogodogo",
-  "sector": "44",
-  "address": "Intersection du boulevard des Tansoba et de l'avenue Charles de Gaulle",
-  "gps": null,
-  "phones": [
-    "+226 25 36 67 76",
-    "+226 25 36 67 79"
-  ],
-  "email": null,
-  "website": "http://hopitalpediatrique.bf",
-  "services": [
-    "Urgences pédiatriques",
-    "Chirurgie pédiatrique",
-    "Imagerie médicale",
-    "Médecine",
-    "Laboratoire",
-    "Réanimation",
-    "Bloc opératoire"
-  ],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Localisation et services rapportés par le site de l'établissement. Numéros de téléphone issus d'un annuaire et à confirmer directement. Des divergences existent entre les sources concernant le secteur et l'arrondissement. Activité actuelle à confirmer.",
-  "sources": [
-    {
-      "title": "Hôpital pédiatrique Charles de Gaulle - Présentation",
-      "url": "http://hopitalpediatrique.bf/spip.php?article2",
-      "source_type": "official",
-      "date_or_period": "Date non précisée"
-    },
-    {
-      "title": "Vista Assurances - Annuaire des établissements",
-      "url": "https://vista-assurances.com/bf/wp-content/uploads/sites/2/2026/09/13071_VISTA_ASSURANCES_WEBSITE_DEVELOPMENT_2025_Contents-Page_A4_May_P_FR_V7_HR.pdf",
-      "source_type": "directory",
-      "date_or_period": "Septembre 2026"
-    },
-    {
-      "title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
-      "url": "https://www.assembleenationale.bf/171",
-      "source_type": "institutional",
-      "date_or_period": "15 avril 2025"
-    }
-  ],
-  "last_verified": "2026-12-30"
-},
-{
-  "id": "BF-OUA-CHU-TENGANDOGO",
-    "name": "Centre Hospitalier Universitaire de Tengandogo",
-  "aliases": [
-    "CHU Tengandogo",
-    "Hôpital de Tengandogo",
-    "Tengandogo",
-    "Hôpital national Blaise Compaoré"
-  ],
-  "type": "CHU",
-  "ownership": "public",
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": null,
-  "address": "Tengandogo, entrée sud de Ouagadougou",
-  "gps": null,
-  "phones": [
-    "+226 25 49 09 00"
-  ],
-  "email": "info@hnbc-bf.org",
-  "website": "http://www.hnbc-bf.org",
-  "services": [
-    "Urgences",
-    "Médecine et spécialités",
-    "Chirurgie et spécialités",
-    "Chirurgie cardiaque",
-    "Neurochirurgie",
-    "Imagerie médicale",
-    "Pharmacie",
-    "Laboratoire"
-  ],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Activité documentée par une source de presse en février 2025. Téléphone, email, site web et liste des services à confirmer auprès de l'établissement. Coordonnées GPS et localisation administrative précises non confirmées.",
-  "sources": [
-    {
-      "title": "Journées scientifiques du CHU de Tengandogo",
-      "url": "https://journees-scientifiques-du-chut.org/",
-      "source_type": "institutional",
-      "date_or_period": "Date à confirmer"
-    },
-    {
-      "title": "KinaMap - CHU Tengandogo",
-      "url": "https://www.kinamap.com/burkina-faso/ouagadougou/chu-tingandogo",
-      "source_type": "directory",
-      "date_or_period": "Date non précisée"
-    },
-    {
-      "title": "Santé Tropicale - CHU de Tengandogo",
-      "url": "https://www.santetropicale.com/actus.asp?id=11482&action=lire",
-      "source_type": "press",
-      "date_or_period": "Octobre 2010"
-    },
-    {
-      "title": "AllAfrica - Actualité du CHU de Tengandogo",
-      "url": "https://fr.allafrica.com/stories/202502280284.html",
-      "source_type": "press",
-      "date_or_period": "Février 2025"
-    },
-    {
-      "title": "Présidence du Faso - Inauguration du centre de cancérologie du CHU Tengandogo",
-      "url": "https://www.presidencedufaso.bf/inauguration-du-centre-de-cancerologie-du-chu-tengandogo/",
-      "source_type": "official",
-      "date_or_period": "Date à confirmer"
-    }
-  ],
-  "last_verified": "2026-12-30"
-}
-,
     {
       "id": "BF-OUA-CMA-PISSY",
       "name": "CMA de Pissy",
-"aliases": [
-  "CMA Pissy",
-  "Centre médical avec antenne chirurgicale de Pissy",
-  "Centre médical de Pissy"
-],
-"type": "CMA",
+      "aliases": [
+        "CMA Pissy",
+        "Centre médical avec antenne chirurgicale de Pissy",
+        "Centre médical de Pissy"
+      ],
+      "type": "CMA",
       "ownership": "public",
       "city": "Ouagadougou",
       "district": "Boulmiougou",
@@ -307,1351 +307,1327 @@
       "last_verified": "2026-12-31"
     },
     {
-"id": "BF-OUA-CMA-KOSSODO",
-"name": "CMA de Kossodo",
-"aliases": [
-"CMA Kossodo",
-"Kossodo",
-"Centre médical avec antenne chirurgicale de Kossodo"
-],
-"type": "CMA",
-"ownership": "public",
-"city": "Ouagadougou",
-"district": "Nongr-Massom",
-"sector": null,
-"address": null,
-"gps": null,
-"phones": [],
-"email": null,
-"website": null,
-"services": [],
-"opening_hours": null,
-"verification_status": "partial",
-"verification_note": "Existence et activité appuyées par plusieurs publications, notamment une activité liée aux visites médicales d'aptitude au Hadj en 2026 et une journée de salubrité en 2025. Le district Nongr-Massom est rapporté par les sources consultées, mais reste à confirmer officiellement. Secteur, adresse précise et coordonnées GPS non confirmés. Téléphone, e-mail, site Internet, horaires et services médicaux actuels à vérifier. La fonction chirurgicale actuelle n'est pas confirmée.",
-"sources": [
-{
-"title": "Ministère de la Santé - Publication concernant le CMA de Kossodo",
-"url": "https://www.sante.gov.bf/detail?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=702&cHash=38df9268799524e70618335999e81e07",
-"source_type": "institutional_document",
-"date_or_period": "août 2021"
-},
-{
-"title": "Sidwaya - Hadj 2026 : obtention du certificat d'aptitude",
-"url": "https://www.sidwaya.info/hadj-2026-des-pelerins-sactivent-pour-lobtention-du-certificat-daptitude/",
-"source_type": "news_article",
-"date_or_period": "2026"
-},
-{
-"title": "Burkina24 - Journée de salubrité au CMA de Kossodo",
-"url": "https://burkina24.com/2025/11/15/cma-de-kossodo-african-initiative-tient-une-journee-de-salubrite/",
-"source_type": "news_article",
-"date_or_period": "15 novembre 2025"
-},
-{
-"title": "Afrikpresse - Opération ville propre au CMA de Kossodo",
-"url": "https://afrikpresse.com/operation-ville-propre-african-initiative-et-ses-partenaires-au-cma-de-kossodo/",
-"source_type": "news_article",
-"date_or_period": "novembre 2025"
-},
-{
-"title": "Info-Clipper - Centre médical avec antenne chirurgicale de Kossodo",
-"url": "https://www.info-clipper.com/fr/entreprise/burkina-faso/centre-medical-avec-antenne-chirurgicale-de-kossodo.bfd9a8a60.html",
-"source_type": "business_directory",
-"date_or_period": null
-},
-{
-"title": "Mapcarta - Localisation cartographique de Kossodo",
-"url": "https://mapcarta.com/N8378542117",
-"source_type": "mapping",
-"date_or_period": null
-},
-{
-"title": "Kaceto - Publication mentionnant le CMA de Kossodo",
-"url": "https://kaceto.net/spip.php?article13558",
-"source_type": "news_article",
-"date_or_period": null
-}
-],
-"last_verified": "2026-12-31"
-},
-    {
-"id": "BF-OUA-CMA-PAUL-VI",
-"name": "Hôpital Paul VI",
-"aliases": [
-"Centre médical Paul VI",
-"CMA Paul VI",
-"Hôpital Paul VI Ouagadougou"
-],
-"type": "Hôpital",
-"ownership": null,
-"city": "Ouagadougou",
-"district": null,
-"sector": "Secteur 22",
-"address": "Axe Ouagadougou-Kongoussi, quartier Tampouy, secteur 22 (à confirmer)",
-"gps": null,
-"phones": [],
-"email": null,
-"website": null,
-"services": [
-"Chirurgie",
-"Imagerie médicale",
-"Ophtalmologie",
-"Consultations spécialisées",
-"Laboratoire"
-],
-"opening_hours": null,
-"verification_status": "partial",
-"verification_note": "Le passage du CMA Paul VI au statut d'hôpital a été annoncé par ses responsables vers 2019. Une publication de mars 2026 rapporte un nouveau bloc opératoire, un scanner et des équipements de radiologie. Les services indiqués sont rapportés par des sources de 2026, mais leur disponibilité actuelle reste à confirmer directement. Anciennes coordonnées téléphoniques contradictoires : ne pas publier avant confirmation. District sanitaire, arrondissement, GPS exact, horaires et modalités d'accueil à vérifier.",
-"sources": [
-{
-"title": "Sidwaya - Le CMA Paul VI érigé en hôpital",
-"url": "https://www.sidwaya.info/sante-publique-le-cma-paul-vi-erige-en-hopital/",
-"source_type": "news_article",
-"date_or_period": "vers 2019"
-},
-{
-"title": "Domipresen - Mission des sœurs de la communauté Paul-Hélène de Kossoghin",
-"url": "https://www.domipresen.com/index.php/fr/nouvelles-evenements/3199-mission-des-soeurs-de-la-communaute-paul-helene-de-kossoghin-fr",
-"source_type": "institutional_publication",
-"date_or_period": "mars 2026"
-},
-{
-"title": "Lefaso.net - Équipements et modernisation de l'Hôpital Paul VI",
-"url": "https://lefaso.net/spip.php?article145180=",
-"source_type": "news_article",
-"date_or_period": "20 mars 2026"
-},
-{
-"title": "Archidiocèse de Ouagadougou - Centre médical Paul VI",
-"url": "https://catholique.bf/archidiocese/9-paroisses-et-institutions/12-institutions/82-centre-medical-paul-vi/234-le-centre-medical-paul-vi-oeuvre-de-l-eglise-diocesaine-de-ouagadougou-au-service-de-l-homme",
-"source_type": "official_institutional",
-"date_or_period": "page institutionnelle, date non précisée"
-},
-{
-"title": "OpenStreetMap - Localisation candidate",
-"url": "https://www.openstreetmap.org/way/30956478",
-"source_type": "mapping",
-"date_or_period": "consulté le 31 décembre 2026"
-},
-{
-"title": "Mapcarta - Localisation candidate",
-"url": "https://mapcarta.com/36146974",
-"source_type": "mapping",
-"date_or_period": "consulté le 31 décembre 2026"
-},
-{
-"title": "Go Africa Online - Annuaire du Centre médical Paul VI",
-"url": "https://www.goafricaonline.com/bf/563388-centre-medical-paul-vi-ouagadougou-burkina-faso",
-"source_type": "business_directory",
-"date_or_period": "date non précisée"
-},
-{
-"title": "Vista Assurances - Répertoire des établissements",
-"url": "https://vista-assurances.com/bf/wp-content/uploads/sites/2/2026/09/13071_VISTA_ASSURANCES_WEBSITE_DEVELOPMENT_2025_Contents-Page_A4_May_P_FR_V7_HR.pdf",
-"source_type": "institutional_document",
-"date_or_period": "septembre 2026"
-}
-],
-"last_verified": "2026-12-31"
-},
-    {
-"id": "BF-OUA-HOPITAL-SAINT-CAMILLE",
-"name": "Hôpital Saint Camille de Ouagadougou",
-"aliases": [
-"Hôpital Saint Camille",
-"Saint Camille",
-"HOSCO"
-],
-"type": "Hôpital",
-"ownership": null,
-"city": "Ouagadougou",
-"district": null,
-"sector": "Secteur 23",
-"address": "23 avenue Babanguida, secteur 23, 1200 Logements, Ouagadougou",
-"gps": null,
-"phones": [
-"25 36 12 32",
-"25 36 15 64"
-],
-"email": "contact@saintcamillebf.net",
-"website": "https://www.saintcamillebf.net/",
-"services": [
-"Urgences",
-"Chirurgie",
-"Gynécologie-obstétrique",
-"Pédiatrie",
-"Néonatologie",
-"Médecine générale",
-"Drépanocytose",
-"Odontologie",
-"Kinésithérapie",
-"Pharmacie",
-"Laboratoire",
-"Imagerie médicale",
-"Scanner",
-"IRM",
-"Cardiologie",
-"Dermatologie",
-"Gériatrie",
-"Hématologie",
-"Infectiologie",
-"Médecine interne et diabétologie",
-"Neurologie",
-"Néphrologie",
-"Pneumologie",
-"Psychiatrie",
-"Psychologie",
-"Rhumatologie",
-"Hépato-gastroentérologie",
-"Ophtalmologie"
-],
-"opening_hours": null,
-"verification_status": "partial",
-"verification_note": "Nom, reconnaissance comme hôpital, adresse, e-mail, site et services documentés sur le site officiel, notamment dans les pages publiées ou modifiées en avril et mai 2025. Le laboratoire est annoncé ouvert 24h/24 sans rendez-vous ; les urgences pédiatriques et gynéco-obstétricales sont également annoncées 24h/24. Les consultations de gynécologie sont annoncées du lundi au vendredi de 8h à 17h et le samedi de 8h à 12h. Les visites en pédiatrie et maternité sont annoncées de 12h à 14h30 et de 18h à 20h30. Contradiction relevée dans les horaires de kinésithérapie. Numéros de téléphone à tester. District, arrondissement et GPS à confirmer. Statut juridique précis à but non lucratif non établi.",
-"sources": [
-{
-"title": "Hôpital Saint Camille - Site officiel",
-"url": "https://www.saintcamillebf.net/",
-"source_type": "official",
-"date_or_period": "modifié le 8 mai 2025"
-},
-{
-"title": "Hôpital Saint Camille - Nos services",
-"url": "https://www.saintcamillebf.net/nos-services/",
-"source_type": "official",
-"date_or_period": "16 avril 2025"
-},
-{
-"title": "Hôpital Saint Camille - À propos de nous",
-"url": "https://www.saintcamillebf.net/a-propos-de-nous/",
-"source_type": "official",
-"date_or_period": "16 avril 2025"
-},
-{
-"title": "Go Africa Online - Hôpital Saint Camille de Ouagadougou",
-"url": "https://www.goa.goafrica.syazen.cloud/bf/772338-hopital-saint-camille-de-ouagadougou",
-"source_type": "business_directory",
-"date_or_period": "date non précisée"
-},
-{
-"title": "Hôpital Saint Camille - Page Facebook",
-"url": "https://www.facebook.com/hoscobf/",
-"source_type": "official_social_media",
-"date_or_period": "date non précisée"
-},
-{
-"title": "OpenStreetMap - Localisation candidate",
-"url": "https://www.openstreetmap.org/way/154490996",
-"source_type": "mapping",
-"date_or_period": "consulté le 31 décembre 2026"
-},
-{
-"title": "Mapcarta - Localisation candidate",
-"url": "https://mapcarta.com/W154490996",
-"source_type": "mapping",
-"date_or_period": "consulté le 31 décembre 2026"
-}
-],
-"last_verified": "2026-12-31"
-},
-    {
-"id": "BF-OUA-HOPITAL-SCHIPHRA",
-"name": "Hôpital Protestant Schiphra",
-"aliases": [
-"Schiphra",
-"Hôpital Schiphra",
-"Centre médical Schiphra",
-"CMA Schiphra"
-],
-"type": "Hôpital",
-"ownership": "private",
-"city": "Ouagadougou",
-"district": null,
-"sector": null,
-"address": "Secteur 17, Nongremassom, au bord du barrage de Tanghin (localisation et numérotation actuelle à confirmer). Adresse postale : 01 BP 121 Ouagadougou 01.",
-"gps": null,
-"phones": [
-"25 33 32 29",
-"25 30 09 86",
-"25 30 09 87",
-"03 86 40 95"
-],
-"email": "info@schiphra.org",
-"website": "https://schiphra.org/",
-"services": [
-"Urgences",
-"Médecine générale",
-"Chirurgie",
-"Gynécologie-obstétrique",
-"Pédiatrie",
-"Cardiologie",
-"Dermatologie",
-"Diabétologie",
-"Gastro-entérologie",
-"Néphrologie",
-"Neurologie",
-"Pneumologie",
-"Rhumatologie",
-"Hémobiologie",
-"Oncologie",
-"Psychiatrie",
-"ORL",
-"Ophtalmologie",
-"Odontologie",
-"Imagerie médicale",
-"Scanner",
-"Laboratoire",
-"Anatomopathologie",
-"Kinésithérapie",
-"Pharmacie",
-"Optique",
-"Prise en charge des pieds bots",
-"Transport des malades"
-],
-"opening_hours": "Selon les horaires publiés par l'établissement : urgences, chirurgie, gynécologie-obstétrique, pédiatrie, médecine générale, imagerie, laboratoire, pharmacie et transport annoncés 24h/24 et 7j/7. Plusieurs consultations spécialisées sont organisées les jours ouvrables de 7h30 à 16h30, avec certains créneaux le samedi. Horaires à reconfirmer.",
-"verification_status": "partial",
-"verification_note": "Nom, historique de fondation en 1953 et services documentés par la présentation institutionnelle. Une centrale d'oxygène a été inaugurée le 22 juillet 2026 ; elle est annoncée comme alimentant 53 lits, quatre blocs opératoires et une salle d'endoscopie. L'établissement est présenté comme confessionnel et lié aux Assemblées de Dieu, mais son statut juridique précis n'a pas été établi. L'ancienne appellation CMA Schiphra est signalée dans un annuaire. Adresse physique, secteur actuel, arrondissement, district sanitaire et GPS à confirmer. Téléphones publiés mais non testés. L'adresse info@schiphra.org figure sur la présentation institutionnelle ; contact@schiphra.org apparaît sur une ancienne page de contact. Horaires et disponibilité effective des urgences à reconfirmer directement auprès de l'hôpital.",
-"sources": [
-{
-"title": "Hôpital Protestant Schiphra - Présentation institutionnelle",
-"url": "https://schiphra.org/presentation/",
-"source_type": "official",
-"date_or_period": "date non précisée, consultée le 31 décembre 2026"
-},
-{
-"title": "Hôpital Protestant Schiphra - Ancienne page de contact",
-"url": "http://schiphra.org/contact/",
-"source_type": "official",
-"date_or_period": "date non précisée"
-},
-{
-"title": "Bulletin Santé - L'hôpital Schiphra renforce son autonomie avec une centrale d'oxygène",
-"url": "https://www.bulletinsante.net/lhopital-schiphra-renforce-son-autonomie-une-centrale-doxygene-nee-dune-urgence-devient-realite/",
-"source_type": "press",
-"date_or_period": "24 juillet 2026"
-},
-{
-"title": "KinaMap - Centre médical Schiphra",
-"url": "https://www.kinamap.com/burkina-faso/ouagadougou/centre-medical-schiphra-cma",
-"source_type": "business_directory",
-"date_or_period": "date non précisée"
-},
-{
-"title": "LeFaso.net - Article sur Schiphra",
-"url": "https://lefaso.net/spip.php?article136920=",
-"source_type": "press",
-"date_or_period": "date non précisée"
-}
-],
-"last_verified": "2026-12-31"
-},
-    {
-"id": "BF-OUA-CMU-POGBI",
-"name": "Centre médical urbain de Pogbi",
-"aliases": [
-"CMU Pogbi",
-"Maternité Pogbi",
-"Centre médical de Pogbi",
-"CSPS du secteur 11"
-],
-"type": "CMU",
-"ownership": "public",
-"city": "Ouagadougou",
-"district": "Baskuy",
-"sector": "Secteur 9 (donnée de 2019, à confirmer)",
-"address": "Quartier Larlé, arrondissement 2 (données à actualiser)",
-"gps": null,
-"phones": [],
-"email": null,
-"website": null,
-"services": [],
-"opening_hours": null,
-"verification_status": "partial",
-"verification_note": "Existence et activité documentées par une mission parlementaire en avril 2025 et une action de rénovation du dispensaire en septembre 2025. Structure publique de premier niveau. Localisation secteur 9, arrondissement 2 et district sanitaire de Baskuy issue de données de 2019. L'appellation ancienne CSPS du secteur 11 et le nom courant maternité Pogbi sont rapportés par différentes sources. Les services maternité, dispensaire, santé maternelle et infantile, laboratoire, dépôt pharmaceutique et état civil sont documentés en 2019, mais leur disponibilité actuelle n'est pas confirmée. GPS candidat non vérifié sur place. Téléphone, e-mail, horaires et disponibilité des urgences non trouvés.",
-"sources": [
-{
-"title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
-"url": "https://www.assembleenationale.bf/171",
-"source_type": "institutional",
-"date_or_period": "15 avril 2025"
-},
-{
-"title": "Burkina24 - Asolidarity Day : action au CMU de Pogbi",
-"url": "https://burkina24.com/2025/09/26/asolidarity-day-2e-edition-le-groupe-agl-et-ses-collaborateurs-de-ouaga-font-oeuvre-utile-au-cmu-de-pogbi/",
-"source_type": "press",
-"date_or_period": "26 septembre 2025"
-},
-{
-"title": "Médecins du Monde / CEPED - Étude sur le dépistage du cancer du col de l'utérus au Burkina Faso",
-"url": "https://www.medecinsdumonde.org/app/uploads/2026/05/Etude-Depistage-CCU-etude-mixte-Burkina-FR.pdf",
-"source_type": "institutional_report",
-"date_or_period": "Données de 2019"
-},
-{
-"title": "Journal de la SAGO - Étude sur les formations sanitaires",
-"url": "http://www.jsago.org/index.php/jsago/article/download/46/34",
-"source_type": "academic",
-"date_or_period": "2018"
-},
-{
-"title": "LeFaso.net - Article sur la maternité Pogbi",
-"url": "https://lefaso.net/spip.php?article37841=",
-"source_type": "press",
-"date_or_period": "2010"
-},
-{
-"title": "Ordre des pharmaciens du Burkina Faso - Annuaire des pharmacies",
-"url": "https://ordrepharmacien.bf/index.php/service/annuaire-pharmacie/",
-"source_type": "professional_directory",
-"date_or_period": "date non précisée"
-},
-{
-"title": "OpenStreetMap - Localisation candidate",
-"url": "https://www.openstreetmap.org/way/30950120",
-"source_type": "mapping",
-"date_or_period": "consulté le 31 décembre 2026"
-},
-{
-"title": "Mapcarta - Localisation candidate",
-"url": "https://mapcarta.com/W30950120",
-"source_type": "mapping",
-"date_or_period": "consulté le 31 décembre 2026"
-}
-],
-"last_verified": "2026-12-31"
-},
-    {
-"id": "BF-OUA-CMU-NONGR-MASSOM",
-"name": "CMU de Nongr-Massom",
-"aliases": [
-"CMU Nongr-Massom",
-"CMU de Nongr-Masson"
-],
-"type": "CMU",
-"ownership": null,
-"city": "Ouagadougou",
-"district": null,
-"sector": null,
-"address": null,
-"gps": null,
-"phones": [],
-"email": null,
-"website": null,
-"services": [],
-"opening_hours": null,
-"verification_status": "partial",
-"verification_note": "Existence attestée par une visite de l'Assemblée nationale dans le cadre du suivi de la gratuité des soins, les 14 ou 15 avril 2025. La source emploie l'orthographe « CMU de Nongr-Masson ». Statut public probable mais non explicitement confirmé pour cet établissement. District sanitaire, quartier, secteur, arrondissement, adresse, GPS, contacts, services et horaires non établis. Ne pas confondre avec l'Hôpital de district de Nongr-Massom, ancien CMA de Kossodo, ni avec le CMU du secteur 17 Tanghin dont l'identité reste à vérifier.",
-"sources": [
-{
-"title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
-"url": "https://www.assembleenationale.bf/171",
-"source_type": "institutional",
-"date_or_period": "15 avril 2025"
-}
-],
-"last_verified": "2026-12-31"
-},
-    {
-"id": "BF-OUA-CMU-SIG-NONGHIN",
-"name": "CMU de Sig-Nonghin",
-"aliases": [
-"CMU Sig-Nonghin",
-"CMU Sig-Nongin",
-"CMU Sigh-Nonghin",
-"CMU du secteur 15",
-"CMU du secteur 15-Tampouy"
-],
-"type": "CMU",
-"ownership": null,
-"city": "Ouagadougou",
-"district": null,
-"sector": "Secteur 15",
-"address": "Arrondissement 3, Ouagadougou (quartier et adresse précise à confirmer)",
-"gps": null,
-"phones": [],
-"email": null,
-"website": null,
-"services": [
-"Maternité"
-],
-"opening_hours": null,
-"verification_status": "partial",
-"verification_note": "Existence et activité attestées par une visite parlementaire en avril 2025. Une publication de Sidwaya du 4 avril 2025 documente la maternité et un don de hangar, poubelles et chaise. Localisation au secteur 15, arrondissement 3. Les sources utilisent plusieurs orthographes : Sig-Nongin et Sigh-Nonghin ; le nom administratif exact reste à confirmer. L'appellation CMU du secteur 15-Tampouy est probablement liée au même établissement, sans confirmation définitive. Statut public probable, district sanitaire vraisemblablement Sig-Noghin mais rattachement non établi. Adresse précise, GPS, contacts, autres services et horaires non trouvés. Des difficultés de capacité d'accueil et des équipements défectueux avaient été signalés en 2025 ; situation actuelle inconnue.",
-"sources": [
-{
-"title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
-"url": "https://www.assembleenationale.bf/171",
-"source_type": "institutional",
-"date_or_period": "15 avril 2025"
-},
-{
-"title": "Sidwaya - La maternité du centre médical urbain de Sigh-Nonghin reçoit un hangar",
-"url": "https://www.sidwaya.info/journees-nationales-dengagement-patriotique-et-de-participation-citoyenne-la-veille-citoyenne-dote-la-maternite-du-centre-medical-urbain-de-sigh-nonghin-dun-hangar/",
-"source_type": "public_press",
-"date_or_period": "avril 2025"
-},
-{
-"title": "AllAfrica - Reprise de l'article sur la maternité de Sigh-Nonghin",
-"url": "https://fr.allafrica.com/stories/202504070297.html",
-"source_type": "press_aggregator",
-"date_or_period": "7 avril 2025"
-},
-{
-"title": "Ministère de la Fonction publique - Hôpital de district de Nongr-Massom",
-"url": "https://www.fonction-publique.gov.bf/accueil/actualites/details?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=503&cHash=6a4ea3bd101dede91fab1b75f71154b9",
-"source_type": "institutional",
-"date_or_period": "mars 2021"
-}
-],
-"last_verified": "2026-12-31"
-},
-{
-  "id": "BF-OUA-CM-SAINTE-ROSALIE",
-  "name": "Centre Médical Sainte Rosalie",
-  "aliases": [
-    "Centre Médical Ste Rosalie",
-    "Centre médical Sainte-Rosalie",
-    "CM Sainte Rosalie",
-    "Sainte Rosalie Tanghin"
-  ],
-  "type": "Centre médical",
-  "ownership": null,
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": "Secteur 17",
-  "address": "Quartier Tanghin, face au marché ARB Yaare (localisation précise à confirmer)",
-  "gps": null,
-  "phones": [
-    "51 52 38 38",
-    "01 24 02 13"
-  ],
-  "email": "cmmesaro@gmail.com",
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Le nom Centre Médical Sainte Rosalie apparaît sur une page Facebook au nom du centre et dans un annuaire non daté. La page Facebook situe l'établissement à Tanghin, secteur 17, face au marché ARB Yaare. Un annuaire le présente comme privé, mais ce statut n'est pas confirmé par une source officielle. Les numéros 51 52 38 38 et 01 24 02 13 ainsi que l'adresse électronique cmmesaro@gmail.com sont publiés, mais n'ont pas été testés. Aucune preuve datée d'activité actuelle, aucun service, horaire, GPS, arrondissement ou district sanitaire n'ont été confirmés.",
-  "sources": [
-    {
-      "title": "Facebook – Centre Médical Sainte Rosalie",
-      "url": "https://www.facebook.com/people/Centre-M%C3%A9dical-Sainte-Rosalie/100071320985546/",
-      "source_type": "social_media",
-      "date_or_period": "Date non déterminée"
+      "id": "BF-OUA-CMA-KOSSODO",
+      "name": "CMA de Kossodo",
+      "aliases": [
+        "CMA Kossodo",
+        "Kossodo",
+        "Centre médical avec antenne chirurgicale de Kossodo"
+      ],
+      "type": "CMA",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Nongr-Massom",
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Existence et activité appuyées par plusieurs publications, notamment une activité liée aux visites médicales d'aptitude au Hadj en 2026 et une journée de salubrité en 2025. Le district Nongr-Massom est rapporté par les sources consultées, mais reste à confirmer officiellement. Secteur, adresse précise et coordonnées GPS non confirmés. Téléphone, e-mail, site Internet, horaires et services médicaux actuels à vérifier. La fonction chirurgicale actuelle n'est pas confirmée.",
+      "sources": [
+        {
+          "title": "Ministère de la Santé - Publication concernant le CMA de Kossodo",
+          "url": "https://www.sante.gov.bf/detail?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=702&cHash=38df9268799524e70618335999e81e07",
+          "source_type": "institutional_document",
+          "date_or_period": "août 2021"
+        },
+        {
+          "title": "Sidwaya - Hadj 2026 : obtention du certificat d'aptitude",
+          "url": "https://www.sidwaya.info/hadj-2026-des-pelerins-sactivent-pour-lobtention-du-certificat-daptitude/",
+          "source_type": "news_article",
+          "date_or_period": "2026"
+        },
+        {
+          "title": "Burkina24 - Journée de salubrité au CMA de Kossodo",
+          "url": "https://burkina24.com/2025/11/15/cma-de-kossodo-african-initiative-tient-une-journee-de-salubrite/",
+          "source_type": "news_article",
+          "date_or_period": "15 novembre 2025"
+        },
+        {
+          "title": "Afrikpresse - Opération ville propre au CMA de Kossodo",
+          "url": "https://afrikpresse.com/operation-ville-propre-african-initiative-et-ses-partenaires-au-cma-de-kossodo/",
+          "source_type": "news_article",
+          "date_or_period": "novembre 2025"
+        },
+        {
+          "title": "Info-Clipper - Centre médical avec antenne chirurgicale de Kossodo",
+          "url": "https://www.info-clipper.com/fr/entreprise/burkina-faso/centre-medical-avec-antenne-chirurgicale-de-kossodo.bfd9a8a60.html",
+          "source_type": "business_directory",
+          "date_or_period": null
+        },
+        {
+          "title": "Mapcarta - Localisation cartographique de Kossodo",
+          "url": "https://mapcarta.com/N8378542117",
+          "source_type": "mapping",
+          "date_or_period": null
+        },
+        {
+          "title": "Kaceto - Publication mentionnant le CMA de Kossodo",
+          "url": "https://kaceto.net/spip.php?article13558",
+          "source_type": "news_article",
+          "date_or_period": null
+        }
+      ],
+      "last_verified": "2026-12-31"
     },
     {
-      "title": "Faso Santé – Annuaire Centre Médical Ste Rosalie",
-      "url": "https://www.fasosante.ytsamy.name/pharmacie/view/centre-medical-ste-rosalie-ouagadougou",
-      "source_type": "directory",
-      "date_or_period": "Non daté"
+      "id": "BF-OUA-CMA-PAUL-VI",
+      "name": "Hôpital Paul VI",
+      "aliases": [
+        "Centre médical Paul VI",
+        "CMA Paul VI",
+        "Hôpital Paul VI Ouagadougou"
+      ],
+      "type": "Hôpital",
+      "ownership": null,
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 22",
+      "address": "Axe Ouagadougou-Kongoussi, quartier Tampouy, secteur 22 (à confirmer)",
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [
+        "Chirurgie",
+        "Imagerie médicale",
+        "Ophtalmologie",
+        "Consultations spécialisées",
+        "Laboratoire"
+      ],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Le passage du CMA Paul VI au statut d'hôpital a été annoncé par ses responsables vers 2019. Une publication de mars 2026 rapporte un nouveau bloc opératoire, un scanner et des équipements de radiologie. Les services indiqués sont rapportés par des sources de 2026, mais leur disponibilité actuelle reste à confirmer directement. Anciennes coordonnées téléphoniques contradictoires : ne pas publier avant confirmation. District sanitaire, arrondissement, GPS exact, horaires et modalités d'accueil à vérifier.",
+      "sources": [
+        {
+          "title": "Sidwaya - Le CMA Paul VI érigé en hôpital",
+          "url": "https://www.sidwaya.info/sante-publique-le-cma-paul-vi-erige-en-hopital/",
+          "source_type": "news_article",
+          "date_or_period": "vers 2019"
+        },
+        {
+          "title": "Domipresen - Mission des sœurs de la communauté Paul-Hélène de Kossoghin",
+          "url": "https://www.domipresen.com/index.php/fr/nouvelles-evenements/3199-mission-des-soeurs-de-la-communaute-paul-helene-de-kossoghin-fr",
+          "source_type": "institutional_publication",
+          "date_or_period": "mars 2026"
+        },
+        {
+          "title": "Lefaso.net - Équipements et modernisation de l'Hôpital Paul VI",
+          "url": "https://lefaso.net/spip.php?article145180=",
+          "source_type": "news_article",
+          "date_or_period": "20 mars 2026"
+        },
+        {
+          "title": "Archidiocèse de Ouagadougou - Centre médical Paul VI",
+          "url": "https://catholique.bf/archidiocese/9-paroisses-et-institutions/12-institutions/82-centre-medical-paul-vi/234-le-centre-medical-paul-vi-oeuvre-de-l-eglise-diocesaine-de-ouagadougou-au-service-de-l-homme",
+          "source_type": "official_institutional",
+          "date_or_period": "page institutionnelle, date non précisée"
+        },
+        {
+          "title": "OpenStreetMap - Localisation candidate",
+          "url": "https://www.openstreetmap.org/way/30956478",
+          "source_type": "mapping",
+          "date_or_period": "consulté le 31 décembre 2026"
+        },
+        {
+          "title": "Mapcarta - Localisation candidate",
+          "url": "https://mapcarta.com/36146974",
+          "source_type": "mapping",
+          "date_or_period": "consulté le 31 décembre 2026"
+        },
+        {
+          "title": "Go Africa Online - Annuaire du Centre médical Paul VI",
+          "url": "https://www.goafricaonline.com/bf/563388-centre-medical-paul-vi-ouagadougou-burkina-faso",
+          "source_type": "business_directory",
+          "date_or_period": "date non précisée"
+        },
+        {
+          "title": "Vista Assurances - Répertoire des établissements",
+          "url": "https://vista-assurances.com/bf/wp-content/uploads/sites/2/2026/09/13071_VISTA_ASSURANCES_WEBSITE_DEVELOPMENT_2025_Contents-Page_A4_May_P_FR_V7_HR.pdf",
+          "source_type": "institutional_document",
+          "date_or_period": "septembre 2026"
+        }
+      ],
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "BF-OUA-HOPITAL-SAINT-CAMILLE",
+      "name": "Hôpital Saint Camille de Ouagadougou",
+      "aliases": [
+        "Hôpital Saint Camille",
+        "Saint Camille",
+        "HOSCO"
+      ],
+      "type": "Hôpital",
+      "ownership": null,
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 23",
+      "address": "23 avenue Babanguida, secteur 23, 1200 Logements, Ouagadougou",
+      "gps": null,
+      "phones": [
+        "25 36 12 32",
+        "25 36 15 64"
+      ],
+      "email": "contact@saintcamillebf.net",
+      "website": "https://www.saintcamillebf.net/",
+      "services": [
+        "Urgences",
+        "Chirurgie",
+        "Gynécologie-obstétrique",
+        "Pédiatrie",
+        "Néonatologie",
+        "Médecine générale",
+        "Drépanocytose",
+        "Odontologie",
+        "Kinésithérapie",
+        "Pharmacie",
+        "Laboratoire",
+        "Imagerie médicale",
+        "Scanner",
+        "IRM",
+        "Cardiologie",
+        "Dermatologie",
+        "Gériatrie",
+        "Hématologie",
+        "Infectiologie",
+        "Médecine interne et diabétologie",
+        "Neurologie",
+        "Néphrologie",
+        "Pneumologie",
+        "Psychiatrie",
+        "Psychologie",
+        "Rhumatologie",
+        "Hépato-gastroentérologie",
+        "Ophtalmologie"
+      ],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Nom, reconnaissance comme hôpital, adresse, e-mail, site et services documentés sur le site officiel, notamment dans les pages publiées ou modifiées en avril et mai 2025. Le laboratoire est annoncé ouvert 24h/24 sans rendez-vous ; les urgences pédiatriques et gynéco-obstétricales sont également annoncées 24h/24. Les consultations de gynécologie sont annoncées du lundi au vendredi de 8h à 17h et le samedi de 8h à 12h. Les visites en pédiatrie et maternité sont annoncées de 12h à 14h30 et de 18h à 20h30. Contradiction relevée dans les horaires de kinésithérapie. Numéros de téléphone à tester. District, arrondissement et GPS à confirmer. Statut juridique précis à but non lucratif non établi.",
+      "sources": [
+        {
+          "title": "Hôpital Saint Camille - Site officiel",
+          "url": "https://www.saintcamillebf.net/",
+          "source_type": "official",
+          "date_or_period": "modifié le 8 mai 2025"
+        },
+        {
+          "title": "Hôpital Saint Camille - Nos services",
+          "url": "https://www.saintcamillebf.net/nos-services/",
+          "source_type": "official",
+          "date_or_period": "16 avril 2025"
+        },
+        {
+          "title": "Hôpital Saint Camille - À propos de nous",
+          "url": "https://www.saintcamillebf.net/a-propos-de-nous/",
+          "source_type": "official",
+          "date_or_period": "16 avril 2025"
+        },
+        {
+          "title": "Go Africa Online - Hôpital Saint Camille de Ouagadougou",
+          "url": "https://www.goa.goafrica.syazen.cloud/bf/772338-hopital-saint-camille-de-ouagadougou",
+          "source_type": "business_directory",
+          "date_or_period": "date non précisée"
+        },
+        {
+          "title": "Hôpital Saint Camille - Page Facebook",
+          "url": "https://www.facebook.com/hoscobf/",
+          "source_type": "official_social_media",
+          "date_or_period": "date non précisée"
+        },
+        {
+          "title": "OpenStreetMap - Localisation candidate",
+          "url": "https://www.openstreetmap.org/way/154490996",
+          "source_type": "mapping",
+          "date_or_period": "consulté le 31 décembre 2026"
+        },
+        {
+          "title": "Mapcarta - Localisation candidate",
+          "url": "https://mapcarta.com/W154490996",
+          "source_type": "mapping",
+          "date_or_period": "consulté le 31 décembre 2026"
+        }
+      ],
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "BF-OUA-HOPITAL-SCHIPHRA",
+      "name": "Hôpital Protestant Schiphra",
+      "aliases": [
+        "Schiphra",
+        "Hôpital Schiphra",
+        "Centre médical Schiphra",
+        "CMA Schiphra"
+      ],
+      "type": "Hôpital",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": null,
+      "address": "Secteur 17, Nongremassom, au bord du barrage de Tanghin (localisation et numérotation actuelle à confirmer). Adresse postale : 01 BP 121 Ouagadougou 01.",
+      "gps": null,
+      "phones": [
+        "25 33 32 29",
+        "25 30 09 86",
+        "25 30 09 87",
+        "03 86 40 95"
+      ],
+      "email": "info@schiphra.org",
+      "website": "https://schiphra.org/",
+      "services": [
+        "Urgences",
+        "Médecine générale",
+        "Chirurgie",
+        "Gynécologie-obstétrique",
+        "Pédiatrie",
+        "Cardiologie",
+        "Dermatologie",
+        "Diabétologie",
+        "Gastro-entérologie",
+        "Néphrologie",
+        "Neurologie",
+        "Pneumologie",
+        "Rhumatologie",
+        "Hémobiologie",
+        "Oncologie",
+        "Psychiatrie",
+        "ORL",
+        "Ophtalmologie",
+        "Odontologie",
+        "Imagerie médicale",
+        "Scanner",
+        "Laboratoire",
+        "Anatomopathologie",
+        "Kinésithérapie",
+        "Pharmacie",
+        "Optique",
+        "Prise en charge des pieds bots",
+        "Transport des malades"
+      ],
+      "opening_hours": "Selon les horaires publiés par l'établissement : urgences, chirurgie, gynécologie-obstétrique, pédiatrie, médecine générale, imagerie, laboratoire, pharmacie et transport annoncés 24h/24 et 7j/7. Plusieurs consultations spécialisées sont organisées les jours ouvrables de 7h30 à 16h30, avec certains créneaux le samedi. Horaires à reconfirmer.",
+      "verification_status": "partial",
+      "verification_note": "Nom, historique de fondation en 1953 et services documentés par la présentation institutionnelle. Une centrale d'oxygène a été inaugurée le 22 juillet 2026 ; elle est annoncée comme alimentant 53 lits, quatre blocs opératoires et une salle d'endoscopie. L'établissement est présenté comme confessionnel et lié aux Assemblées de Dieu, mais son statut juridique précis n'a pas été établi. L'ancienne appellation CMA Schiphra est signalée dans un annuaire. Adresse physique, secteur actuel, arrondissement, district sanitaire et GPS à confirmer. Téléphones publiés mais non testés. L'adresse info@schiphra.org figure sur la présentation institutionnelle ; contact@schiphra.org apparaît sur une ancienne page de contact. Horaires et disponibilité effective des urgences à reconfirmer directement auprès de l'hôpital.",
+      "sources": [
+        {
+          "title": "Hôpital Protestant Schiphra - Présentation institutionnelle",
+          "url": "https://schiphra.org/presentation/",
+          "source_type": "official",
+          "date_or_period": "date non précisée, consultée le 31 décembre 2026"
+        },
+        {
+          "title": "Hôpital Protestant Schiphra - Ancienne page de contact",
+          "url": "http://schiphra.org/contact/",
+          "source_type": "official",
+          "date_or_period": "date non précisée"
+        },
+        {
+          "title": "Bulletin Santé - L'hôpital Schiphra renforce son autonomie avec une centrale d'oxygène",
+          "url": "https://www.bulletinsante.net/lhopital-schiphra-renforce-son-autonomie-une-centrale-doxygene-nee-dune-urgence-devient-realite/",
+          "source_type": "press",
+          "date_or_period": "24 juillet 2026"
+        },
+        {
+          "title": "KinaMap - Centre médical Schiphra",
+          "url": "https://www.kinamap.com/burkina-faso/ouagadougou/centre-medical-schiphra-cma",
+          "source_type": "business_directory",
+          "date_or_period": "date non précisée"
+        },
+        {
+          "title": "LeFaso.net - Article sur Schiphra",
+          "url": "https://lefaso.net/spip.php?article136920=",
+          "source_type": "press",
+          "date_or_period": "date non précisée"
+        }
+      ],
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "BF-OUA-CMU-POGBI",
+      "name": "Centre médical urbain de Pogbi",
+      "aliases": [
+        "CMU Pogbi",
+        "Maternité Pogbi",
+        "Centre médical de Pogbi",
+        "CSPS du secteur 11"
+      ],
+      "type": "CMU",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Baskuy",
+      "sector": "Secteur 9 (donnée de 2019, à confirmer)",
+      "address": "Quartier Larlé, arrondissement 2 (données à actualiser)",
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Existence et activité documentées par une mission parlementaire en avril 2025 et une action de rénovation du dispensaire en septembre 2025. Structure publique de premier niveau. Localisation secteur 9, arrondissement 2 et district sanitaire de Baskuy issue de données de 2019. L'appellation ancienne CSPS du secteur 11 et le nom courant maternité Pogbi sont rapportés par différentes sources. Les services maternité, dispensaire, santé maternelle et infantile, laboratoire, dépôt pharmaceutique et état civil sont documentés en 2019, mais leur disponibilité actuelle n'est pas confirmée. GPS candidat non vérifié sur place. Téléphone, e-mail, horaires et disponibilité des urgences non trouvés.",
+      "sources": [
+        {
+          "title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
+          "url": "https://www.assembleenationale.bf/171",
+          "source_type": "institutional",
+          "date_or_period": "15 avril 2025"
+        },
+        {
+          "title": "Burkina24 - Asolidarity Day : action au CMU de Pogbi",
+          "url": "https://burkina24.com/2025/09/26/asolidarity-day-2e-edition-le-groupe-agl-et-ses-collaborateurs-de-ouaga-font-oeuvre-utile-au-cmu-de-pogbi/",
+          "source_type": "press",
+          "date_or_period": "26 septembre 2025"
+        },
+        {
+          "title": "Médecins du Monde / CEPED - Étude sur le dépistage du cancer du col de l'utérus au Burkina Faso",
+          "url": "https://www.medecinsdumonde.org/app/uploads/2026/05/Etude-Depistage-CCU-etude-mixte-Burkina-FR.pdf",
+          "source_type": "institutional_report",
+          "date_or_period": "Données de 2019"
+        },
+        {
+          "title": "Journal de la SAGO - Étude sur les formations sanitaires",
+          "url": "http://www.jsago.org/index.php/jsago/article/download/46/34",
+          "source_type": "academic",
+          "date_or_period": "2018"
+        },
+        {
+          "title": "LeFaso.net - Article sur la maternité Pogbi",
+          "url": "https://lefaso.net/spip.php?article37841=",
+          "source_type": "press",
+          "date_or_period": "2010"
+        },
+        {
+          "title": "Ordre des pharmaciens du Burkina Faso - Annuaire des pharmacies",
+          "url": "https://ordrepharmacien.bf/index.php/service/annuaire-pharmacie/",
+          "source_type": "professional_directory",
+          "date_or_period": "date non précisée"
+        },
+        {
+          "title": "OpenStreetMap - Localisation candidate",
+          "url": "https://www.openstreetmap.org/way/30950120",
+          "source_type": "mapping",
+          "date_or_period": "consulté le 31 décembre 2026"
+        },
+        {
+          "title": "Mapcarta - Localisation candidate",
+          "url": "https://mapcarta.com/W30950120",
+          "source_type": "mapping",
+          "date_or_period": "consulté le 31 décembre 2026"
+        }
+      ],
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "BF-OUA-CMU-NONGR-MASSOM",
+      "name": "CMU de Nongr-Massom",
+      "aliases": [
+        "CMU Nongr-Massom",
+        "CMU de Nongr-Masson"
+      ],
+      "type": "CMU",
+      "ownership": null,
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Existence attestée par une visite de l'Assemblée nationale dans le cadre du suivi de la gratuité des soins, les 14 ou 15 avril 2025. La source emploie l'orthographe « CMU de Nongr-Masson ». Statut public probable mais non explicitement confirmé pour cet établissement. District sanitaire, quartier, secteur, arrondissement, adresse, GPS, contacts, services et horaires non établis. Ne pas confondre avec l'Hôpital de district de Nongr-Massom, ancien CMA de Kossodo, ni avec le CMU du secteur 17 Tanghin dont l'identité reste à vérifier.",
+      "sources": [
+        {
+          "title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
+          "url": "https://www.assembleenationale.bf/171",
+          "source_type": "institutional",
+          "date_or_period": "15 avril 2025"
+        }
+      ],
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "BF-OUA-CMU-SIG-NONGHIN",
+      "name": "CMU de Sig-Nonghin",
+      "aliases": [
+        "CMU Sig-Nonghin",
+        "CMU Sig-Nongin",
+        "CMU Sigh-Nonghin",
+        "CMU du secteur 15",
+        "CMU du secteur 15-Tampouy"
+      ],
+      "type": "CMU",
+      "ownership": null,
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 15",
+      "address": "Arrondissement 3, Ouagadougou (quartier et adresse précise à confirmer)",
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [
+        "Maternité"
+      ],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Existence et activité attestées par une visite parlementaire en avril 2025. Une publication de Sidwaya du 4 avril 2025 documente la maternité et un don de hangar, poubelles et chaise. Localisation au secteur 15, arrondissement 3. Les sources utilisent plusieurs orthographes : Sig-Nongin et Sigh-Nonghin ; le nom administratif exact reste à confirmer. L'appellation CMU du secteur 15-Tampouy est probablement liée au même établissement, sans confirmation définitive. Statut public probable, district sanitaire vraisemblablement Sig-Noghin mais rattachement non établi. Adresse précise, GPS, contacts, autres services et horaires non trouvés. Des difficultés de capacité d'accueil et des équipements défectueux avaient été signalés en 2025 ; situation actuelle inconnue.",
+      "sources": [
+        {
+          "title": "Assemblée nationale - Mission sur les soins gratuits dans la région du Centre",
+          "url": "https://www.assembleenationale.bf/171",
+          "source_type": "institutional",
+          "date_or_period": "15 avril 2025"
+        },
+        {
+          "title": "Sidwaya - La maternité du centre médical urbain de Sigh-Nonghin reçoit un hangar",
+          "url": "https://www.sidwaya.info/journees-nationales-dengagement-patriotique-et-de-participation-citoyenne-la-veille-citoyenne-dote-la-maternite-du-centre-medical-urbain-de-sigh-nonghin-dun-hangar/",
+          "source_type": "public_press",
+          "date_or_period": "avril 2025"
+        },
+        {
+          "title": "AllAfrica - Reprise de l'article sur la maternité de Sigh-Nonghin",
+          "url": "https://fr.allafrica.com/stories/202504070297.html",
+          "source_type": "press_aggregator",
+          "date_or_period": "7 avril 2025"
+        },
+        {
+          "title": "Ministère de la Fonction publique - Hôpital de district de Nongr-Massom",
+          "url": "https://www.fonction-publique.gov.bf/accueil/actualites/details?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=503&cHash=6a4ea3bd101dede91fab1b75f71154b9",
+          "source_type": "institutional",
+          "date_or_period": "mars 2021"
+        }
+      ],
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "BF-OUA-CM-SAINTE-ROSALIE",
+      "name": "Centre Médical Sainte Rosalie",
+      "aliases": [
+        "Centre Médical Ste Rosalie",
+        "Centre médical Sainte-Rosalie",
+        "CM Sainte Rosalie",
+        "Sainte Rosalie Tanghin"
+      ],
+      "type": "Centre médical",
+      "ownership": null,
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 17",
+      "address": "Quartier Tanghin, face au marché ARB Yaare (localisation précise à confirmer)",
+      "gps": null,
+      "phones": [
+        "51 52 38 38",
+        "01 24 02 13"
+      ],
+      "email": "cmmesaro@gmail.com",
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Le nom Centre Médical Sainte Rosalie apparaît sur une page Facebook au nom du centre et dans un annuaire non daté. La page Facebook situe l'établissement à Tanghin, secteur 17, face au marché ARB Yaare. Un annuaire le présente comme privé, mais ce statut n'est pas confirmé par une source officielle. Les numéros 51 52 38 38 et 01 24 02 13 ainsi que l'adresse électronique cmmesaro@gmail.com sont publiés, mais n'ont pas été testés. Aucune preuve datée d'activité actuelle, aucun service, horaire, GPS, arrondissement ou district sanitaire n'ont été confirmés.",
+      "sources": [
+        {
+          "title": "Facebook – Centre Médical Sainte Rosalie",
+          "url": "https://www.facebook.com/people/Centre-M%C3%A9dical-Sainte-Rosalie/100071320985546/",
+          "source_type": "social_media",
+          "date_or_period": "Date non déterminée"
+        },
+        {
+          "title": "Faso Santé – Annuaire Centre Médical Ste Rosalie",
+          "url": "https://www.fasosante.ytsamy.name/pharmacie/view/centre-medical-ste-rosalie-ouagadougou",
+          "source_type": "directory",
+          "date_or_period": "Non daté"
+        }
+      ],
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "BF-OUA-CMA-COMPASSION",
+      "name": "Centre médical avec antenne chirurgicale La Compassion",
+      "aliases": [
+        "CMA La Compassion",
+        "Centre médical La Compassion",
+        "Centre Médical Compassion",
+        "La Compassion Tanghin"
+      ],
+      "type": "CMA",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 17",
+      "address": "Quartier Tanghin, arrondissement 4 (adresse précise à confirmer)",
+      "gps": null,
+      "phones": [
+        "25 48 24 24"
+      ],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Une étude universitaire de 2014 identifie le Centre médical avec antenne chirurgicale La Compassion, créé en 2005, situé à Tanghin, secteur 17, arrondissement 4. Elle le décrit comme privé à but humanitaire et semi-privé. Les services recensés à l'époque ne sont pas considérés comme actuels. Le CNAMU mentionne un Centre Médical Compassion dans le secteur 17, probablement le même établissement. Le numéro 25 48 24 24 provient d'un annuaire non daté et n'a pas été testé. Statut juridique exact, district sanitaire, activité actuelle, adresse précise, GPS, services et horaires à confirmer.",
+      "sources": [
+        {
+          "title": "2iE – Étude sur les formations sanitaires privées de Ouagadougou",
+          "url": "https://documentation.2ie-edu.org/cdi2ie/opac_css/doc_num.php?explnum_id=3256",
+          "source_type": "academic_document",
+          "date_or_period": "Enquête de 2014"
+        },
+        {
+          "title": "KinaMap – Centre médical La Compassion",
+          "url": "https://www.kinamap.com/burkina-faso/ouagadougou/centre-medical-la-compassion",
+          "source_type": "directory",
+          "date_or_period": "Non daté"
+        },
+        {
+          "title": "CNAMU – Liste des structures sanitaires privées de la région du Kadiogo",
+          "url": "https://cnamu.bf/index.php/blog/actualite/prestations-du-ramu-liste-des-structures-sanitaires-privees-de-la-region-du-kadiogo",
+          "source_type": "institutional",
+          "date_or_period": "Date non déterminée"
+        }
+      ],
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "BF-OUA-CSPS-WAYALGHIN",
+      "name": "CSPS de Wayalghin",
+      "aliases": [
+        "CSPS Wayalghin",
+        "CSPS Wayalguin",
+        "Centre de santé de Wayalghin",
+        "CMU de Wayalghin"
+      ],
+      "type": "CSPS",
+      "ownership": null,
+      "city": "Ouagadougou",
+      "district": "Nongr-Massom",
+      "sector": "Secteur 21",
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Existence du CSPS de Wayalghin documentée par la presse en 2026 et par l'UNICEF en 2020. Le secteur 21 et le district sanitaire de Nongr-Massom sont documentés pour la situation de 2020. L'appellation CMU de Wayalghin apparaît dans un article de 2026, mais le reclassement officiel de la structure n'est pas établi. Statut public probable mais non confirmé. Adresse précise, GPS, contacts, services actuels et horaires non vérifiés.",
+      "sources": [
+        {
+          "title": "Mousso News – Journée d'hygiène au CSPS de Wayalghin",
+          "url": "https://www.moussonews.com/ouagadougou-jeune-chercheur-du-sahel-ignace-kiendrebeogo-mobilise-la-communaute-pour-ameliorer-lhygiene-au-csps-de-wayalghin/",
+          "source_type": "press",
+          "date_or_period": "31 octobre 2026"
+        },
+        {
+          "title": "UNICEF Burkina Faso – Lancement des Journées vitamine",
+          "url": "https://www.unicef.org/burkinafaso/communiques-de-presse/lancement-des-journees-vitamine-au-burkina-faso-plus-de-3-millions-denfants",
+          "source_type": "institutional",
+          "date_or_period": "Décembre 2020"
+        }
+      ],
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "BF-OUA-CMA-SAGLTAABA",
+      "name": "Centre médical avec antenne chirurgicale de l’association Sagltaaba pour l’épanouissement de la femme et de la jeune fille (ASEFF)",
+      "aliases": [
+        "CMA Sagltaaba",
+        "Centre médical Sagltaaba",
+        "Centre médical ASEFF",
+        "CMA ASEFF",
+        "Association Sagltaaba"
+      ],
+      "type": "CMA",
+      "ownership": "private_nonprofit",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 17",
+      "address": "Tanghin, arrondissement 4 (localisation historique de 2018, à reconfirmer ; une source mentionne également Kamboincé)",
+      "gps": null,
+      "phones": [
+        "70 25 28 18",
+        "70 30 88 74"
+      ],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "L'existence du Centre médical avec antenne chirurgicale de l'association Sagltaaba pour l'épanouissement de la femme et de la jeune fille (ASEFF) est confirmée par le ministère de la Santé, qui rapporte son inauguration officielle le 11 avril 2026. Burkina24 documente son historique : CSPS autorisé en 2006 puis devenu centre médical en 2013. La localisation de Tanghin, secteur 17, arrondissement 4 provient d'une source de 2018 et reste à reconfirmer. Un ancien annuaire mentionne Kamboincé, ce qui crée une contradiction géographique. Les téléphones proviennent d'un annuaire ancien et n'ont pas été testés. Le district sanitaire, l'adresse précise, le GPS, les services actuels, les horaires et les urgences restent à vérifier.",
+      "sources": [
+        {
+          "title": "Ministère de la Santé – Inauguration du centre médical de l'association Sagltaaba",
+          "url": "https://sante.gov.bf/detail?cHash=294548bea12d276f6efaf73272f33922&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=1112",
+          "source_type": "institutional",
+          "date_or_period": "11 avril 2026"
+        },
+        {
+          "title": "Burkina24 – Santé au Burkina : gratuité de soins à l'association Sagltaaba",
+          "url": "https://burkina24.com/2018/12/20/sante-au-burkina-gratuite-de-soins-a-lassociation-sagltaaba/",
+          "source_type": "press",
+          "date_or_period": "20 décembre 2018"
+        },
+        {
+          "title": "Infossante – Centre médical Sagltaaba ASEFF",
+          "url": "https://infossante.net/centre-medical-sagltaaba-aseff-312/",
+          "source_type": "directory",
+          "date_or_period": "Ancien, date non déterminée"
+        }
+      ],
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "BF-OUA-CMA-EL-FATEH-SUKA",
+      "name": "Clinique El Fateh-Suka",
+      "aliases": [
+        "Clinique Suka",
+        "Clinique El Fateh Suka",
+        "Centre médical avec antenne chirurgicale Clinique El Fateh Suka",
+        "Suka"
+      ],
+      "type": "CMA",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 27",
+      "address": "Boname, arrondissement 6 selon le CNAMU ; Pissy indiqué sur le site de l'établissement (localisation exacte à clarifier)",
+      "gps": null,
+      "phones": [
+        "25 43 06 00",
+        "25 43 16 43"
+      ],
+      "email": "infos@cliniquesuka.com",
+      "website": "https://cliniquesuka.com/",
+      "services": [
+        "Pédiatrie",
+        "Maternité",
+        "Médecine",
+        "Chirurgie générale",
+        "Laboratoire",
+        "Imagerie médicale",
+        "Pharmacie",
+        "Urgences"
+      ],
+      "opening_hours": "Consultations annoncées : lundi au samedi 7h-17h, dimanche et jours fériés 7h-15h. Urgences annoncées 24h/24. Horaires déclarés par l'établissement, à reconfirmer.",
+      "verification_status": "partial",
+      "verification_note": "Inscription CNAMU sous l'appellation Centre médical avec antenne chirurgicale Clinique El Fateh Suka, arrondissement 6, secteur 27, Boname. Une seconde inscription sans adresse constitue un doublon probable. Le site de l'établissement indique Pissy : contradiction de localisation à résoudre. Type CMA repris du CNAMU. Téléphones, e-mail, services et horaires déclarés par l'établissement, non vérifiés indépendamment. Agrément et GPS non retrouvés.",
+      "sources": [
+        {
+          "title": "Site de la Clinique El Fateh-Suka",
+          "url": "https://cliniquesuka.com/",
+          "source_type": "official_website",
+          "date_or_period": "Mention © 2023 et 2026"
+        },
+        {
+          "title": "Site de la Clinique Suka - Contact",
+          "url": "https://suka-bf.com/contact/",
+          "source_type": "official_website",
+          "date_or_period": "Date non précisée"
+        },
+        {
+          "title": "Annuaire CNAMU",
+          "url": "https://cnamu.bf/annuaire/",
+          "source_type": "institutional_directory",
+          "date_or_period": "17 août 2026"
+        }
+      ],
+      "last_verified": "2027-01-01"
+    },
+    {
+      "id": "BF-OUA-CLINIQUE-NINA",
+      "name": "Clinique Médicale NINA",
+      "aliases": [
+        "Clinique Nina",
+        "Clinique Médicale NINA Ouagadougou"
+      ],
+      "type": "Clinique",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 23",
+      "address": "Quartier des 1200 Logements, arrondissement 5, Ouagadougou (adresse précise à confirmer)",
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Établissement répertorié par le CNAMU sous le nom Clinique Médicale NINA, arrondissement 5, secteur 23, 1200 Logements. KinaMap mentionne une Polyclinique Nina au boulevard Charles-de-Gaulle, quartier Zogona, avec les numéros 25 36 33 81 et 78 75 85 04. Il n'est pas établi s'il s'agit du même établissement, d'un déménagement ou de deux structures distinctes. Les coordonnées de KinaMap ne sont donc pas attribuées à cette fiche. Adresse précise, activité actuelle, services, horaires et GPS à confirmer.",
+      "sources": [
+        {
+          "title": "Annuaire CNAMU",
+          "url": "https://cnamu.bf/annuaire/",
+          "source_type": "official_directory",
+          "date_or_period": "17 août 2026"
+        },
+        {
+          "title": "Fiche Polyclinique Nina sur KinaMap",
+          "url": "https://www.kinamap.com/burkina-faso/ouagadougou/polyclinique-nina",
+          "source_type": "directory",
+          "date_or_period": "Non daté"
+        }
+      ],
+      "last_verified": "2027-01-01"
+    },
+    {
+      "id": "BF-OUA-CM-ESPERANCE",
+      "name": "Centre Médical de l’Espérance",
+      "aliases": [
+        "Centre Médical Espérance",
+        "Centre médical de l'Esperance",
+        "CME",
+        "Clinique CME"
+      ],
+      "type": "Centre médical",
+      "ownership": null,
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 54",
+      "address": "Ouaga 2000, arrondissement 12 selon le site de l'établissement ; arrondissement 11 dans un annuaire d'assureur (contradiction à résoudre)",
+      "gps": null,
+      "phones": [
+        "25 37 56 56"
+      ],
+      "email": null,
+      "website": "https://cliniquecme.net/",
+      "services": [],
+      "opening_hours": "Ouverture 24h/24 et 7j/7 annoncée sur le site, à confirmer",
+      "verification_status": "partial",
+      "verification_note": "Le site de l'établissement indique une localisation à Ouaga 2000, secteur 54, arrondissement 12. Un annuaire d'assureur reprend le même numéro de téléphone mais indique l'arrondissement 11. Établissement non retrouvé dans l'export CNAMU consulté. Activité actuelle, statut juridique, services, adresse précise et GPS non confirmés. Ne pas confondre avec la Clinique Esperanza de Patte-d’Oie.",
+      "sources": [
+        {
+          "title": "Site du Centre Médical de l’Espérance",
+          "url": "https://cliniquecme.net/",
+          "source_type": "official_website",
+          "date_or_period": "Octobre 2026"
+        }
+      ],
+      "last_verified": "2027-01-01"
+    },
+    {
+      "id": "BF-OUA-CMU-SECTEUR-52",
+      "name": "CMU du secteur 52",
+      "aliases": [
+        "CMU secteur 52",
+        "Centre médical urbain du secteur 52",
+        "CMU Patte d’Oie",
+        "Centre médical urbain de la Patte d’Oie"
+      ],
+      "type": "CMU",
+      "ownership": null,
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 52",
+      "address": "Quartier Patte d’Oie, arrondissement 12 (adresse précise à confirmer)",
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "L’existence du Centre médical urbain du secteur 52 est documentée par des sources administratives et de presse. Le quartier Patte d’Oie est mentionné. Le secteur 52 relève de l’arrondissement 12 selon un document administratif. Le statut public reste à confirmer. Une maternité rénovée à la Patte d’Oie est signalée dans la presse, mais son rattachement à ce CMU n’est pas établi. District sanitaire, adresse précise, GPS, contacts, services actuels et horaires non vérifiés.",
+      "sources": [
+        {
+          "title": "Fonction publique du Burkina Faso – Visites médicales des retraités",
+          "url": "https://www.fonction-publique.gov.bf/accueil/actualites/details?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=801&cHash=4ba8551175f489887c10879cff8e83de",
+          "source_type": "institutional",
+          "date_or_period": "Vers 2022"
+        },
+        {
+          "title": "LeFaso.net – Article sur le CMU du secteur 52",
+          "url": "https://img1.lefaso.net/spip.php?article103420",
+          "source_type": "press",
+          "date_or_period": "Vers 2021"
+        },
+        {
+          "title": "Document administratif – Liste des DCI, secteurs et arrondissements",
+          "url": "https://businessprocedures.bf/media/liste%20des%20DCI%201.pdf",
+          "source_type": "administrative_document",
+          "date_or_period": "Non daté"
+        },
+        {
+          "title": "LeFaso.net – La maternité de la Patte-d’oie rénovée",
+          "url": "https://lefaso.net/Sante-La-maternite-de-la-Patte-d-oie-renovee-au-grand-bonheur-des-populations",
+          "source_type": "press",
+          "date_or_period": "Date non déterminée"
+        }
+      ],
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "BF-OUA-CLINIQUE-PHILADELPHIE",
+      "name": "Clinique Philadelphie",
+      "aliases": [
+        "La Clinique Philadelphie",
+        "Clinique Philadelphie Ouagadougou"
+      ],
+      "type": "Clinique",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 3",
+      "address": "404 rue du Président Maurice Yaméogo, Koulouba, arrondissement 1, Ouagadougou",
+      "gps": null,
+      "phones": [
+        "70 33 60 42"
+      ],
+      "email": "contact@cliniquephiladelphie-bf.org",
+      "website": "https://www.facebook.com/people/La-Clinique-Philadelphie/61554075870450/",
+      "services": [
+        "Consultations médicales",
+        "Laboratoire",
+        "Imagerie médicale",
+        "Hospitalisation",
+        "Urgences"
+      ],
+      "opening_hours": "Urgences annoncées 24h/24. Horaires des consultations à confirmer.",
+      "verification_status": "partial",
+      "verification_note": "Inscription CNAMU d'août 2026 : arrondissement 1, secteur 3, Koulouba. Une page attribuée à l'établissement publie l'adresse, le téléphone, l'e-mail et les services. Ces informations déclaratives ne sont pas vérifiées indépendamment. Agrément, GPS et activité actuelle à confirmer.",
+      "sources": [
+        {
+          "title": "Page de la Clinique Philadelphie",
+          "url": "https://www.facebook.com/people/La-Clinique-Philadelphie/61554075870450/",
+          "source_type": "social_media",
+          "date_or_period": "Date non précisée"
+        },
+        {
+          "title": "Annuaire CNAMU",
+          "url": "https://cnamu.bf/annuaire/",
+          "source_type": "institutional_directory",
+          "date_or_period": "17 août 2026"
+        }
+      ],
+      "last_verified": "2027-01-01"
+    },
+    {
+      "id": "BF-OUA-CM-LARRY-EBERT",
+      "name": "Centre Médical Larry Ebert",
+      "aliases": [
+        "Centre médical Larry Ebert",
+        "CML Larry Ebert",
+        "Larry Ebert",
+        "Centre Médical de Wayalghin"
+      ],
+      "type": "Centre médical",
+      "ownership": "private_nonprofit",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 27",
+      "address": "Quartier Wayalghin, secteur 27, Ouagadougou (adresse précise à confirmer)",
+      "gps": null,
+      "phones": [
+        "25 36 40 33",
+        "60 14 06 75"
+      ],
+      "email": "cmlarryebert@gmail.com",
+      "website": "https://larry-ebert.com/",
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Existence historique documentée par une inauguration en 2006. Le site de l'établissement indique une localisation à Wayalghin, secteur 27, ainsi qu'un statut confessionnel et à but non lucratif. Inscription CNAMU non retrouvée dans l'export consulté. Téléphones et e-mail déclarés par l'établissement, non vérifiés indépendamment. Services actuels, horaires, agrément, adresse précise et GPS non confirmés.",
+      "sources": [
+        {
+          "title": "Site du Centre Médical Larry Ebert",
+          "url": "https://larry-ebert.com/",
+          "source_type": "official_website",
+          "date_or_period": "Non daté"
+        },
+        {
+          "title": "Article sur l'inauguration du Centre Médical Larry Ebert",
+          "url": "https://lefaso.net/?id_article=14616&page=impression",
+          "source_type": "press",
+          "date_or_period": "2006"
+        }
+      ],
+      "last_verified": "2027-01-01"
+    },
+    {
+      "id": "BF-OUA-CLINIQUE-CMCO",
+      "name": "Clinique Médicale Centre d'Or",
+      "aliases": [
+        "CMCO",
+        "Clinique Centre d'Or",
+        "Clinique Médicale D'Or"
+      ],
+      "type": "Clinique",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 52",
+      "address": "Quartier Patte-d'Oie, arrondissement 12, Ouagadougou",
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": "https://cliniquecmco.net/",
+      "services": [
+        "Urgences médicales",
+        "Urgences chirurgicales",
+        "Urgences obstétricales",
+        "Pédiatrie",
+        "Hospitalisation",
+        "Laboratoire",
+        "Imagerie médicale",
+        "Spécialités médicales et chirurgicales"
+      ],
+      "opening_hours": "Urgences et pédiatrie annoncées 24h/24. Consultations spécialisées sur rendez-vous. Horaires à reconfirmer.",
+      "verification_status": "partial",
+      "verification_note": "Inscription CNAMU sous le nom Clinique Médicale D'Or (CMCO), arrondissement 12, secteur 52, Patte-d'Oie. Le site de l'établissement présente une dénomination presque identique et des services concordants. Téléphone non retrouvé. Services et horaires déclarés sur le site, non vérifiés indépendamment. Agrément, GPS et activité actuelle non confirmés indépendamment.",
+      "sources": [
+        {
+          "title": "Site de la Clinique Médicale Centre d'Or",
+          "url": "https://cliniquecmco.net/",
+          "source_type": "official_website",
+          "date_or_period": "Non daté"
+        },
+        {
+          "title": "Annuaire CNAMU",
+          "url": "https://cnamu.bf/annuaire/",
+          "source_type": "institutional_directory",
+          "date_or_period": "17 août 2026"
+        }
+      ],
+      "last_verified": "2027-01-01"
+    },
+    {
+      "id": "BF-OUA-POLYCLINIQUE-PCIO",
+      "name": "Polyclinique Internationale de Ouagadougou",
+      "aliases": [
+        "PCIO",
+        "Polyclinique Internationale Ouagadougou",
+        "Clinique du Cœur"
+      ],
+      "type": "Polyclinique",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 54",
+      "address": "Ouaga 2000, arrondissement 12 (adresse précise à confirmer)",
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": "https://pcio.org/",
+      "services": [
+        "Bloc opératoire",
+        "Réanimation",
+        "Hospitalisation",
+        "Imagerie médicale",
+        "Laboratoire",
+        "Pharmacie",
+        "Médecine générale",
+        "Consultations spécialisées"
+      ],
+      "opening_hours": "Médecins généralistes annoncés 24h/24. Spécialistes : lundi au vendredi 8h-18h, samedi 8h-12h. Horaires à reconfirmer.",
+      "verification_status": "partial",
+      "verification_note": "Inscription CNAMU sous le nom Polyclinique Internationale de Ouagadougou, arrondissement 12, secteur 54, Ouaga 2000. Une seconde entrée sans adresse constitue un doublon probable. Le site indique une ouverture en 2008 et l'ancien nom Clinique du Cœur. Services et horaires déclarés par l'établissement, non vérifiés indépendamment. Adresse précise, téléphone, GPS et agrément non retrouvés.",
+      "sources": [
+        {
+          "title": "Site de la Polyclinique Internationale de Ouagadougou",
+          "url": "https://pcio.org/",
+          "source_type": "official_website",
+          "date_or_period": "Non daté"
+        },
+        {
+          "title": "Annuaire CNAMU",
+          "url": "https://cnamu.bf/annuaire/",
+          "source_type": "institutional_directory",
+          "date_or_period": "17 août 2026"
+        }
+      ],
+      "last_verified": "2027-01-01"
+    },
+    {
+      "id": "BF-OUA-POLYCLINIQUE-NDP",
+      "name": "Polyclinique Notre Dame de la Paix",
+      "aliases": [
+        "PNDP",
+        "Polyclinique Notre-Dame de la Paix",
+        "Notre Dame de la Paix"
+      ],
+      "type": "Polyclinique",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": null,
+      "address": "Somgandé, secteur 19 selon le CNAMU ; secteur 24 indiqué sur le site de l'établissement (contradiction à résoudre)",
+      "gps": null,
+      "phones": [
+        "25 35 80 80",
+        "25 35 61 61",
+        "25 35 71 71"
+      ],
+      "email": "secretariat@pndp.bf",
+      "website": "https://pndp.bf/",
+      "services": [
+        "Urgences médicales et chirurgicales",
+        "Médecine générale",
+        "Cardiologie",
+        "Gynécologie",
+        "Pédiatrie",
+        "ORL",
+        "Ophtalmologie",
+        "Hospitalisation",
+        "Imagerie médicale",
+        "Laboratoire",
+        "Pharmacie"
+      ],
+      "opening_hours": "Consultations annoncées : lundi au vendredi 7h30-18h, samedi 8h-13h. Urgences annoncées 24h/24. Horaires déclarés par l'établissement, à reconfirmer.",
+      "verification_status": "partial",
+      "verification_note": "Inscription au CNAMU d'août 2026 et mention dans un faire-part du 29 septembre 2026. Le site de l'établissement indique le secteur 24, tandis que le CNAMU indique l'arrondissement 4, secteur 19, Somgandé. Localisation exacte à clarifier. Téléphones, e-mail, services et horaires déclarés par l'établissement, non vérifiés indépendamment. Agrément et GPS non retrouvés.",
+      "sources": [
+        {
+          "title": "Site officiel de la Polyclinique Notre Dame de la Paix",
+          "url": "https://pndp.bf/",
+          "source_type": "official_website",
+          "date_or_period": "Mention © 2026"
+        },
+        {
+          "title": "Annuaire CNAMU",
+          "url": "https://cnamu.bf/annuaire/",
+          "source_type": "institutional_directory",
+          "date_or_period": "17 août 2026"
+        },
+        {
+          "title": "Faire-part de décès mentionnant la polyclinique",
+          "url": "https://lefaso.net/Deces-de-SAWADOGO-Marie-Louise-Remerciements-et-faire-part",
+          "source_type": "press",
+          "date_or_period": "29 septembre 2026"
+        }
+      ],
+      "last_verified": "2027-01-01"
+    },
+    {
+      "id": "BF-OUA-POLYCLINIQUE-SANDOF",
+      "name": "Polyclinique Sandof",
+      "aliases": [
+        "Sandof",
+        "Clinique Sandof"
+      ],
+      "type": "Polyclinique",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 23",
+      "address": "Avenue Babanguida, quartier des 1200 Logements, arrondissement 5, Ouagadougou. 09 BP 1201 Ouagadougou 09.",
+      "gps": null,
+      "phones": [
+        "25 36 09 06"
+      ],
+      "email": null,
+      "website": "https://polyclinique-sandof.com/",
+      "services": [
+        "Consultations médicales",
+        "Chirurgie",
+        "Urgences",
+        "Explorations fonctionnelles"
+      ],
+      "opening_hours": "Fonctionnement annoncé 24h/24. À reconfirmer.",
+      "verification_status": "partial",
+      "verification_note": "Inscription CNAMU d'août 2026 : arrondissement 5, secteur 23, 1200 Logements. Adresse et boîte postale publiées sur le site de l'établissement. Téléphone 25 36 09 06 trouvé dans une liste d'assureur non datée. Services et fonctionnement 24h/24 déclarés par l'établissement. GPS, agrément et activité actuelle non confirmés indépendamment.",
+      "sources": [
+        {
+          "title": "Site de la Polyclinique Sandof",
+          "url": "https://polyclinique-sandof.com/",
+          "source_type": "official_website",
+          "date_or_period": "Non daté"
+        },
+        {
+          "title": "Annuaire CNAMU",
+          "url": "https://cnamu.bf/annuaire/",
+          "source_type": "institutional_directory",
+          "date_or_period": "17 août 2026"
+        },
+        {
+          "title": "Réseau médical Coris Assurances",
+          "url": "http://coris-assurances.com/reseau-medical/",
+          "source_type": "insurance_directory",
+          "date_or_period": "Date non précisée"
+        }
+      ],
+      "last_verified": "2027-01-01"
+    },
+    {
+      "id": "BF-OUA-CSPS-SECTEUR-17",
+      "name": "CSPS du secteur 17 (Tanghin)",
+      "aliases": [
+        "CSPS secteur 17",
+        "CSPS de Tanghin secteur 17",
+        "Centre de santé de Tanghin",
+        "CMU du secteur 17 Tanghin",
+        "Centre médical urbain du secteur 17"
+      ],
+      "type": "CSPS",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Nongr-Massom",
+      "sector": "Secteur 17",
+      "address": "Quartier Tanghin, arrondissement 4 (localisation précise à confirmer)",
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Une étude environnementale publiée par la Banque européenne d'investissement documente un CSPS du secteur 17 à Tanghin et un projet visant à le transformer en CMU. La réalisation du reclassement n'est pas établie. Un annuaire non daté emploie le nom Centre médical urbain du secteur 17 Tanghin, sans preuve suffisante de son statut opérationnel actuel. Arrondissement 4 et district sanitaire de Nongr-Massom selon l'étude. Adresse précise, GPS, contacts, services actuels et horaires non vérifiés.",
+      "sources": [
+        {
+          "title": "Banque européenne d'investissement – Étude environnementale du projet",
+          "url": "https://www.eib.org/attachments/registers/130936396.pdf",
+          "source_type": "institutional_document",
+          "date_or_period": "Date non déterminée"
+        },
+        {
+          "title": "Annuaire Faso Santé – Centre médical urbain du secteur 17 Tanghin",
+          "url": "https://www.fasosante.ytsamy.name/pharmacie/view/centre-medical-urbain-du-sect-17-tanghin-ouagadougou",
+          "source_type": "directory",
+          "date_or_period": "Non daté"
+        }
+      ],
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "BF-OUA-CSPS-BEOG-NONMA",
+      "name": "CSPS Beog Nonma",
+      "aliases": [
+        "Centre de santé et de promotion sociale Beog Nonma",
+        "CSPS de Beog Nonma",
+        "Beog Nonma"
+      ],
+      "type": "CSPS",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 17",
+      "address": "Quartier Noghin, arrondissement 4 (adresse précise à confirmer)",
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Le CNAMU identifie le Centre de santé et de promotion sociale Beog Nonma comme un CSPS privé situé dans l'arrondissement 4, secteur 17, quartier Noghin. La liste est liée aux structures sanitaires privées concernées par la formation aux outils du RAMU. Le rattachement au district sanitaire de Nongr-Massom est probable mais non confirmé pour cet établissement. Adresse précise, GPS, contacts, services, horaires et convention RAMU en vigueur non vérifiés.",
+      "sources": [
+        {
+          "title": "CNAMU – Liste des structures sanitaires privées de la région du Kadiogo",
+          "url": "https://cnamu.bf/index.php/blog/actualite/prestations-du-ramu-liste-des-structures-sanitaires-privees-de-la-region-du-kadiogo",
+          "source_type": "institutional",
+          "date_or_period": "Date non déterminée"
+        },
+        {
+          "title": "Banque européenne d'investissement – Étude environnementale du projet",
+          "url": "https://www.eib.org/attachments/registers/130936396.pdf",
+          "source_type": "institutional_document",
+          "date_or_period": "Date non déterminée"
+        }
+      ],
+      "last_verified": "2026-12-31"
+    },
+    {
+      "id": "BF-OUA-POLYCLINIQUE-YENTEMA",
+      "name": "Polyclinique Yentema",
+      "aliases": [
+        "Yentema",
+        "Polyclinique Yentema Ouagadougou"
+      ],
+      "type": "Polyclinique",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 3",
+      "address": "Avenue Monseigneur Thévenoud, côté nord de la cathédrale, porte 275, Koulouba, arrondissement 1. 01 BP 1130 Ouagadougou 01.",
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": "http://www.polycliniqueyentema.com/",
+      "services": [
+        "Gynécologie",
+        "Accouchement",
+        "Cardiologie",
+        "Pédiatrie",
+        "Chirurgie générale",
+        "Médecine générale",
+        "Laboratoire",
+        "Hospitalisation",
+        "Urgences"
+      ],
+      "opening_hours": "Consultations annoncées 7j/7. Urgences annoncées 24h/24. Horaires à reconfirmer.",
+      "verification_status": "partial",
+      "verification_note": "Inscription CNAMU d'août 2026 : arrondissement 1, secteur 3, Koulouba. Une seconde entrée sans adresse constitue un doublon probable. Adresse et services publiés sur le site de l'établissement. Téléphone, GPS, agrément et activité actuelle non confirmés indépendamment. Horaires déclarés par l'établissement, à reconfirmer.",
+      "sources": [
+        {
+          "title": "Site de la Polyclinique Yentema",
+          "url": "http://www.polycliniqueyentema.com/",
+          "source_type": "official_website",
+          "date_or_period": "Non daté"
+        },
+        {
+          "title": "Annuaire CNAMU",
+          "url": "https://cnamu.bf/annuaire/",
+          "source_type": "institutional_directory",
+          "date_or_period": "17 août 2026"
+        }
+      ],
+      "last_verified": "2027-01-01"
+    },
+    {
+      "id": "BF-OUA-CSPS-BISSIGHIN",
+      "name": "CSPS de Bissighin",
+      "type": "CSPS",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "Secteur 35 (à confirmer)",
+      "address": "Arrondissement 8, secteur 35, Ouagadougou (adresse précise à confirmer)",
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Existence et activité documentées en août 2026. Statut public mentionné dans les données historiques du portail FBR du ministère de la Santé. Localisation indiquée à l'arrondissement 8, secteur 35 par une source associative. Rattachement au district sanitaire de Sig-Noghin déduit, à confirmer officiellement. Une maternité est mentionnée dans un ancien profil, mais son fonctionnement actuel n'est pas confirmé. Une activité de planification familiale a été signalée lors d'une campagne, sans confirmation de disponibilité permanente. Le dispensaire a bénéficié d'une réfection et d'un don de matériel en août 2026. Adresse précise, GPS, contacts officiels, services actuels et horaires à vérifier.",
+      "sources": [
+        {
+          "title": "Burkina24 - Solidarité : les natifs d'août mettent leur anniversaire au service du CSPS de Bissighin",
+          "url": "https://burkina24.com/2026/08/30/solidarite-les-natifs-daout-mettent-leur-anniversaire-au-service-du-csps-de-bissighin/",
+          "source_type": "press",
+          "date_or_period": "30 août 2026"
+        },
+        {
+          "title": "Programme Genre - Article relatif au CSPS de Bissighin",
+          "url": "https://programme-genre.org/spip.php?article331=",
+          "source_type": "association_website",
+          "date_or_period": "Date non précisée"
+        },
+        {
+          "title": "Portail FBR du ministère de la Santé - Fiche établissement 507",
+          "url": "http://www.fbrburkina.org/data/showentity/507",
+          "source_type": "institutional_database",
+          "date_or_period": "Données 2014-2017"
+        },
+        {
+          "title": "Amicaall - Profil de l'arrondissement de Sig-Noghin",
+          "url": "http://www.amicaall.org/publications/profiles/Burkina_profiles/Brukina_profiles%202/Profil%20Sig-Noghin.pdf",
+          "source_type": "institutional_document",
+          "date_or_period": "Ancien document, date non précisée"
+        },
+        {
+          "title": "Page Facebook du district sanitaire de Sig-Noghin",
+          "url": "https://www.facebook.com/profile.php?id=100084896941909",
+          "source_type": "official_social_media",
+          "date_or_period": "Date non précisée"
+        }
+      ],
+      "last_verified": "2026-12-31"
     }
-  ],
-  "last_verified": "2026-12-31"
-},
-{
-  "id": "BF-OUA-CMA-COMPASSION",
-  "name": "Centre médical avec antenne chirurgicale La Compassion",
-  "aliases": [
-    "CMA La Compassion",
-    "Centre médical La Compassion",
-    "Centre Médical Compassion",
-    "La Compassion Tanghin"
-  ],
-  "type": "CMA",
-  "ownership": "private",
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": "Secteur 17",
-  "address": "Quartier Tanghin, arrondissement 4 (adresse précise à confirmer)",
-  "gps": null,
-  "phones": ["25 48 24 24"],
-  "email": null,
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Une étude universitaire de 2014 identifie le Centre médical avec antenne chirurgicale La Compassion, créé en 2005, situé à Tanghin, secteur 17, arrondissement 4. Elle le décrit comme privé à but humanitaire et semi-privé. Les services recensés à l'époque ne sont pas considérés comme actuels. Le CNAMU mentionne un Centre Médical Compassion dans le secteur 17, probablement le même établissement. Le numéro 25 48 24 24 provient d'un annuaire non daté et n'a pas été testé. Statut juridique exact, district sanitaire, activité actuelle, adresse précise, GPS, services et horaires à confirmer.",
-  "sources": [
-    {
-      "title": "2iE – Étude sur les formations sanitaires privées de Ouagadougou",
-      "url": "https://documentation.2ie-edu.org/cdi2ie/opac_css/doc_num.php?explnum_id=3256",
-      "source_type": "academic_document",
-      "date_or_period": "Enquête de 2014"
-    },
-    {
-      "title": "KinaMap – Centre médical La Compassion",
-      "url": "https://www.kinamap.com/burkina-faso/ouagadougou/centre-medical-la-compassion",
-      "source_type": "directory",
-      "date_or_period": "Non daté"
-    },
-    {
-      "title": "CNAMU – Liste des structures sanitaires privées de la région du Kadiogo",
-      "url": "https://cnamu.bf/index.php/blog/actualite/prestations-du-ramu-liste-des-structures-sanitaires-privees-de-la-region-du-kadiogo",
-      "source_type": "institutional",
-      "date_or_period": "Date non déterminée"
-    }
-  ],
-  "last_verified": "2026-12-31"
-},
-
-{
-  "id": "BF-OUA-CSPS-WAYALGHIN",
-  "name": "CSPS de Wayalghin",
-  "aliases": [
-    "CSPS Wayalghin",
-    "CSPS Wayalguin",
-    "Centre de santé de Wayalghin",
-    "CMU de Wayalghin"
-  ],
-  "type": "CSPS",
-  "ownership": null,
-  "city": "Ouagadougou",
-  "district": "Nongr-Massom",
-  "sector": "Secteur 21",
-  "address": null,
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Existence du CSPS de Wayalghin documentée par la presse en 2026 et par l'UNICEF en 2020. Le secteur 21 et le district sanitaire de Nongr-Massom sont documentés pour la situation de 2020. L'appellation CMU de Wayalghin apparaît dans un article de 2026, mais le reclassement officiel de la structure n'est pas établi. Statut public probable mais non confirmé. Adresse précise, GPS, contacts, services actuels et horaires non vérifiés.",
-  "sources": [
-    {
-      "title": "Mousso News – Journée d'hygiène au CSPS de Wayalghin",
-      "url": "https://www.moussonews.com/ouagadougou-jeune-chercheur-du-sahel-ignace-kiendrebeogo-mobilise-la-communaute-pour-ameliorer-lhygiene-au-csps-de-wayalghin/",
-      "source_type": "press",
-      "date_or_period": "31 octobre 2026"
-    },
-    {
-      "title": "UNICEF Burkina Faso – Lancement des Journées vitamine",
-      "url": "https://www.unicef.org/burkinafaso/communiques-de-presse/lancement-des-journees-vitamine-au-burkina-faso-plus-de-3-millions-denfants",
-      "source_type": "institutional",
-      "date_or_period": "Décembre 2020"
-    }
-  ],
-  "last_verified": "2026-12-31"
-},{
-  "id": "BF-OUA-CMA-SAGLTAABA",
-  "name": "Centre médical avec antenne chirurgicale de l’association Sagltaaba pour l’épanouissement de la femme et de la jeune fille (ASEFF)",
-  "aliases": [
-    "CMA Sagltaaba",
-    "Centre médical Sagltaaba",
-    "Centre médical ASEFF",
-    "CMA ASEFF",
-    "Association Sagltaaba"
-  ],
-  "type": "CMA",
-  "ownership": "private_nonprofit",
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": "Secteur 17",
-  "address": "Tanghin, arrondissement 4 (localisation historique de 2018, à reconfirmer ; une source mentionne également Kamboincé)",
-  "gps": null,
-  "phones": [
-    "70 25 28 18",
-    "70 30 88 74"
-  ],
-  "email": null,
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "L'existence du Centre médical avec antenne chirurgicale de l'association Sagltaaba pour l'épanouissement de la femme et de la jeune fille (ASEFF) est confirmée par le ministère de la Santé, qui rapporte son inauguration officielle le 11 avril 2026. Burkina24 documente son historique : CSPS autorisé en 2006 puis devenu centre médical en 2013. La localisation de Tanghin, secteur 17, arrondissement 4 provient d'une source de 2018 et reste à reconfirmer. Un ancien annuaire mentionne Kamboincé, ce qui crée une contradiction géographique. Les téléphones proviennent d'un annuaire ancien et n'ont pas été testés. Le district sanitaire, l'adresse précise, le GPS, les services actuels, les horaires et les urgences restent à vérifier.",
-  "sources": [
-    {
-      "title": "Ministère de la Santé – Inauguration du centre médical de l'association Sagltaaba",
-      "url": "https://sante.gov.bf/detail?cHash=294548bea12d276f6efaf73272f33922&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=1112",
-      "source_type": "institutional",
-      "date_or_period": "11 avril 2026"
-    },
-    {
-      "title": "Burkina24 – Santé au Burkina : gratuité de soins à l'association Sagltaaba",
-      "url": "https://burkina24.com/2018/12/20/sante-au-burkina-gratuite-de-soins-a-lassociation-sagltaaba/",
-      "source_type": "press",
-      "date_or_period": "20 décembre 2018"
-    },
-    {
-      "title": "Infossante – Centre médical Sagltaaba ASEFF",
-      "url": "https://infossante.net/centre-medical-sagltaaba-aseff-312/",
-      "source_type": "directory",
-      "date_or_period": "Ancien, date non déterminée"
-    }
-  ],
-  "last_verified": "2026-12-31"
-},
-
-{
-  "id": "BF-OUA-CMA-EL-FATEH-SUKA",
-  "name": "Clinique El Fateh-Suka",
-  "aliases": [
-    "Clinique Suka",
-    "Clinique El Fateh Suka",
-    "Centre médical avec antenne chirurgicale Clinique El Fateh Suka",
-    "Suka"
-  ],
-  "type": "CMA",
-  "ownership": "private",
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": "Secteur 27",
-  "address": "Boname, arrondissement 6 selon le CNAMU ; Pissy indiqué sur le site de l'établissement (localisation exacte à clarifier)",
-  "gps": null,
-  "phones": [
-    "25 43 06 00",
-    "25 43 16 43"
-  ],
-  "email": "infos@cliniquesuka.com",
-  "website": "https://cliniquesuka.com/",
-  "services": [
-    "Pédiatrie",
-    "Maternité",
-    "Médecine",
-    "Chirurgie générale",
-    "Laboratoire",
-    "Imagerie médicale",
-    "Pharmacie",
-    "Urgences"
-  ],
-  "opening_hours": "Consultations annoncées : lundi au samedi 7h-17h, dimanche et jours fériés 7h-15h. Urgences annoncées 24h/24. Horaires déclarés par l'établissement, à reconfirmer.",
-  "verification_status": "partial",
-  "verification_note": "Inscription CNAMU sous l'appellation Centre médical avec antenne chirurgicale Clinique El Fateh Suka, arrondissement 6, secteur 27, Boname. Une seconde inscription sans adresse constitue un doublon probable. Le site de l'établissement indique Pissy : contradiction de localisation à résoudre. Type CMA repris du CNAMU. Téléphones, e-mail, services et horaires déclarés par l'établissement, non vérifiés indépendamment. Agrément et GPS non retrouvés.",
-  "sources": [
-    {
-      "title": "Site de la Clinique El Fateh-Suka",
-      "url": "https://cliniquesuka.com/",
-      "source_type": "official_website",
-      "date_or_period": "Mention © 2023 et 2026"
-    },
-    {
-      "title": "Site de la Clinique Suka - Contact",
-      "url": "https://suka-bf.com/contact/",
-      "source_type": "official_website",
-      "date_or_period": "Date non précisée"
-    },
-    {
-      "title": "Annuaire CNAMU",
-      "url": "https://cnamu.bf/annuaire/",
-      "source_type": "institutional_directory",
-      "date_or_period": "17 août 2026"
-    }
-  ],
-  "last_verified": "2027-01-01"
-}.
-
-{
-  "id": "BF-OUA-CLINIQUE-NINA",
-  "name": "Clinique Médicale NINA",
-  "aliases": [
-    "Clinique Nina",
-    "Clinique Médicale NINA Ouagadougou"
-  ],
-  "type": "Clinique",
-  "ownership": "private",
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": "Secteur 23",
-  "address": "Quartier des 1200 Logements, arrondissement 5, Ouagadougou (adresse précise à confirmer)",
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Établissement répertorié par le CNAMU sous le nom Clinique Médicale NINA, arrondissement 5, secteur 23, 1200 Logements. KinaMap mentionne une Polyclinique Nina au boulevard Charles-de-Gaulle, quartier Zogona, avec les numéros 25 36 33 81 et 78 75 85 04. Il n'est pas établi s'il s'agit du même établissement, d'un déménagement ou de deux structures distinctes. Les coordonnées de KinaMap ne sont donc pas attribuées à cette fiche. Adresse précise, activité actuelle, services, horaires et GPS à confirmer.",
-  "sources": [
-    {
-      "title": "Annuaire CNAMU",
-      "url": "https://cnamu.bf/annuaire/",
-      "source_type": "official_directory",
-      "date_or_period": "17 août 2026"
-    },
-    {
-      "title": "Fiche Polyclinique Nina sur KinaMap",
-      "url": "https://www.kinamap.com/burkina-faso/ouagadougou/polyclinique-nina",
-      "source_type": "directory",
-      "date_or_period": "Non daté"
-    }
-  ],
-  "last_verified": "2027-01-01"
-},
-
-
-{
-  "id": "BF-OUA-CM-ESPERANCE",
-  "name": "Centre Médical de l’Espérance",
-  "aliases": [
-    "Centre Médical Espérance",
-    "Centre médical de l'Esperance",
-    "CME",
-    "Clinique CME"
-  ],
-  "type": "Centre médical",
-  "ownership": null,
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": "Secteur 54",
-  "address": "Ouaga 2000, arrondissement 12 selon le site de l'établissement ; arrondissement 11 dans un annuaire d'assureur (contradiction à résoudre)",
-  "gps": null,
-  "phones": [
-    "25 37 56 56"
-  ],
-  "email": null,
-  "website": "https://cliniquecme.net/",
-  "services": [],
-  "opening_hours": "Ouverture 24h/24 et 7j/7 annoncée sur le site, à confirmer",
-  "verification_status": "partial",
-  "verification_note": "Le site de l'établissement indique une localisation à Ouaga 2000, secteur 54, arrondissement 12. Un annuaire d'assureur reprend le même numéro de téléphone mais indique l'arrondissement 11. Établissement non retrouvé dans l'export CNAMU consulté. Activité actuelle, statut juridique, services, adresse précise et GPS non confirmés. Ne pas confondre avec la Clinique Esperanza de Patte-d’Oie.",
-  "sources": [
-    {
-      "title": "Site du Centre Médical de l’Espérance",
-      "url": "https://cliniquecme.net/",
-      "source_type": "official_website",
-      "date_or_period": "Octobre 2026"
-    }
-  ],
-  "last_verified": "2027-01-01"
-},
-
-
-
-{
-  "id": "BF-OUA-CMU-SECTEUR-52",
-  "name": "CMU du secteur 52",
-  "aliases": [
-    "CMU secteur 52",
-    "Centre médical urbain du secteur 52",
-    "CMU Patte d’Oie",
-    "Centre médical urbain de la Patte d’Oie"
-  ],
-  "type": "CMU",
-  "ownership": null,
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": "Secteur 52",
-  "address": "Quartier Patte d’Oie, arrondissement 12 (adresse précise à confirmer)",
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "L’existence du Centre médical urbain du secteur 52 est documentée par des sources administratives et de presse. Le quartier Patte d’Oie est mentionné. Le secteur 52 relève de l’arrondissement 12 selon un document administratif. Le statut public reste à confirmer. Une maternité rénovée à la Patte d’Oie est signalée dans la presse, mais son rattachement à ce CMU n’est pas établi. District sanitaire, adresse précise, GPS, contacts, services actuels et horaires non vérifiés.",
-  "sources": [
-    {
-      "title": "Fonction publique du Burkina Faso – Visites médicales des retraités",
-      "url": "https://www.fonction-publique.gov.bf/accueil/actualites/details?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=801&cHash=4ba8551175f489887c10879cff8e83de",
-      "source_type": "institutional",
-      "date_or_period": "Vers 2022"
-    },
-    {
-      "title": "LeFaso.net – Article sur le CMU du secteur 52",
-      "url": "https://img1.lefaso.net/spip.php?article103420",
-      "source_type": "press",
-      "date_or_period": "Vers 2021"
-    },
-    {
-      "title": "Document administratif – Liste des DCI, secteurs et arrondissements",
-      "url": "https://businessprocedures.bf/media/liste%20des%20DCI%201.pdf",
-      "source_type": "administrative_document",
-      "date_or_period": "Non daté"
-    },
-    {
-      "title": "LeFaso.net – La maternité de la Patte-d’oie rénovée",
-      "url": "https://lefaso.net/Sante-La-maternite-de-la-Patte-d-oie-renovee-au-grand-bonheur-des-populations",
-      "source_type": "press",
-      "date_or_period": "Date non déterminée"
-    }
-  ],
-  "last_verified": "2026-12-31"
-},
-
-{
-  "id": "BF-OUA-CLINIQUE-PHILADELPHIE",
-  "name": "Clinique Philadelphie",
-  "aliases": [
-    "La Clinique Philadelphie",
-    "Clinique Philadelphie Ouagadougou"
-  ],
-  "type": "Clinique",
-  "ownership": "private",
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": "Secteur 3",
-  "address": "404 rue du Président Maurice Yaméogo, Koulouba, arrondissement 1, Ouagadougou",
-  "gps": null,
-  "phones": [
-    "70 33 60 42"
-  ],
-  "email": "contact@cliniquephiladelphie-bf.org",
-  "website": "https://www.facebook.com/people/La-Clinique-Philadelphie/61554075870450/",
-  "services": [
-    "Consultations médicales",
-    "Laboratoire",
-    "Imagerie médicale",
-    "Hospitalisation",
-    "Urgences"
-  ],
-  "opening_hours": "Urgences annoncées 24h/24. Horaires des consultations à confirmer.",
-  "verification_status": "partial",
-  "verification_note": "Inscription CNAMU d'août 2026 : arrondissement 1, secteur 3, Koulouba. Une page attribuée à l'établissement publie l'adresse, le téléphone, l'e-mail et les services. Ces informations déclaratives ne sont pas vérifiées indépendamment. Agrément, GPS et activité actuelle à confirmer.",
-  "sources": [
-    {
-      "title": "Page de la Clinique Philadelphie",
-      "url": "https://www.facebook.com/people/La-Clinique-Philadelphie/61554075870450/",
-      "source_type": "social_media",
-      "date_or_period": "Date non précisée"
-    },
-    {
-      "title": "Annuaire CNAMU",
-      "url": "https://cnamu.bf/annuaire/",
-      "source_type": "institutional_directory",
-      "date_or_period": "17 août 2026"
-    }
-  ],
-  "last_verified": "2027-01-01"
-},
-
-{
-  "id": "BF-OUA-CM-LARRY-EBERT",
-  "name": "Centre Médical Larry Ebert",
-  "aliases": [
-    "Centre médical Larry Ebert",
-    "CML Larry Ebert",
-    "Larry Ebert",
-    "Centre Médical de Wayalghin"
-  ],
-  "type": "Centre médical",
-  "ownership": "private_nonprofit",
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": "Secteur 27",
-  "address": "Quartier Wayalghin, secteur 27, Ouagadougou (adresse précise à confirmer)",
-  "gps": null,
-  "phones": [
-    "25 36 40 33",
-    "60 14 06 75"
-  ],
-  "email": "cmlarryebert@gmail.com",
-  "website": "https://larry-ebert.com/",
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Existence historique documentée par une inauguration en 2006. Le site de l'établissement indique une localisation à Wayalghin, secteur 27, ainsi qu'un statut confessionnel et à but non lucratif. Inscription CNAMU non retrouvée dans l'export consulté. Téléphones et e-mail déclarés par l'établissement, non vérifiés indépendamment. Services actuels, horaires, agrément, adresse précise et GPS non confirmés.",
-  "sources": [
-    {
-      "title": "Site du Centre Médical Larry Ebert",
-      "url": "https://larry-ebert.com/",
-      "source_type": "official_website",
-      "date_or_period": "Non daté"
-    },
-    {
-      "title": "Article sur l'inauguration du Centre Médical Larry Ebert",
-      "url": "https://lefaso.net/?id_article=14616&page=impression",
-      "source_type": "press",
-      "date_or_period": "2006"
-    }
-  ],
-  "last_verified": "2027-01-01"
-},
-
-
-
-{
-  "id": "BF-OUA-CLINIQUE-CMCO",
-  "name": "Clinique Médicale Centre d'Or",
-  "aliases": [
-    "CMCO",
-    "Clinique Centre d'Or",
-    "Clinique Médicale D'Or"
-  ],
-  "type": "Clinique",
-  "ownership": "private",
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": "Secteur 52",
-  "address": "Quartier Patte-d'Oie, arrondissement 12, Ouagadougou",
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": "https://cliniquecmco.net/",
-  "services": [
-    "Urgences médicales",
-    "Urgences chirurgicales",
-    "Urgences obstétricales",
-    "Pédiatrie",
-    "Hospitalisation",
-    "Laboratoire",
-    "Imagerie médicale",
-    "Spécialités médicales et chirurgicales"
-  ],
-  "opening_hours": "Urgences et pédiatrie annoncées 24h/24. Consultations spécialisées sur rendez-vous. Horaires à reconfirmer.",
-  "verification_status": "partial",
-  "verification_note": "Inscription CNAMU sous le nom Clinique Médicale D'Or (CMCO), arrondissement 12, secteur 52, Patte-d'Oie. Le site de l'établissement présente une dénomination presque identique et des services concordants. Téléphone non retrouvé. Services et horaires déclarés sur le site, non vérifiés indépendamment. Agrément, GPS et activité actuelle non confirmés indépendamment.",
-  "sources": [
-    {
-      "title": "Site de la Clinique Médicale Centre d'Or",
-      "url": "https://cliniquecmco.net/",
-      "source_type": "official_website",
-      "date_or_period": "Non daté"
-    },
-    {
-      "title": "Annuaire CNAMU",
-      "url": "https://cnamu.bf/annuaire/",
-      "source_type": "institutional_directory",
-      "date_or_period": "17 août 2026"
-    }
-  ],
-  "last_verified": "2027-01-01"
-},
-
-{
-  "id": "BF-OUA-POLYCLINIQUE-PCIO",
-  "name": "Polyclinique Internationale de Ouagadougou",
-  "aliases": [
-    "PCIO",
-    "Polyclinique Internationale Ouagadougou",
-    "Clinique du Cœur"
-  ],
-  "type": "Polyclinique",
-  "ownership": "private",
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": "Secteur 54",
-  "address": "Ouaga 2000, arrondissement 12 (adresse précise à confirmer)",
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": "https://pcio.org/",
-  "services": [
-    "Bloc opératoire",
-    "Réanimation",
-    "Hospitalisation",
-    "Imagerie médicale",
-    "Laboratoire",
-    "Pharmacie",
-    "Médecine générale",
-    "Consultations spécialisées"
-  ],
-  "opening_hours": "Médecins généralistes annoncés 24h/24. Spécialistes : lundi au vendredi 8h-18h, samedi 8h-12h. Horaires à reconfirmer.",
-  "verification_status": "partial",
-  "verification_note": "Inscription CNAMU sous le nom Polyclinique Internationale de Ouagadougou, arrondissement 12, secteur 54, Ouaga 2000. Une seconde entrée sans adresse constitue un doublon probable. Le site indique une ouverture en 2008 et l'ancien nom Clinique du Cœur. Services et horaires déclarés par l'établissement, non vérifiés indépendamment. Adresse précise, téléphone, GPS et agrément non retrouvés.",
-  "sources": [
-    {
-      "title": "Site de la Polyclinique Internationale de Ouagadougou",
-      "url": "https://pcio.org/",
-      "source_type": "official_website",
-      "date_or_period": "Non daté"
-    },
-    {
-      "title": "Annuaire CNAMU",
-      "url": "https://cnamu.bf/annuaire/",
-      "source_type": "institutional_directory",
-      "date_or_period": "17 août 2026"
-    }
-  ],
-  "last_verified": "2027-01-01"
-},
-
-
-
-{
-  "id": "BF-OUA-POLYCLINIQUE-NDP",
-  "name": "Polyclinique Notre Dame de la Paix",
-  "aliases": [
-    "PNDP",
-    "Polyclinique Notre-Dame de la Paix",
-    "Notre Dame de la Paix"
-  ],
-  "type": "Polyclinique",
-  "ownership": "private",
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": null,
-  "address": "Somgandé, secteur 19 selon le CNAMU ; secteur 24 indiqué sur le site de l'établissement (contradiction à résoudre)",
-  "gps": null,
-  "phones": [
-    "25 35 80 80",
-    "25 35 61 61",
-    "25 35 71 71"
-  ],
-  "email": "secretariat@pndp.bf",
-  "website": "https://pndp.bf/",
-  "services": [
-    "Urgences médicales et chirurgicales",
-    "Médecine générale",
-    "Cardiologie",
-    "Gynécologie",
-    "Pédiatrie",
-    "ORL",
-    "Ophtalmologie",
-    "Hospitalisation",
-    "Imagerie médicale",
-    "Laboratoire",
-    "Pharmacie"
-  ],
-  "opening_hours": "Consultations annoncées : lundi au vendredi 7h30-18h, samedi 8h-13h. Urgences annoncées 24h/24. Horaires déclarés par l'établissement, à reconfirmer.",
-  "verification_status": "partial",
-  "verification_note": "Inscription au CNAMU d'août 2026 et mention dans un faire-part du 29 septembre 2026. Le site de l'établissement indique le secteur 24, tandis que le CNAMU indique l'arrondissement 4, secteur 19, Somgandé. Localisation exacte à clarifier. Téléphones, e-mail, services et horaires déclarés par l'établissement, non vérifiés indépendamment. Agrément et GPS non retrouvés.",
-  "sources": [
-    {
-      "title": "Site officiel de la Polyclinique Notre Dame de la Paix",
-      "url": "https://pndp.bf/",
-      "source_type": "official_website",
-      "date_or_period": "Mention © 2026"
-    },
-    {
-      "title": "Annuaire CNAMU",
-      "url": "https://cnamu.bf/annuaire/",
-      "source_type": "institutional_directory",
-      "date_or_period": "17 août 2026"
-    },
-    {
-      "title": "Faire-part de décès mentionnant la polyclinique",
-      "url": "https://lefaso.net/Deces-de-SAWADOGO-Marie-Louise-Remerciements-et-faire-part",
-      "source_type": "press",
-      "date_or_period": "29 septembre 2026"
-    }
-  ],
-  "last_verified": "2027-01-01"
-},
-
-{
-  "id": "BF-OUA-POLYCLINIQUE-SANDOF",
-  "name": "Polyclinique Sandof",
-  "aliases": [
-    "Sandof",
-    "Clinique Sandof"
-  ],
-  "type": "Polyclinique",
-  "ownership": "private",
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": "Secteur 23",
-  "address": "Avenue Babanguida, quartier des 1200 Logements, arrondissement 5, Ouagadougou. 09 BP 1201 Ouagadougou 09.",
-  "gps": null,
-  "phones": [
-    "25 36 09 06"
-  ],
-  "email": null,
-  "website": "https://polyclinique-sandof.com/",
-  "services": [
-    "Consultations médicales",
-    "Chirurgie",
-    "Urgences",
-    "Explorations fonctionnelles"
-  ],
-  "opening_hours": "Fonctionnement annoncé 24h/24. À reconfirmer.",
-  "verification_status": "partial",
-  "verification_note": "Inscription CNAMU d'août 2026 : arrondissement 5, secteur 23, 1200 Logements. Adresse et boîte postale publiées sur le site de l'établissement. Téléphone 25 36 09 06 trouvé dans une liste d'assureur non datée. Services et fonctionnement 24h/24 déclarés par l'établissement. GPS, agrément et activité actuelle non confirmés indépendamment.",
-  "sources": [
-    {
-      "title": "Site de la Polyclinique Sandof",
-      "url": "https://polyclinique-sandof.com/",
-      "source_type": "official_website",
-      "date_or_period": "Non daté"
-    },
-    {
-      "title": "Annuaire CNAMU",
-      "url": "https://cnamu.bf/annuaire/",
-      "source_type": "institutional_directory",
-      "date_or_period": "17 août 2026"
-    },
-    {
-      "title": "Réseau médical Coris Assurances",
-      "url": "http://coris-assurances.com/reseau-medical/",
-      "source_type": "insurance_directory",
-      "date_or_period": "Date non précisée"
-    }
-  ],
-  "last_verified": "2027-01-01"
-},
-
-
-
-{
-  "id": "BF-OUA-CSPS-SECTEUR-17",
-  "name": "CSPS du secteur 17 (Tanghin)",
-  "aliases": [
-    "CSPS secteur 17",
-    "CSPS de Tanghin secteur 17",
-    "Centre de santé de Tanghin",
-    "CMU du secteur 17 Tanghin",
-    "Centre médical urbain du secteur 17"
-  ],
-  "type": "CSPS",
-  "ownership": "public",
-  "city": "Ouagadougou",
-  "district": "Nongr-Massom",
-  "sector": "Secteur 17",
-  "address": "Quartier Tanghin, arrondissement 4 (localisation précise à confirmer)",
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Une étude environnementale publiée par la Banque européenne d'investissement documente un CSPS du secteur 17 à Tanghin et un projet visant à le transformer en CMU. La réalisation du reclassement n'est pas établie. Un annuaire non daté emploie le nom Centre médical urbain du secteur 17 Tanghin, sans preuve suffisante de son statut opérationnel actuel. Arrondissement 4 et district sanitaire de Nongr-Massom selon l'étude. Adresse précise, GPS, contacts, services actuels et horaires non vérifiés.",
-  "sources": [
-    {
-      "title": "Banque européenne d'investissement – Étude environnementale du projet",
-      "url": "https://www.eib.org/attachments/registers/130936396.pdf",
-      "source_type": "institutional_document",
-      "date_or_period": "Date non déterminée"
-    },
-    {
-      "title": "Annuaire Faso Santé – Centre médical urbain du secteur 17 Tanghin",
-      "url": "https://www.fasosante.ytsamy.name/pharmacie/view/centre-medical-urbain-du-sect-17-tanghin-ouagadougou",
-      "source_type": "directory",
-      "date_or_period": "Non daté"
-    }
-  ],
-  "last_verified": "2026-12-31"
-},
-
-{
-  "id": "BF-OUA-CSPS-BEOG-NONMA",
-  "name": "CSPS Beog Nonma",
-  "aliases": [
-    "Centre de santé et de promotion sociale Beog Nonma",
-    "CSPS de Beog Nonma",
-    "Beog Nonma"
-  ],
-  "type": "CSPS",
-  "ownership": "private",
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": "Secteur 17",
-  "address": "Quartier Noghin, arrondissement 4 (adresse précise à confirmer)",
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Le CNAMU identifie le Centre de santé et de promotion sociale Beog Nonma comme un CSPS privé situé dans l'arrondissement 4, secteur 17, quartier Noghin. La liste est liée aux structures sanitaires privées concernées par la formation aux outils du RAMU. Le rattachement au district sanitaire de Nongr-Massom est probable mais non confirmé pour cet établissement. Adresse précise, GPS, contacts, services, horaires et convention RAMU en vigueur non vérifiés.",
-  "sources": [
-    {
-      "title": "CNAMU – Liste des structures sanitaires privées de la région du Kadiogo",
-      "url": "https://cnamu.bf/index.php/blog/actualite/prestations-du-ramu-liste-des-structures-sanitaires-privees-de-la-region-du-kadiogo",
-      "source_type": "institutional",
-      "date_or_period": "Date non déterminée"
-    },
-    {
-      "title": "Banque européenne d'investissement – Étude environnementale du projet",
-      "url": "https://www.eib.org/attachments/registers/130936396.pdf",
-      "source_type": "institutional_document",
-      "date_or_period": "Date non déterminée"
-    }
-  ],
-  "last_verified": "2026-12-31"
-},
-
-{
-  "id": "BF-OUA-POLYCLINIQUE-YENTEMA",
-  "name": "Polyclinique Yentema",
-  "aliases": [
-    "Yentema",
-    "Polyclinique Yentema Ouagadougou"
-  ],
-  "type": "Polyclinique",
-  "ownership": "private",
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": "Secteur 3",
-  "address": "Avenue Monseigneur Thévenoud, côté nord de la cathédrale, porte 275, Koulouba, arrondissement 1. 01 BP 1130 Ouagadougou 01.",
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": "http://www.polycliniqueyentema.com/",
-  "services": [
-    "Gynécologie",
-    "Accouchement",
-    "Cardiologie",
-    "Pédiatrie",
-    "Chirurgie générale",
-    "Médecine générale",
-    "Laboratoire",
-    "Hospitalisation",
-    "Urgences"
-  ],
-  "opening_hours": "Consultations annoncées 7j/7. Urgences annoncées 24h/24. Horaires à reconfirmer.",
-  "verification_status": "partial",
-  "verification_note": "Inscription CNAMU d'août 2026 : arrondissement 1, secteur 3, Koulouba. Une seconde entrée sans adresse constitue un doublon probable. Adresse et services publiés sur le site de l'établissement. Téléphone, GPS, agrément et activité actuelle non confirmés indépendamment. Horaires déclarés par l'établissement, à reconfirmer.",
-  "sources": [
-    {
-      "title": "Site de la Polyclinique Yentema",
-      "url": "http://www.polycliniqueyentema.com/",
-      "source_type": "official_website",
-      "date_or_period": "Non daté"
-    },
-    {
-      "title": "Annuaire CNAMU",
-      "url": "https://cnamu.bf/annuaire/",
-      "source_type": "institutional_directory",
-      "date_or_period": "17 août 2026"
-    }
-  ],
-  "last_verified": "2027-01-01"
-},
-
-
-
-    
-{
-  "id": "BF-OUA-CSPS-BISSIGHIN",
-  "name": "CSPS de Bissighin",
-  "type": "CSPS",
-  "ownership": "public",
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": "Secteur 35 (à confirmer)",
-  "address": "Arrondissement 8, secteur 35, Ouagadougou (adresse précise à confirmer)",
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Existence et activité documentées en août 2026. Statut public mentionné dans les données historiques du portail FBR du ministère de la Santé. Localisation indiquée à l'arrondissement 8, secteur 35 par une source associative. Rattachement au district sanitaire de Sig-Noghin déduit, à confirmer officiellement. Une maternité est mentionnée dans un ancien profil, mais son fonctionnement actuel n'est pas confirmé. Une activité de planification familiale a été signalée lors d'une campagne, sans confirmation de disponibilité permanente. Le dispensaire a bénéficié d'une réfection et d'un don de matériel en août 2026. Adresse précise, GPS, contacts officiels, services actuels et horaires à vérifier.",
-  "sources": [
-    {
-      "title": "Burkina24 - Solidarité : les natifs d'août mettent leur anniversaire au service du CSPS de Bissighin",
-      "url": "https://burkina24.com/2026/08/30/solidarite-les-natifs-daout-mettent-leur-anniversaire-au-service-du-csps-de-bissighin/",
-      "source_type": "press",
-      "date_or_period": "30 août 2026"
-    },
-    {
-      "title": "Programme Genre - Article relatif au CSPS de Bissighin",
-      "url": "https://programme-genre.org/spip.php?article331=",
-      "source_type": "association_website",
-      "date_or_period": "Date non précisée"
-    },
-    {
-      "title": "Portail FBR du ministère de la Santé - Fiche établissement 507",
-      "url": "http://www.fbrburkina.org/data/showentity/507",
-      "source_type": "institutional_database",
-      "date_or_period": "Données 2014-2017"
-    },
-    {
-      "title": "Amicaall - Profil de l'arrondissement de Sig-Noghin",
-      "url": "http://www.amicaall.org/publications/profiles/Burkina_profiles/Brukina_profiles%202/Profil%20Sig-Noghin.pdf",
-      "source_type": "institutional_document",
-      "date_or_period": "Ancien document, date non précisée"
-    },
-    {
-      "title": "Page Facebook du district sanitaire de Sig-Noghin",
-      "url": "https://www.facebook.com/profile.php?id=100084896941909",
-      "source_type": "official_social_media",
-      "date_or_period": "Date non précisée"
-    }
-  ],
-  "last_verified": "2026-12-31"
-}
   ]
 }
