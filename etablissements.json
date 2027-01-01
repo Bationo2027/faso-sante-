@@ -1140,6 +1140,55 @@
   "last_verified": "2027-01-01"
 },
 
+{
+  "id": "BF-OUA-POLYCLINIQUE-PCIO",
+  "name": "Polyclinique Internationale de Ouagadougou",
+  "aliases": [
+    "PCIO",
+    "Polyclinique Internationale Ouagadougou",
+    "Clinique du Cœur"
+  ],
+  "type": "Polyclinique",
+  "ownership": "private",
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": "Secteur 54",
+  "address": "Ouaga 2000, arrondissement 12 (adresse précise à confirmer)",
+  "gps": null,
+  "phones": [],
+  "email": null,
+  "website": "https://pcio.org/",
+  "services": [
+    "Bloc opératoire",
+    "Réanimation",
+    "Hospitalisation",
+    "Imagerie médicale",
+    "Laboratoire",
+    "Pharmacie",
+    "Médecine générale",
+    "Consultations spécialisées"
+  ],
+  "opening_hours": "Médecins généralistes annoncés 24h/24. Spécialistes : lundi au vendredi 8h-18h, samedi 8h-12h. Horaires à reconfirmer.",
+  "verification_status": "partial",
+  "verification_note": "Inscription CNAMU sous le nom Polyclinique Internationale de Ouagadougou, arrondissement 12, secteur 54, Ouaga 2000. Une seconde entrée sans adresse constitue un doublon probable. Le site indique une ouverture en 2008 et l'ancien nom Clinique du Cœur. Services et horaires déclarés par l'établissement, non vérifiés indépendamment. Adresse précise, téléphone, GPS et agrément non retrouvés.",
+  "sources": [
+    {
+      "title": "Site de la Polyclinique Internationale de Ouagadougou",
+      "url": "https://pcio.org/",
+      "source_type": "official_website",
+      "date_or_period": "Non daté"
+    },
+    {
+      "title": "Annuaire CNAMU",
+      "url": "https://cnamu.bf/annuaire/",
+      "source_type": "institutional_directory",
+      "date_or_period": "17 août 2026"
+    }
+  ],
+  "last_verified": "2027-01-01"
+},
+
+
 
 {
   "id": "BF-OUA-POLYCLINIQUE-NDP",
