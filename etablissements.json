@@ -1040,6 +1040,45 @@
 }.
 
 {
+  "id": "BF-OUA-CLINIQUE-NINA",
+  "name": "Clinique Médicale NINA",
+  "aliases": [
+    "Clinique Nina",
+    "Clinique Médicale NINA Ouagadougou"
+  ],
+  "type": "Clinique",
+  "ownership": "private",
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": "Secteur 23",
+  "address": "Quartier des 1200 Logements, arrondissement 5, Ouagadougou (adresse précise à confirmer)",
+  "gps": null,
+  "phones": [],
+  "email": null,
+  "website": null,
+  "services": [],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Établissement répertorié par le CNAMU sous le nom Clinique Médicale NINA, arrondissement 5, secteur 23, 1200 Logements. KinaMap mentionne une Polyclinique Nina au boulevard Charles-de-Gaulle, quartier Zogona, avec les numéros 25 36 33 81 et 78 75 85 04. Il n'est pas établi s'il s'agit du même établissement, d'un déménagement ou de deux structures distinctes. Les coordonnées de KinaMap ne sont donc pas attribuées à cette fiche. Adresse précise, activité actuelle, services, horaires et GPS à confirmer.",
+  "sources": [
+    {
+      "title": "Annuaire CNAMU",
+      "url": "https://cnamu.bf/annuaire/",
+      "source_type": "official_directory",
+      "date_or_period": "17 août 2026"
+    },
+    {
+      "title": "Fiche Polyclinique Nina sur KinaMap",
+      "url": "https://www.kinamap.com/burkina-faso/ouagadougou/polyclinique-nina",
+      "source_type": "directory",
+      "date_or_period": "Non daté"
+    }
+  ],
+  "last_verified": "2027-01-01"
+},
+
+
+{
   "id": "BF-OUA-CM-ESPERANCE",
   "name": "Centre Médical de l’Espérance",
   "aliases": [
