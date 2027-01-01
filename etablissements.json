@@ -1093,6 +1093,55 @@
 },
 
 {
+  "id": "BF-OUA-CLINIQUE-CMCO",
+  "name": "Clinique Médicale Centre d'Or",
+  "aliases": [
+    "CMCO",
+    "Clinique Centre d'Or",
+    "Clinique Médicale D'Or"
+  ],
+  "type": "Clinique",
+  "ownership": "private",
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": "Secteur 52",
+  "address": "Quartier Patte-d'Oie, arrondissement 12, Ouagadougou",
+  "gps": null,
+  "phones": [],
+  "email": null,
+  "website": "https://cliniquecmco.net/",
+  "services": [
+    "Urgences médicales",
+    "Urgences chirurgicales",
+    "Urgences obstétricales",
+    "Pédiatrie",
+    "Hospitalisation",
+    "Laboratoire",
+    "Imagerie médicale",
+    "Spécialités médicales et chirurgicales"
+  ],
+  "opening_hours": "Urgences et pédiatrie annoncées 24h/24. Consultations spécialisées sur rendez-vous. Horaires à reconfirmer.",
+  "verification_status": "partial",
+  "verification_note": "Inscription CNAMU sous le nom Clinique Médicale D'Or (CMCO), arrondissement 12, secteur 52, Patte-d'Oie. Le site de l'établissement présente une dénomination presque identique et des services concordants. Téléphone non retrouvé. Services et horaires déclarés sur le site, non vérifiés indépendamment. Agrément, GPS et activité actuelle non confirmés indépendamment.",
+  "sources": [
+    {
+      "title": "Site de la Clinique Médicale Centre d'Or",
+      "url": "https://cliniquecmco.net/",
+      "source_type": "official_website",
+      "date_or_period": "Non daté"
+    },
+    {
+      "title": "Annuaire CNAMU",
+      "url": "https://cnamu.bf/annuaire/",
+      "source_type": "institutional_directory",
+      "date_or_period": "17 août 2026"
+    }
+  ],
+  "last_verified": "2027-01-01"
+},
+
+
+{
   "id": "BF-OUA-POLYCLINIQUE-NDP",
   "name": "Polyclinique Notre Dame de la Paix",
   "aliases": [
