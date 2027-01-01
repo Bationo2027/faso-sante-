@@ -1343,66 +1343,85 @@
       ],
       "last_verified": "2027-01-01"
     },
+    
+{
+  "id": "BF-OUA-POLYCLINIQUE-NDP",
+  "name": "Polyclinique Notre Dame de la Paix",
+  "aliases": [
+    "PNDP",
+    "Polyclinique Notre-Dame de la Paix",
+    "Notre Dame de la Paix"
+  ],
+  "type": "Polyclinique",
+  "ownership": "private",
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": null,
+  "address": "Somgandé / Somgandin, arrondissement 4. Secteur 19 selon le CNAMU ; secteur 24 selon le site officiel. Contradiction à résoudre.",
+  "gps": null,
+  "phones": [
+    "25 35 80 80",
+    "25 35 61 61",
+    "25 35 71 71",
+    "65 46 40 40"
+  ],
+  "email": "secretariat@pndp.bf",
+  "website": "https://pndp.bf/",
+  "services": [
+    "Urgences médicales et chirurgicales",
+    "Médecine générale",
+    "Cardiologie",
+    "Gynécologie",
+    "Pédiatrie",
+    "ORL",
+    "Ophtalmologie",
+    "Radiologie",
+    "Échographie",
+    "Scanner",
+    "Laboratoire",
+    "Explorations fonctionnelles",
+    "Hospitalisation",
+    "Pharmacie intérieure",
+    "Ambulances"
+  ],
+  "opening_hours": "Consultations annoncées : lundi au vendredi 7h30-18h, samedi 8h-13h. Urgences annoncées 24h/24 et 7j/7. Horaires déclarés par l'établissement, à reconfirmer.",
+  "verification_status": "partial",
+  "verification_note": "Inscription au CNAMU dans l'annuaire du 17 août 2026 et mention dans un faire-part du 29 septembre 2026. Le CNAMU indique arrondissement 4, secteur 19, Somgandé ; le site officiel indique secteur 24 et Somgandin. Contradiction géographique non résolue : secteur et localisation précise à confirmer. Téléphones, e-mail, services et horaires publiés par l'établissement, non vérifiés indépendamment. Nature juridique déclarée comme Société Civile Professionnelle de Médecins. Certification ISO 9001:2015 annoncée, validité actuelle non vérifiée. Agrément, GPS et district sanitaire non vérifiés.",
+  "sources": [
     {
-      "id": "BF-OUA-POLYCLINIQUE-NDP",
-      "name": "Polyclinique Notre Dame de la Paix",
-      "aliases": [
-        "PNDP",
-        "Polyclinique Notre-Dame de la Paix",
-        "Notre Dame de la Paix"
-      ],
-      "type": "Polyclinique",
-      "ownership": "private",
-      "city": "Ouagadougou",
-      "district": null,
-      "sector": null,
-      "address": "Somgandé, secteur 19 selon le CNAMU ; secteur 24 indiqué sur le site de l'établissement (contradiction à résoudre)",
-      "gps": null,
-      "phones": [
-        "25 35 80 80",
-        "25 35 61 61",
-        "25 35 71 71"
-      ],
-      "email": "secretariat@pndp.bf",
-      "website": "https://pndp.bf/",
-      "services": [
-        "Urgences médicales et chirurgicales",
-        "Médecine générale",
-        "Cardiologie",
-        "Gynécologie",
-        "Pédiatrie",
-        "ORL",
-        "Ophtalmologie",
-        "Hospitalisation",
-        "Imagerie médicale",
-        "Laboratoire",
-        "Pharmacie"
-      ],
-      "opening_hours": "Consultations annoncées : lundi au vendredi 7h30-18h, samedi 8h-13h. Urgences annoncées 24h/24. Horaires déclarés par l'établissement, à reconfirmer.",
-      "verification_status": "partial",
-      "verification_note": "Inscription au CNAMU d'août 2026 et mention dans un faire-part du 29 septembre 2026. Le site de l'établissement indique le secteur 24, tandis que le CNAMU indique l'arrondissement 4, secteur 19, Somgandé. Localisation exacte à clarifier. Téléphones, e-mail, services et horaires déclarés par l'établissement, non vérifiés indépendamment. Agrément et GPS non retrouvés.",
-      "sources": [
-        {
-          "title": "Site officiel de la Polyclinique Notre Dame de la Paix",
-          "url": "https://pndp.bf/",
-          "source_type": "official_website",
-          "date_or_period": "Mention © 2026"
-        },
-        {
-          "title": "Annuaire CNAMU",
-          "url": "https://cnamu.bf/annuaire/",
-          "source_type": "institutional_directory",
-          "date_or_period": "17 août 2026"
-        },
-        {
-          "title": "Faire-part de décès mentionnant la polyclinique",
-          "url": "https://lefaso.net/Deces-de-SAWADOGO-Marie-Louise-Remerciements-et-faire-part",
-          "source_type": "press",
-          "date_or_period": "29 septembre 2026"
-        }
-      ],
-      "last_verified": "2027-01-01"
+      "title": "Site officiel de la Polyclinique Notre Dame de la Paix",
+      "url": "https://pndp.bf/",
+      "source_type": "official_website",
+      "date_or_period": "Consulté le 1er janvier 2027"
     },
+    {
+      "title": "Contact officiel de la PNDP",
+      "url": "https://pndp.bf/contact",
+      "source_type": "official_website",
+      "date_or_period": "Consulté le 1er janvier 2027"
+    },
+    {
+      "title": "Annuaire CNAMU",
+      "url": "https://cnamu.bf/annuaire/",
+      "source_type": "institutional_directory",
+      "date_or_period": "17 août 2026"
+    },
+    {
+      "title": "Faire-part de décès mentionnant la polyclinique",
+      "url": "https://lefaso.net/Deces-de-SAWADOGO-Marie-Louise-Remerciements-et-faire-part",
+      "source_type": "press",
+      "date_or_period": "29 septembre 2026"
+    },
+    {
+      "title": "Remerciements mentionnant la localisation de la polyclinique",
+      "url": "https://lefaso.net/spip.php?article145815=",
+      "source_type": "press",
+      "date_or_period": "Date non précisée"
+    }
+  ],
+  "last_verified": "2027-01-01"
+},
+
     {
       "id": "BF-OUA-POLYCLINIQUE-SANDOF",
       "name": "Polyclinique Sandof",
