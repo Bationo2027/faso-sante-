@@ -981,6 +981,64 @@
   "last_verified": "2026-12-31"
 },
 
+{
+  "id": "BF-OUA-CMA-EL-FATEH-SUKA",
+  "name": "Clinique El Fateh-Suka",
+  "aliases": [
+    "Clinique Suka",
+    "Clinique El Fateh Suka",
+    "Centre médical avec antenne chirurgicale Clinique El Fateh Suka",
+    "Suka"
+  ],
+  "type": "CMA",
+  "ownership": "private",
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": "Secteur 27",
+  "address": "Boname, arrondissement 6 selon le CNAMU ; Pissy indiqué sur le site de l'établissement (localisation exacte à clarifier)",
+  "gps": null,
+  "phones": [
+    "25 43 06 00",
+    "25 43 16 43"
+  ],
+  "email": "infos@cliniquesuka.com",
+  "website": "https://cliniquesuka.com/",
+  "services": [
+    "Pédiatrie",
+    "Maternité",
+    "Médecine",
+    "Chirurgie générale",
+    "Laboratoire",
+    "Imagerie médicale",
+    "Pharmacie",
+    "Urgences"
+  ],
+  "opening_hours": "Consultations annoncées : lundi au samedi 7h-17h, dimanche et jours fériés 7h-15h. Urgences annoncées 24h/24. Horaires déclarés par l'établissement, à reconfirmer.",
+  "verification_status": "partial",
+  "verification_note": "Inscription CNAMU sous l'appellation Centre médical avec antenne chirurgicale Clinique El Fateh Suka, arrondissement 6, secteur 27, Boname. Une seconde inscription sans adresse constitue un doublon probable. Le site de l'établissement indique Pissy : contradiction de localisation à résoudre. Type CMA repris du CNAMU. Téléphones, e-mail, services et horaires déclarés par l'établissement, non vérifiés indépendamment. Agrément et GPS non retrouvés.",
+  "sources": [
+    {
+      "title": "Site de la Clinique El Fateh-Suka",
+      "url": "https://cliniquesuka.com/",
+      "source_type": "official_website",
+      "date_or_period": "Mention © 2023 et 2026"
+    },
+    {
+      "title": "Site de la Clinique Suka - Contact",
+      "url": "https://suka-bf.com/contact/",
+      "source_type": "official_website",
+      "date_or_period": "Date non précisée"
+    },
+    {
+      "title": "Annuaire CNAMU",
+      "url": "https://cnamu.bf/annuaire/",
+      "source_type": "institutional_directory",
+      "date_or_period": "17 août 2026"
+    }
+  ],
+  "last_verified": "2027-01-01"
+}.
+
 
 {
   "id": "BF-OUA-CMU-SECTEUR-52",
