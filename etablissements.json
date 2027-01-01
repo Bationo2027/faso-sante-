@@ -1138,6 +1138,50 @@
   "last_verified": "2027-01-01"
 },
 
+{
+  "id": "BF-OUA-CM-LARRY-EBERT",
+  "name": "Centre Médical Larry Ebert",
+  "aliases": [
+    "Centre médical Larry Ebert",
+    "CML Larry Ebert",
+    "Larry Ebert",
+    "Centre Médical de Wayalghin"
+  ],
+  "type": "Centre médical",
+  "ownership": "private_nonprofit",
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": "Secteur 27",
+  "address": "Quartier Wayalghin, secteur 27, Ouagadougou (adresse précise à confirmer)",
+  "gps": null,
+  "phones": [
+    "25 36 40 33",
+    "60 14 06 75"
+  ],
+  "email": "cmlarryebert@gmail.com",
+  "website": "https://larry-ebert.com/",
+  "services": [],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Existence historique documentée par une inauguration en 2006. Le site de l'établissement indique une localisation à Wayalghin, secteur 27, ainsi qu'un statut confessionnel et à but non lucratif. Inscription CNAMU non retrouvée dans l'export consulté. Téléphones et e-mail déclarés par l'établissement, non vérifiés indépendamment. Services actuels, horaires, agrément, adresse précise et GPS non confirmés.",
+  "sources": [
+    {
+      "title": "Site du Centre Médical Larry Ebert",
+      "url": "https://larry-ebert.com/",
+      "source_type": "official_website",
+      "date_or_period": "Non daté"
+    },
+    {
+      "title": "Article sur l'inauguration du Centre Médical Larry Ebert",
+      "url": "https://lefaso.net/?id_article=14616&page=impression",
+      "source_type": "press",
+      "date_or_period": "2006"
+    }
+  ],
+  "last_verified": "2027-01-01"
+},
+
+
 
 {
   "id": "BF-OUA-CLINIQUE-CMCO",
