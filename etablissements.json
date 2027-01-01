@@ -1039,6 +1039,43 @@
   "last_verified": "2027-01-01"
 }.
 
+{
+  "id": "BF-OUA-CM-ESPERANCE",
+  "name": "Centre Médical de l’Espérance",
+  "aliases": [
+    "Centre Médical Espérance",
+    "Centre médical de l'Esperance",
+    "CME",
+    "Clinique CME"
+  ],
+  "type": "Centre médical",
+  "ownership": null,
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": "Secteur 54",
+  "address": "Ouaga 2000, arrondissement 12 selon le site de l'établissement ; arrondissement 11 dans un annuaire d'assureur (contradiction à résoudre)",
+  "gps": null,
+  "phones": [
+    "25 37 56 56"
+  ],
+  "email": null,
+  "website": "https://cliniquecme.net/",
+  "services": [],
+  "opening_hours": "Ouverture 24h/24 et 7j/7 annoncée sur le site, à confirmer",
+  "verification_status": "partial",
+  "verification_note": "Le site de l'établissement indique une localisation à Ouaga 2000, secteur 54, arrondissement 12. Un annuaire d'assureur reprend le même numéro de téléphone mais indique l'arrondissement 11. Établissement non retrouvé dans l'export CNAMU consulté. Activité actuelle, statut juridique, services, adresse précise et GPS non confirmés. Ne pas confondre avec la Clinique Esperanza de Patte-d’Oie.",
+  "sources": [
+    {
+      "title": "Site du Centre Médical de l’Espérance",
+      "url": "https://cliniquecme.net/",
+      "source_type": "official_website",
+      "date_or_period": "Octobre 2026"
+    }
+  ],
+  "last_verified": "2027-01-01"
+},
+
+
 
 {
   "id": "BF-OUA-CMU-SECTEUR-52",
