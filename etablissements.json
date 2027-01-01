@@ -1093,6 +1093,53 @@
 },
 
 {
+  "id": "BF-OUA-CLINIQUE-PHILADELPHIE",
+  "name": "Clinique Philadelphie",
+  "aliases": [
+    "La Clinique Philadelphie",
+    "Clinique Philadelphie Ouagadougou"
+  ],
+  "type": "Clinique",
+  "ownership": "private",
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": "Secteur 3",
+  "address": "404 rue du Président Maurice Yaméogo, Koulouba, arrondissement 1, Ouagadougou",
+  "gps": null,
+  "phones": [
+    "70 33 60 42"
+  ],
+  "email": "contact@cliniquephiladelphie-bf.org",
+  "website": "https://www.facebook.com/people/La-Clinique-Philadelphie/61554075870450/",
+  "services": [
+    "Consultations médicales",
+    "Laboratoire",
+    "Imagerie médicale",
+    "Hospitalisation",
+    "Urgences"
+  ],
+  "opening_hours": "Urgences annoncées 24h/24. Horaires des consultations à confirmer.",
+  "verification_status": "partial",
+  "verification_note": "Inscription CNAMU d'août 2026 : arrondissement 1, secteur 3, Koulouba. Une page attribuée à l'établissement publie l'adresse, le téléphone, l'e-mail et les services. Ces informations déclaratives ne sont pas vérifiées indépendamment. Agrément, GPS et activité actuelle à confirmer.",
+  "sources": [
+    {
+      "title": "Page de la Clinique Philadelphie",
+      "url": "https://www.facebook.com/people/La-Clinique-Philadelphie/61554075870450/",
+      "source_type": "social_media",
+      "date_or_period": "Date non précisée"
+    },
+    {
+      "title": "Annuaire CNAMU",
+      "url": "https://cnamu.bf/annuaire/",
+      "source_type": "institutional_directory",
+      "date_or_period": "17 août 2026"
+    }
+  ],
+  "last_verified": "2027-01-01"
+},
+
+
+{
   "id": "BF-OUA-CLINIQUE-CMCO",
   "name": "Clinique Médicale Centre d'Or",
   "aliases": [
