@@ -1251,6 +1251,58 @@
   "last_verified": "2027-01-01"
 },
 
+{
+  "id": "BF-OUA-POLYCLINIQUE-SANDOF",
+  "name": "Polyclinique Sandof",
+  "aliases": [
+    "Sandof",
+    "Clinique Sandof"
+  ],
+  "type": "Polyclinique",
+  "ownership": "private",
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": "Secteur 23",
+  "address": "Avenue Babanguida, quartier des 1200 Logements, arrondissement 5, Ouagadougou. 09 BP 1201 Ouagadougou 09.",
+  "gps": null,
+  "phones": [
+    "25 36 09 06"
+  ],
+  "email": null,
+  "website": "https://polyclinique-sandof.com/",
+  "services": [
+    "Consultations médicales",
+    "Chirurgie",
+    "Urgences",
+    "Explorations fonctionnelles"
+  ],
+  "opening_hours": "Fonctionnement annoncé 24h/24. À reconfirmer.",
+  "verification_status": "partial",
+  "verification_note": "Inscription CNAMU d'août 2026 : arrondissement 5, secteur 23, 1200 Logements. Adresse et boîte postale publiées sur le site de l'établissement. Téléphone 25 36 09 06 trouvé dans une liste d'assureur non datée. Services et fonctionnement 24h/24 déclarés par l'établissement. GPS, agrément et activité actuelle non confirmés indépendamment.",
+  "sources": [
+    {
+      "title": "Site de la Polyclinique Sandof",
+      "url": "https://polyclinique-sandof.com/",
+      "source_type": "official_website",
+      "date_or_period": "Non daté"
+    },
+    {
+      "title": "Annuaire CNAMU",
+      "url": "https://cnamu.bf/annuaire/",
+      "source_type": "institutional_directory",
+      "date_or_period": "17 août 2026"
+    },
+    {
+      "title": "Réseau médical Coris Assurances",
+      "url": "http://coris-assurances.com/reseau-medical/",
+      "source_type": "insurance_directory",
+      "date_or_period": "Date non précisée"
+    }
+  ],
+  "last_verified": "2027-01-01"
+},
+
+
 
 {
   "id": "BF-OUA-CSPS-SECTEUR-17",
