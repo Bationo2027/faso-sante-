@@ -1384,6 +1384,55 @@
   "last_verified": "2026-12-31"
 },
 
+{
+  "id": "BF-OUA-POLYCLINIQUE-YENTEMA",
+  "name": "Polyclinique Yentema",
+  "aliases": [
+    "Yentema",
+    "Polyclinique Yentema Ouagadougou"
+  ],
+  "type": "Polyclinique",
+  "ownership": "private",
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": "Secteur 3",
+  "address": "Avenue Monseigneur Thévenoud, côté nord de la cathédrale, porte 275, Koulouba, arrondissement 1. 01 BP 1130 Ouagadougou 01.",
+  "gps": null,
+  "phones": [],
+  "email": null,
+  "website": "http://www.polycliniqueyentema.com/",
+  "services": [
+    "Gynécologie",
+    "Accouchement",
+    "Cardiologie",
+    "Pédiatrie",
+    "Chirurgie générale",
+    "Médecine générale",
+    "Laboratoire",
+    "Hospitalisation",
+    "Urgences"
+  ],
+  "opening_hours": "Consultations annoncées 7j/7. Urgences annoncées 24h/24. Horaires à reconfirmer.",
+  "verification_status": "partial",
+  "verification_note": "Inscription CNAMU d'août 2026 : arrondissement 1, secteur 3, Koulouba. Une seconde entrée sans adresse constitue un doublon probable. Adresse et services publiés sur le site de l'établissement. Téléphone, GPS, agrément et activité actuelle non confirmés indépendamment. Horaires déclarés par l'établissement, à reconfirmer.",
+  "sources": [
+    {
+      "title": "Site de la Polyclinique Yentema",
+      "url": "http://www.polycliniqueyentema.com/",
+      "source_type": "official_website",
+      "date_or_period": "Non daté"
+    },
+    {
+      "title": "Annuaire CNAMU",
+      "url": "https://cnamu.bf/annuaire/",
+      "source_type": "institutional_directory",
+      "date_or_period": "17 août 2026"
+    }
+  ],
+  "last_verified": "2027-01-01"
+},
+
+
 
     
 {
