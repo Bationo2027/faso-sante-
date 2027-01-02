@@ -1942,6 +1942,68 @@
     ],
     "last_verified": "2027-01-02"
   },
+{
+  "id": "csps-polesgo",
+  "name": "CSPS de Polesgo",
+  "aliases": ["CSPS Polesgo"],
+  "type": "CSPS",
+  "ownership": "public",
+  "city": "Ouagadougou",
+  "district": "Nongr-Massom",
+  "sector": null,
+  "address": null,
+  "gps": null,
+  "phones": [],
+  "email": null,
+  "website": null,
+  "services": [],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Activité documentée par le DGCMEF Quotidien n°4297 du 22 décembre 2025 et le rapport RAME/OCASS 2025 publié en septembre 2026. Localisation précise, services, contacts et horaires non vérifiés.",
+  "sources": [
+    {
+      "title": "DGCMEF - Quotidien n°4297",
+      "url": "https://www.dgcmef.gov.bf/sites/default/files/2025-12/Quotidien%20N%C2%B04297.pdf",
+      "source_type": "document administratif",
+      "date_or_period": "22 décembre 2025"
+    },
+    {
+      "title": "Rapport de suivi communautaire RAME/OCASS 2025",
+      "url": "https://www.rame-int.org/wp-content/uploads/2026/09/Rapport_CLM_SUIVI_COMMUNAUTAIRE_OCASS_2025.pdf",
+      "source_type": "rapport",
+      "date_or_period": "septembre 2026"
+    }
+  ],
+  "last_verified": "2027-01-02"
+},
+{
+  "id": "csps-sakoula",
+  "name": "CSPS de Sakoula",
+  "aliases": ["CSPS Sakoula"],
+  "type": "CSPS",
+  "ownership": "public",
+  "city": "Ouagadougou",
+  "district": "Nongr-Massom",
+  "sector": null,
+  "address": null,
+  "gps": null,
+  "phones": [],
+  "email": null,
+  "website": null,
+  "services": [],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Activité documentée par le rapport RAME/OCASS 2025, avec témoignage de terrain du 27 février 2025. Ne pas confondre avec le Centre Delwendé de Sakoula. Localisation précise, services, contacts et horaires non vérifiés.",
+  "sources": [
+    {
+      "title": "Rapport de suivi communautaire RAME/OCASS 2025",
+      "url": "https://www.rame-int.org/wp-content/uploads/2026/09/Rapport_CLM_SUIVI_COMMUNAUTAIRE_OCASS_2025.pdf",
+      "source_type": "rapport",
+      "date_or_period": "septembre 2026"
+    }
+  ],
+  "last_verified": "2027-01-02"
+},
 
     {
       "id": "BF-OUA-CSPS-BISSIGHIN",
