@@ -1746,6 +1746,121 @@
   ],
   "last_verified": "2027-01-02"
 },
+  {
+    "id": "csps-secteur-10-baskuy",
+    "name": "CSPS Secteur 10",
+    "aliases": ["CSPS Secteur 3", "CSPS Secteur 10 (ex-Secteur 3)"],
+    "type": "CSPS",
+    "ownership": "public",
+    "city": "Ouagadougou",
+    "district": "Baskuy",
+    "sector": null,
+    "address": null,
+    "gps": null,
+    "phones": [],
+    "email": null,
+    "website": null,
+    "services": [
+      "Soins de santé primaires",
+      "Dépistage et prise en charge du cancer du col de l'utérus"
+    ],
+    "opening_hours": null,
+    "verification_status": "partial",
+    "verification_note": "Activité documentée en 2025-2026. Ancienne appellation Secteur 3. Coordonnées, contacts et horaires non vérifiés.",
+    "sources": [
+      {
+        "title": "Journées d'excellence du district sanitaire de Baskuy",
+        "url": "https://www.queenmafa.net/2026/06/13/journees-dexcellence-du-district-sanitaire-de-baskuy-une-ceremonie-pour-celebrer-les-heros-de-la-sante/",
+        "source_type": "presse",
+        "date_or_period": "13 juin 2026"
+      },
+      {
+        "title": "Étude sur la pérennité des activités de dépistage au Burkina Faso",
+        "url": "https://www.medecinsdumonde.org/app/uploads/2026/04/Etude_Perennite_Burkina_2025_FR.pdf",
+        "source_type": "rapport",
+        "date_or_period": "avril 2026"
+      }
+    ],
+    "last_verified": "2027-01-02"
+  },
+  {
+    "id": "csps-secteur-8-baskuy",
+    "name": "CSPS Secteur 8",
+    "aliases": ["CSPS Secteur 10 (ex-Secteur 10)", "CSPS Secteur 8 (ex-Secteur 10)"],
+    "type": "CSPS",
+    "ownership": "public",
+    "city": "Ouagadougou",
+    "district": "Baskuy",
+    "sector": null,
+    "address": null,
+    "gps": null,
+    "phones": [],
+    "email": null,
+    "website": null,
+    "services": [
+      "Soins de santé primaires",
+      "Lutte contre le paludisme",
+      "Hygiène et assainissement",
+      "Dépistage et prise en charge du cancer du col de l'utérus"
+    ],
+    "opening_hours": null,
+    "verification_status": "partial",
+    "verification_note": "Activité documentée en 2025-2026. Ancienne appellation Secteur 10. Ne pas confondre avec l'ancien CSPS Secteur 3, devenu CSPS Secteur 10. Coordonnées et contacts non vérifiés.",
+    "sources": [
+      {
+        "title": "Journées d'excellence du district sanitaire de Baskuy",
+        "url": "https://www.queenmafa.net/2026/06/13/journees-dexcellence-du-district-sanitaire-de-baskuy-une-ceremonie-pour-celebrer-les-heros-de-la-sante/",
+        "source_type": "presse",
+        "date_or_period": "13 juin 2026"
+      },
+      {
+        "title": "Étude sur la pérennité des activités de dépistage au Burkina Faso",
+        "url": "https://www.medecinsdumonde.org/app/uploads/2026/04/Etude_Perennite_Burkina_2025_FR.pdf",
+        "source_type": "rapport",
+        "date_or_period": "avril 2026"
+      }
+    ],
+    "last_verified": "2027-01-02"
+  },
+  {
+    "id": "csps-secteur-12-baskuy",
+    "name": "CSPS Secteur 12",
+    "aliases": [],
+    "type": "CSPS",
+    "ownership": "public",
+    "city": "Ouagadougou",
+    "district": "Baskuy",
+    "sector": "12",
+    "address": null,
+    "gps": null,
+    "phones": [],
+    "email": null,
+    "website": null,
+    "services": [
+      "Soins de santé primaires",
+      "Dépistage du cancer du col de l'utérus",
+      "Planification familiale et contraception"
+    ],
+    "opening_hours": null,
+    "verification_status": "partial",
+    "verification_note": "Activité documentée par des sources de 2025-2026. Adresse, contacts, GPS et horaires non vérifiés.",
+    "sources": [
+      {
+        "title": "Étude sur la pérennité des activités de dépistage au Burkina Faso",
+        "url": "https://www.medecinsdumonde.org/app/uploads/2026/04/Etude_Perennite_Burkina_2025_FR.pdf",
+        "source_type": "rapport",
+        "date_or_period": "avril 2026"
+      },
+      {
+        "title": "Étude sur la contraception au Burkina Faso",
+        "url": "https://revuesciences-techniquesburkina.org/index.php/sciences_de_la_sante/article/download/1748/1457/7664",
+        "source_type": "publication scientifique",
+        "date_or_period": "30 juin 2025"
+      }
+    ],
+    "last_verified": "2027-01-02"
+  },
+
     {
       "id": "BF-OUA-CSPS-BISSIGHIN",
       "name": "CSPS de Bissighin",
