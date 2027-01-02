@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "project": "Faso Santé",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "notes": [
     "Répertoire de travail : ne pas considérer les fiches comme publiables sans validation.",
     "Les champs inconnus restent null ou vides ; ne jamais inventer une adresse, un téléphone, des coordonnées GPS ou des services.",
@@ -894,79 +894,79 @@
       ],
       "last_verified": "2026-12-31"
     },
-{
-  "id": "BF-OUA-HOPITAL-MILITAIRE-CHC",
-  "name": "Hôpital militaire Capitaine Halassane Coulibaly",
-  "aliases": [
-    "HM-CHC",
-    "Hôpital militaire de Ouagadougou",
-    "Hôpital militaire Capitaine Halassane COULIBALY"
-  ],
-  "type": "Hôpital",
-  "ownership": "public",
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": null,
-  "address": "Camp militaire Général Sangoulé Lamizana, Ouagadougou. Quartier Gounghin signalé, à confirmer.",
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": null,
-  "services": [
-    "Orthopédie",
-    "Chirurgie maxillo-faciale",
-    "Stomatologie",
-    "Hospitalisation"
-  ],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Nom officiel et création documentés par décret de 2023. Localisation au camp militaire Général Sangoulé Lamizana corroborée par des publications de 2026. Activités d'orthopédie et de chirurgie maxillo-faciale documentées en 2026 ; spécialiste en stomatologie signalé. Hospitalisation de patients documentée. Accueil de civils observé lors d'activités ponctuelles, mais conditions habituelles d'admission non établies. Ne pas confondre avec le Centre médical Général Aboubacar Sangoulé Lamizana ni avec le projet d'Hôpital d'instruction des Armées. Téléphone, adresse détaillée, arrondissement, secteur, GPS, horaires, urgences permanentes, capacité en lits et agrément non vérifiés. Référencement CNAMU non retrouvé.",
-  "sources": [
     {
-      "title": "LégiBurkina - Décret de création",
-      "url": "https://legiburkina.gov.bf/documents-publics?page=72",
-      "source_type": "official_government_document",
-      "date_or_period": "2023"
+      "id": "BF-OUA-HOPITAL-MILITAIRE-CHC",
+      "name": "Hôpital militaire Capitaine Halassane Coulibaly",
+      "aliases": [
+        "HM-CHC",
+        "Hôpital militaire de Ouagadougou",
+        "Hôpital militaire Capitaine Halassane COULIBALY"
+      ],
+      "type": "Hôpital",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": null,
+      "address": "Camp militaire Général Sangoulé Lamizana, Ouagadougou. Quartier Gounghin signalé, à confirmer.",
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [
+        "Orthopédie",
+        "Chirurgie maxillo-faciale",
+        "Stomatologie",
+        "Hospitalisation"
+      ],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Nom officiel et création documentés par décret de 2023. Localisation au camp militaire Général Sangoulé Lamizana corroborée par des publications de 2026. Activités d'orthopédie et de chirurgie maxillo-faciale documentées en 2026 ; spécialiste en stomatologie signalé. Hospitalisation de patients documentée. Accueil de civils observé lors d'activités ponctuelles, mais conditions habituelles d'admission non établies. Ne pas confondre avec le Centre médical Général Aboubacar Sangoulé Lamizana ni avec le projet d'Hôpital d'instruction des Armées. Téléphone, adresse détaillée, arrondissement, secteur, GPS, horaires, urgences permanentes, capacité en lits et agrément non vérifiés. Référencement CNAMU non retrouvé.",
+      "sources": [
+        {
+          "title": "LégiBurkina - Décret de création",
+          "url": "https://legiburkina.gov.bf/documents-publics?page=72",
+          "source_type": "official_government_document",
+          "date_or_period": "2023"
+        },
+        {
+          "title": "CNAMU - Annuaire des prestataires",
+          "url": "https://cnamu.bf/annuaire/?q&type&region&commune&statut&garde=0&export=csv",
+          "source_type": "institutional_directory",
+          "date_or_period": "17 août 2026"
+        },
+        {
+          "title": "Minute.bf - Campagne de dépistage des cancers féminins",
+          "url": "https://www.minute.bf/66e-anniversaire-des-forces-armees-une-campagne-de-depistage-gratuit-des-cancers-feminins-a-lhopital-militaire/",
+          "source_type": "news",
+          "date_or_period": "Octobre-novembre 2026"
+        },
+        {
+          "title": "Faso7 - Visite aux soldats et VDP blessés",
+          "url": "https://faso7.com/2026/11/01/66e-anniversaire-des-fan-ousmane-bougouma-au-chevet-des-soldats-et-vdp-blesses/",
+          "source_type": "news",
+          "date_or_period": "1er novembre 2026"
+        },
+        {
+          "title": "Burkina24 - Chirurgie maxillo-faciale",
+          "url": "https://burkina24.com/2026/11/21/chirurgie-maxillo-faciale-le-burkina-faso-renforce-son-expertise-pour-soigner-sur-place-les-blesses-autrefois-evacues-a-letranger/",
+          "source_type": "news",
+          "date_or_period": "21 novembre 2026"
+        },
+        {
+          "title": "Mousso News - Prothèse totale de genou",
+          "url": "https://www.moussonews.com/sante-une-nouvelle-prothese-totale-de-genou-realisee-avec-succes-a-lhopital-militaire-de-ouagadougou/",
+          "source_type": "news",
+          "date_or_period": "20 octobre 2026"
+        },
+        {
+          "title": "Libreinfo - Prise en charge des blessés",
+          "url": "https://libreinfo.net/hopital-militaire-de-ouagadougou-le-cimdh-et-long-pax-au-chevet-des-blesses-de-guerre/",
+          "source_type": "news",
+          "date_or_period": "Décembre 2025"
+        }
+      ],
+      "last_verified": "2027-01-02"
     },
-    {
-      "title": "CNAMU - Annuaire des prestataires",
-      "url": "https://cnamu.bf/annuaire/?q&type&region&commune&statut&garde=0&export=csv",
-      "source_type": "institutional_directory",
-      "date_or_period": "17 août 2026"
-    },
-    {
-      "title": "Minute.bf - Campagne de dépistage des cancers féminins",
-      "url": "https://www.minute.bf/66e-anniversaire-des-forces-armees-une-campagne-de-depistage-gratuit-des-cancers-feminins-a-lhopital-militaire/",
-      "source_type": "news",
-      "date_or_period": "Octobre-novembre 2026"
-    },
-    {
-      "title": "Faso7 - Visite aux soldats et VDP blessés",
-      "url": "https://faso7.com/2026/11/01/66e-anniversaire-des-fan-ousmane-bougouma-au-chevet-des-soldats-et-vdp-blesses/",
-      "source_type": "news",
-      "date_or_period": "1er novembre 2026"
-    },
-    {
-      "title": "Burkina24 - Chirurgie maxillo-faciale",
-      "url": "https://burkina24.com/2026/11/21/chirurgie-maxillo-faciale-le-burkina-faso-renforce-son-expertise-pour-soigner-sur-place-les-blesses-autrefois-evacues-a-letranger/",
-      "source_type": "news",
-      "date_or_period": "21 novembre 2026"
-    },
-    {
-      "title": "Mousso News - Prothèse totale de genou",
-      "url": "https://www.moussonews.com/sante-une-nouvelle-prothese-totale-de-genou-realisee-avec-succes-a-lhopital-militaire-de-ouagadougou/",
-      "source_type": "news",
-      "date_or_period": "20 octobre 2026"
-    },
-    {
-      "title": "Libreinfo - Prise en charge des blessés",
-      "url": "https://libreinfo.net/hopital-militaire-de-ouagadougou-le-cimdh-et-long-pax-au-chevet-des-blesses-de-guerre/",
-      "source_type": "news",
-      "date_or_period": "Décembre 2025"
-    }
-  ],
-  "last_verified": "2027-01-02"
-},
     {
       "id": "BF-OUA-CSPS-WAYALGHIN",
       "name": "CSPS de Wayalghin",
@@ -1416,85 +1416,83 @@
       ],
       "last_verified": "2027-01-01"
     },
-    
-{
-  "id": "BF-OUA-POLYCLINIQUE-NDP",
-  "name": "Polyclinique Notre Dame de la Paix",
-  "aliases": [
-    "PNDP",
-    "Polyclinique Notre-Dame de la Paix",
-    "Notre Dame de la Paix"
-  ],
-  "type": "Polyclinique",
-  "ownership": "private",
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": null,
-  "address": "Somgandé / Somgandin, arrondissement 4. Secteur 19 selon le CNAMU ; secteur 24 selon le site officiel. Contradiction à résoudre.",
-  "gps": null,
-  "phones": [
-    "25 35 80 80",
-    "25 35 61 61",
-    "25 35 71 71",
-    "65 46 40 40"
-  ],
-  "email": "secretariat@pndp.bf",
-  "website": "https://pndp.bf/",
-  "services": [
-    "Urgences médicales et chirurgicales",
-    "Médecine générale",
-    "Cardiologie",
-    "Gynécologie",
-    "Pédiatrie",
-    "ORL",
-    "Ophtalmologie",
-    "Radiologie",
-    "Échographie",
-    "Scanner",
-    "Laboratoire",
-    "Explorations fonctionnelles",
-    "Hospitalisation",
-    "Pharmacie intérieure",
-    "Ambulances"
-  ],
-  "opening_hours": "Consultations annoncées : lundi au vendredi 7h30-18h, samedi 8h-13h. Urgences annoncées 24h/24 et 7j/7. Horaires déclarés par l'établissement, à reconfirmer.",
-  "verification_status": "partial",
-  "verification_note": "Inscription au CNAMU dans l'annuaire du 17 août 2026 et mention dans un faire-part du 29 septembre 2026. Le CNAMU indique arrondissement 4, secteur 19, Somgandé ; le site officiel indique secteur 24 et Somgandin. Contradiction géographique non résolue : secteur et localisation précise à confirmer. Téléphones, e-mail, services et horaires publiés par l'établissement, non vérifiés indépendamment. Nature juridique déclarée comme Société Civile Professionnelle de Médecins. Certification ISO 9001:2015 annoncée, validité actuelle non vérifiée. Agrément, GPS et district sanitaire non vérifiés.",
-  "sources": [
     {
-      "title": "Site officiel de la Polyclinique Notre Dame de la Paix",
-      "url": "https://pndp.bf/",
-      "source_type": "official_website",
-      "date_or_period": "Consulté le 1er janvier 2027"
+      "id": "BF-OUA-POLYCLINIQUE-NDP",
+      "name": "Polyclinique Notre Dame de la Paix",
+      "aliases": [
+        "PNDP",
+        "Polyclinique Notre-Dame de la Paix",
+        "Notre Dame de la Paix"
+      ],
+      "type": "Polyclinique",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": null,
+      "address": "Somgandé / Somgandin, arrondissement 4. Secteur 19 selon le CNAMU ; secteur 24 selon le site officiel. Contradiction à résoudre.",
+      "gps": null,
+      "phones": [
+        "25 35 80 80",
+        "25 35 61 61",
+        "25 35 71 71",
+        "65 46 40 40"
+      ],
+      "email": "secretariat@pndp.bf",
+      "website": "https://pndp.bf/",
+      "services": [
+        "Urgences médicales et chirurgicales",
+        "Médecine générale",
+        "Cardiologie",
+        "Gynécologie",
+        "Pédiatrie",
+        "ORL",
+        "Ophtalmologie",
+        "Radiologie",
+        "Échographie",
+        "Scanner",
+        "Laboratoire",
+        "Explorations fonctionnelles",
+        "Hospitalisation",
+        "Pharmacie intérieure",
+        "Ambulances"
+      ],
+      "opening_hours": "Consultations annoncées : lundi au vendredi 7h30-18h, samedi 8h-13h. Urgences annoncées 24h/24 et 7j/7. Horaires déclarés par l'établissement, à reconfirmer.",
+      "verification_status": "partial",
+      "verification_note": "Inscription au CNAMU dans l'annuaire du 17 août 2026 et mention dans un faire-part du 29 septembre 2026. Le CNAMU indique arrondissement 4, secteur 19, Somgandé ; le site officiel indique secteur 24 et Somgandin. Contradiction géographique non résolue : secteur et localisation précise à confirmer. Téléphones, e-mail, services et horaires publiés par l'établissement, non vérifiés indépendamment. Nature juridique déclarée comme Société Civile Professionnelle de Médecins. Certification ISO 9001:2015 annoncée, validité actuelle non vérifiée. Agrément, GPS et district sanitaire non vérifiés.",
+      "sources": [
+        {
+          "title": "Site officiel de la Polyclinique Notre Dame de la Paix",
+          "url": "https://pndp.bf/",
+          "source_type": "official_website",
+          "date_or_period": "Consulté le 1er janvier 2027"
+        },
+        {
+          "title": "Contact officiel de la PNDP",
+          "url": "https://pndp.bf/contact",
+          "source_type": "official_website",
+          "date_or_period": "Consulté le 1er janvier 2027"
+        },
+        {
+          "title": "Annuaire CNAMU",
+          "url": "https://cnamu.bf/annuaire/",
+          "source_type": "institutional_directory",
+          "date_or_period": "17 août 2026"
+        },
+        {
+          "title": "Faire-part de décès mentionnant la polyclinique",
+          "url": "https://lefaso.net/Deces-de-SAWADOGO-Marie-Louise-Remerciements-et-faire-part",
+          "source_type": "press",
+          "date_or_period": "29 septembre 2026"
+        },
+        {
+          "title": "Remerciements mentionnant la localisation de la polyclinique",
+          "url": "https://lefaso.net/spip.php?article145815=",
+          "source_type": "press",
+          "date_or_period": "Date non précisée"
+        }
+      ],
+      "last_verified": "2027-01-01"
     },
-    {
-      "title": "Contact officiel de la PNDP",
-      "url": "https://pndp.bf/contact",
-      "source_type": "official_website",
-      "date_or_period": "Consulté le 1er janvier 2027"
-    },
-    {
-      "title": "Annuaire CNAMU",
-      "url": "https://cnamu.bf/annuaire/",
-      "source_type": "institutional_directory",
-      "date_or_period": "17 août 2026"
-    },
-    {
-      "title": "Faire-part de décès mentionnant la polyclinique",
-      "url": "https://lefaso.net/Deces-de-SAWADOGO-Marie-Louise-Remerciements-et-faire-part",
-      "source_type": "press",
-      "date_or_period": "29 septembre 2026"
-    },
-    {
-      "title": "Remerciements mentionnant la localisation de la polyclinique",
-      "url": "https://lefaso.net/spip.php?article145815=",
-      "source_type": "press",
-      "date_or_period": "Date non précisée"
-    }
-  ],
-  "last_verified": "2027-01-01"
-},
-
     {
       "id": "BF-OUA-POLYCLINIQUE-SANDOF",
       "name": "Polyclinique Sandof",
@@ -1623,76 +1621,82 @@
       ],
       "last_verified": "2026-12-31"
     },
-{
-  "id": "csps-bissighin",
-  "name": "CSPS de Bissighin",
-  "aliases": ["CSPS Bissighin"],
-  "type": "CSPS",
-  "ownership": "public",
-  "city": "Ouagadougou",
-  "district": "Sig-Noghin",
-  "sector": null,
-  "address": null,
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Zone de Bissighin rattachée au district sanitaire de Sig-Noghin mentionnée par OCADES Ouaga le 4 mars 2026. Cette source ne constitue pas une preuve nominative directe du fonctionnement clinique du CSPS. Adresse, contacts, GPS et services à confirmer.",
-  "sources": [
     {
-      "title": "OCADES Ouaga - Renforcement des ASBC en nutrition",
-      "url": "https://ocadesouaga.org/2026/03/04/12452/",
-      "source_type": "organisation sanitaire",
-      "date_or_period": "4 mars 2026"
-    }
-  ],
-  "last_verified": "2027-01-02"
-},
-{
-  "id": "csps-pazani",
-  "name": "CSPS de Pazani",
-  "aliases": ["CSPS Pazani"],
-  "type": "CSPS",
-  "ownership": "public",
-  "city": "Ouagadougou",
-  "district": "Sig-Noghin",
-  "sector": null,
-  "address": null,
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Établissement identifié dans l'inventaire documentaire des CSPS de l'ancien district de Sig-Noghin. Aucune preuve directe récente de fonctionnement clinique en 2025-2026 trouvée dans la recherche du 2 janvier 2027. Adresse, contacts, GPS et services non vérifiés.",
-  "sources": [],
-  "last_verified": "2027-01-02"
-},
-{
-  "id": "csps-kamboince",
-  "name": "CSPS de Kamboincé",
-  "aliases": ["CSPS Kamboincé"],
-  "type": "CSPS",
-  "ownership": "public",
-  "city": "Ouagadougou",
-  "district": "Sig-Noghin",
-  "sector": null,
-  "address": null,
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Établissement identifié dans l'inventaire documentaire de l'ancien district de Sig-Noghin. Fonctionnement récent non établi. Ne pas fusionner avec le CSPS pour la dignité de la femme situé à Kamboincin, anciennement CSPS Coopération allemande, sans preuve administrative ou vérification de terrain.",
-  "sources": [],
-  "last_verified": "2027-01-02"
-},
+      "id": "csps-bissighin",
+      "name": "CSPS de Bissighin",
+      "aliases": [
+        "CSPS Bissighin"
+      ],
+      "type": "CSPS",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Sig-Noghin",
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Zone de Bissighin rattachée au district sanitaire de Sig-Noghin mentionnée par OCADES Ouaga le 4 mars 2026. Cette source ne constitue pas une preuve nominative directe du fonctionnement clinique du CSPS. Adresse, contacts, GPS et services à confirmer.",
+      "sources": [
+        {
+          "title": "OCADES Ouaga - Renforcement des ASBC en nutrition",
+          "url": "https://ocadesouaga.org/2026/03/04/12452/",
+          "source_type": "organisation sanitaire",
+          "date_or_period": "4 mars 2026"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "csps-pazani",
+      "name": "CSPS de Pazani",
+      "aliases": [
+        "CSPS Pazani"
+      ],
+      "type": "CSPS",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Sig-Noghin",
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Établissement identifié dans l'inventaire documentaire des CSPS de l'ancien district de Sig-Noghin. Aucune preuve directe récente de fonctionnement clinique en 2025-2026 trouvée dans la recherche du 2 janvier 2027. Adresse, contacts, GPS et services non vérifiés.",
+      "sources": [],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "csps-kamboince",
+      "name": "CSPS de Kamboincé",
+      "aliases": [
+        "CSPS Kamboincé"
+      ],
+      "type": "CSPS",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Sig-Noghin",
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Établissement identifié dans l'inventaire documentaire de l'ancien district de Sig-Noghin. Fonctionnement récent non établi. Ne pas fusionner avec le CSPS pour la dignité de la femme situé à Kamboincin, anciennement CSPS Coopération allemande, sans preuve administrative ou vérification de terrain.",
+      "sources": [],
+      "last_verified": "2027-01-02"
+    },
     {
       "id": "BF-OUA-POLYCLINIQUE-YENTEMA",
       "name": "Polyclinique Yentema",
@@ -1740,501 +1744,515 @@
       ],
       "last_verified": "2027-01-01"
     },
-{
-  "id": "BF-OUA-CM-AGIR",
-  "name": "Centre Médical Agir",
-  "aliases": [
-    "Agir",
-    "Clinique Agir"
-  ],
-  "type": "Centre médical",
-  "ownership": "private",
-  "city": "Ouagadougou",
-  "district": "Arrondissement 5",
-  "sector": "Secteur 22",
-  "address": "Zogona, secteur 22, arrondissement 5, en face du Lycée Technique de Ouagadougou (LTO).",
-  "gps": null,
-  "phones": [
-    "25 36 34 85",
-    "79 09 23 09"
-  ],
-  "email": null,
-  "website": null,
-  "services": [
-    "Exploration neurologique (ENMG)",
-    "Examens ophtalmologiques",
-    "Examens ORL",
-    "Examens gynécologiques",
-    "Laboratoire d'analyses médicales"
-  ],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Nom, localisation (arrondissement 5, secteur 22, Zogona), téléphone fixe et référencement CNAMU documentés par plusieurs sources. Téléphone mobile et repère LTO partiellement confirmés. Les services mentionnés comprennent des observations directes d'un usager, notamment la réalisation d'un ENMG et la présence d'autres activités médicales et d'un laboratoire ; leur disponibilité actuelle et leur liste exhaustive restent à confirmer auprès de l'établissement. Horaires, urgences 24h/24, GPS et agrément ministériel non vérifiés. La mention CNAMU ne constitue pas une preuve d'agrément.",
-  "sources": [
     {
-      "title": "Annuaire CNAMU",
-      "url": "https://cnamu.bf/annuaire/",
-      "source_type": "institutional_directory",
-      "date_or_period": "17 août 2026"
+      "id": "BF-OUA-CM-AGIR",
+      "name": "Centre Médical Agir",
+      "aliases": [
+        "Agir",
+        "Clinique Agir"
+      ],
+      "type": "Centre médical",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": "Arrondissement 5",
+      "sector": "Secteur 22",
+      "address": "Zogona, secteur 22, arrondissement 5, en face du Lycée Technique de Ouagadougou (LTO).",
+      "gps": null,
+      "phones": [
+        "25 36 34 85",
+        "79 09 23 09"
+      ],
+      "email": null,
+      "website": null,
+      "services": [
+        "Exploration neurologique (ENMG)",
+        "Examens ophtalmologiques",
+        "Examens ORL",
+        "Examens gynécologiques",
+        "Laboratoire d'analyses médicales"
+      ],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Nom, localisation (arrondissement 5, secteur 22, Zogona), téléphone fixe et référencement CNAMU documentés par plusieurs sources. Téléphone mobile et repère LTO partiellement confirmés. Les services mentionnés comprennent des observations directes d'un usager, notamment la réalisation d'un ENMG et la présence d'autres activités médicales et d'un laboratoire ; leur disponibilité actuelle et leur liste exhaustive restent à confirmer auprès de l'établissement. Horaires, urgences 24h/24, GPS et agrément ministériel non vérifiés. La mention CNAMU ne constitue pas une preuve d'agrément.",
+      "sources": [
+        {
+          "title": "Annuaire CNAMU",
+          "url": "https://cnamu.bf/annuaire/",
+          "source_type": "institutional_directory",
+          "date_or_period": "17 août 2026"
+        },
+        {
+          "title": "Contacts utiles - Gouvernement français",
+          "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/burkina-faso/conseils-aux-voyageurs-contacts-utiles",
+          "source_type": "institutional_directory",
+          "date_or_period": "Environ avril 2026"
+        },
+        {
+          "title": "Liste des médecins et établissements de santé - Ambassade de France",
+          "url": "https://bf.ambafrance.org/Liste-des-medecins-et-etablissements-de-sante",
+          "source_type": "institutional_directory",
+          "date_or_period": "Environ 2025"
+        },
+        {
+          "title": "Liste des prestataires Vista Assurances",
+          "url": "https://vista-assurances.com/bf/wp-content/uploads/sites/2/2026/09/13071_VISTA_ASSURANCES_WEBSITE_DEVELOPMENT_2025_Contents-Page_A4_May_P_FR_V7_HR.pdf",
+          "source_type": "insurance_directory",
+          "date_or_period": "Septembre 2026"
+        },
+        {
+          "title": "Liste des prestataires VIMSO",
+          "url": "https://www.ga.bf/iard/ban-com/docs/liste-prestataires-VIMSO_sept_2024.pdf",
+          "source_type": "insurance_directory",
+          "date_or_period": "Septembre 2024"
+        },
+        {
+          "title": "Annuaire GoAfrica",
+          "url": "https://www.goafricaonline.com/bf/563385-centre-medical-agir-ouagadougou-burkina-faso",
+          "source_type": "business_directory",
+          "date_or_period": "Non daté"
+        },
+        {
+          "title": "Annuaire Kinamap",
+          "url": "https://www.kinamap.com/burkina-faso/ouagadougou/centre-medical-agir-et-optique",
+          "source_type": "business_directory",
+          "date_or_period": "Non daté"
+        }
+      ],
+      "last_verified": "2027-01-02"
     },
     {
-      "title": "Contacts utiles - Gouvernement français",
-      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/burkina-faso/conseils-aux-voyageurs-contacts-utiles",
-      "source_type": "institutional_directory",
-      "date_or_period": "Environ avril 2026"
+      "id": "csps-zongo-ouagadougou",
+      "name": "CSPS de Zongo",
+      "aliases": [
+        "CSPS Zongo"
+      ],
+      "type": "CSPS",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Présence du CSPS documentée lors d'une cérémonie de dotation en eau et de reboisement le 1er août 2026, dans l'arrondissement 12. Rattachement au district sanitaire actuel non établi. Adresse précise, contacts, GPS et services médicaux non vérifiés.",
+      "sources": [
+        {
+          "title": "Cérémonie de dotation en eau et de reboisement au CSPS de Zongo",
+          "url": null,
+          "source_type": "vidéo / événement communautaire",
+          "date_or_period": "1er août 2026 (vidéo publiée le 2 août 2026)"
+        }
+      ],
+      "last_verified": "2027-01-02"
     },
     {
-      "title": "Liste des médecins et établissements de santé - Ambassade de France",
-      "url": "https://bf.ambafrance.org/Liste-des-medecins-et-etablissements-de-sante",
-      "source_type": "institutional_directory",
-      "date_or_period": "Environ 2025"
+      "id": "csps-bassinko-iii",
+      "name": "CSPS Bassinko III",
+      "aliases": [
+        "CSPS Bassinko 03",
+        "CSPS Bassinko 3"
+      ],
+      "type": "CSPS",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Sig-Noghin",
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Activité documentée par Sidwaya le 13 avril 2025, qui cite le responsable du CSPS Bassinko 3, et par OCADES Ouaga le 4 mars 2026, dans le cadre du renforcement des ASBC en nutrition sous encadrement du district sanitaire de Sig-Noghin. Distinct du CSPS Bassinko Cité. Adresse, contacts, GPS et services détaillés non vérifiés.",
+      "sources": [
+        {
+          "title": "Journées nationales d'engagement patriotique et de participation citoyenne",
+          "url": "https://www.sidwaya.info/2025/04/13/journees-nationales-dengagement-patriotique-et-de-participation-citoyenne-le-ministre-mathias-traore-donne-lexemple-au-quartier-bassinko/",
+          "source_type": "presse",
+          "date_or_period": "13 avril 2025"
+        },
+        {
+          "title": "Renforcement des ASBC en nutrition",
+          "url": "https://ocadesouaga.org/2026/03/04/12452/",
+          "source_type": "organisation sanitaire",
+          "date_or_period": "4 mars 2026"
+        }
+      ],
+      "last_verified": "2027-01-02"
     },
     {
-      "title": "Liste des prestataires Vista Assurances",
-      "url": "https://vista-assurances.com/bf/wp-content/uploads/sites/2/2026/09/13071_VISTA_ASSURANCES_WEBSITE_DEVELOPMENT_2025_Contents-Page_A4_May_P_FR_V7_HR.pdf",
-      "source_type": "insurance_directory",
-      "date_or_period": "Septembre 2026"
+      "id": "csps-bassinko-cite",
+      "name": "CSPS de Bassinko Cité",
+      "aliases": [
+        "CSPS Bassinko Cité"
+      ],
+      "type": "CSPS",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Sig-Noghin",
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Structure citée séparément du CSPS Bassinko III dans l'étude sur l'utilisation de la contraception moderne chez les jeunes mères à Ouagadougou, publiée sur ResearchGate le 21 novembre 2026. Existence distincte documentée, mais fonctionnement clinique récent, adresse, contacts, GPS et services à confirmer.",
+      "sources": [
+        {
+          "title": "Prévalence et facteurs associés à l'utilisation de la contraception moderne chez les jeunes mères dans un contexte de gratuité des services de planification familiale de la ville de Ouagadougou",
+          "url": "https://www.researchgate.net/publication/395888458_Prevalence_et_facteurs_associes_a_l'utilisation_de_la_contraception_moderne_chez_les_jeunes_meres_dans_un_contexte_de_gratuite_des_services_de_planification_familiale_de_la_ville_de_Ouagadougou",
+          "source_type": "publication scientifique",
+          "date_or_period": "21 novembre 2026"
+        }
+      ],
+      "last_verified": "2027-01-02"
     },
     {
-      "title": "Liste des prestataires VIMSO",
-      "url": "https://www.ga.bf/iard/ban-com/docs/liste-prestataires-VIMSO_sept_2024.pdf",
-      "source_type": "insurance_directory",
-      "date_or_period": "Septembre 2024"
+      "id": "csps-secteur-42-nongr-massom",
+      "name": "CSPS Secteur 42",
+      "aliases": [
+        "CSPS Secteur 26",
+        "CSPS Secteur 42 (ex-Secteur 26)"
+      ],
+      "type": "CSPS",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Nongr-Massom",
+      "sector": "42",
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Présence documentée dans le DGCMEF Quotidien n°4297 du 22 décembre 2025 sous l'appellation CSPS du Secteur 42, district de Nongr-Massom. L'ancienne appellation Secteur 26 est documentée par AllAfrica en juillet 2024. Adresse, contacts, GPS et services non vérifiés.",
+      "sources": [
+        {
+          "title": "DGCMEF - Quotidien n°4297",
+          "url": "https://www.dgcmef.gov.bf/sites/default/files/2025-12/Quotidien%20N%C2%B04297.pdf",
+          "source_type": "document administratif",
+          "date_or_period": "22 décembre 2025"
+        },
+        {
+          "title": "AllAfrica - Article sur le CSPS Secteur 26",
+          "url": "https://fr.allafrica.com/stories/202407180169.html",
+          "source_type": "presse",
+          "date_or_period": "17 juillet 2024"
+        }
+      ],
+      "last_verified": "2027-01-02"
     },
     {
-      "title": "Annuaire GoAfrica",
-      "url": "https://www.goafricaonline.com/bf/563385-centre-medical-agir-ouagadougou-burkina-faso",
-      "source_type": "business_directory",
-      "date_or_period": "Non daté"
+      "id": "csps-secteur-19-nongr-massom",
+      "name": "CSPS Secteur 19",
+      "aliases": [],
+      "type": "CSPS",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Nongr-Massom",
+      "sector": "19",
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Établissement répertorié dans le document scientifique Frontiers de 2025 pour le district de Nongr-Massom. Fonctionnement clinique continu, adresse, contacts, GPS et services détaillés non vérifiés.",
+      "sources": [
+        {
+          "title": "Publication scientifique Frontiers - document complémentaire",
+          "url": "https://public-pages-files-2025.frontiersin.org/articles/1551907/file/supplementary_file_1.pdf/1551907_supplementary-file_1/1",
+          "source_type": "publication scientifique",
+          "date_or_period": "2025"
+        }
+      ],
+      "last_verified": "2027-01-02"
     },
     {
-      "title": "Annuaire Kinamap",
-      "url": "https://www.kinamap.com/burkina-faso/ouagadougou/centre-medical-agir-et-optique",
-      "source_type": "business_directory",
-      "date_or_period": "Non daté"
-    }
-  ],
-  "last_verified": "2027-01-02"
-},
-{
-  "id": "csps-zongo-ouagadougou",
-  "name": "CSPS de Zongo",
-  "aliases": ["CSPS Zongo"],
-  "type": "CSPS",
-  "ownership": "public",
-  "city": "Ouagadougou",
-  "district": null,
-  "sector": null,
-  "address": null,
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Présence du CSPS documentée lors d'une cérémonie de dotation en eau et de reboisement le 1er août 2026, dans l'arrondissement 12. Rattachement au district sanitaire actuel non établi. Adresse précise, contacts, GPS et services médicaux non vérifiés.",
-  "sources": [
-    {
-      "title": "Cérémonie de dotation en eau et de reboisement au CSPS de Zongo",
-      "url": null,
-      "source_type": "vidéo / événement communautaire",
-      "date_or_period": "1er août 2026 (vidéo publiée le 2 août 2026)"
-    }
-  ],
-  "last_verified": "2027-01-02"
-},
-{
-  "id": "csps-bassinko-iii",
-  "name": "CSPS Bassinko III",
-  "aliases": [
-    "CSPS Bassinko 03",
-    "CSPS Bassinko 3"
-  ],
-  "type": "CSPS",
-  "ownership": "public",
-  "city": "Ouagadougou",
-  "district": "Sig-Noghin",
-  "sector": null,
-  "address": null,
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Activité documentée par Sidwaya le 13 avril 2025, qui cite le responsable du CSPS Bassinko 3, et par OCADES Ouaga le 4 mars 2026, dans le cadre du renforcement des ASBC en nutrition sous encadrement du district sanitaire de Sig-Noghin. Distinct du CSPS Bassinko Cité. Adresse, contacts, GPS et services détaillés non vérifiés.",
-  "sources": [
-    {
-      "title": "Journées nationales d'engagement patriotique et de participation citoyenne",
-      "url": "https://www.sidwaya.info/2025/04/13/journees-nationales-dengagement-patriotique-et-de-participation-citoyenne-le-ministre-mathias-traore-donne-lexemple-au-quartier-bassinko/",
-      "source_type": "presse",
-      "date_or_period": "13 avril 2025"
-    },
-    {
-      "title": "Renforcement des ASBC en nutrition",
-      "url": "https://ocadesouaga.org/2026/03/04/12452/",
-      "source_type": "organisation sanitaire",
-      "date_or_period": "4 mars 2026"
-    }
-  ],
-  "last_verified": "2027-01-02"
-},
-{
-  "id": "csps-bassinko-cite",
-  "name": "CSPS de Bassinko Cité",
-  "aliases": [
-    "CSPS Bassinko Cité"
-  ],
-  "type": "CSPS",
-  "ownership": "public",
-  "city": "Ouagadougou",
-  "district": "Sig-Noghin",
-  "sector": null,
-  "address": null,
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Structure citée séparément du CSPS Bassinko III dans l'étude sur l'utilisation de la contraception moderne chez les jeunes mères à Ouagadougou, publiée sur ResearchGate le 21 novembre 2026. Existence distincte documentée, mais fonctionnement clinique récent, adresse, contacts, GPS et services à confirmer.",
-  "sources": [
-    {
-      "title": "Prévalence et facteurs associés à l'utilisation de la contraception moderne chez les jeunes mères dans un contexte de gratuité des services de planification familiale de la ville de Ouagadougou",
-      "url": "https://www.researchgate.net/publication/395888458_Prevalence_et_facteurs_associes_a_l'utilisation_de_la_contraception_moderne_chez_les_jeunes_meres_dans_un_contexte_de_gratuite_des_services_de_planification_familiale_de_la_ville_de_Ouagadougou",
-      "source_type": "publication scientifique",
-      "date_or_period": "21 novembre 2026"
-    }
-  ],
-  "last_verified": "2027-01-02"
-},
-{
-  "id": "csps-secteur-42-nongr-massom",
-  "name": "CSPS Secteur 42",
-  "aliases": [
-    "CSPS Secteur 26",
-    "CSPS Secteur 42 (ex-Secteur 26)"
-  ],
-  "type": "CSPS",
-  "ownership": "public",
-  "city": "Ouagadougou",
-  "district": "Nongr-Massom",
-  "sector": "42",
-  "address": null,
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Présence documentée dans le DGCMEF Quotidien n°4297 du 22 décembre 2025 sous l'appellation CSPS du Secteur 42, district de Nongr-Massom. L'ancienne appellation Secteur 26 est documentée par AllAfrica en juillet 2024. Adresse, contacts, GPS et services non vérifiés.",
-  "sources": [
-    {
-      "title": "DGCMEF - Quotidien n°4297",
-      "url": "https://www.dgcmef.gov.bf/sites/default/files/2025-12/Quotidien%20N%C2%B04297.pdf",
-      "source_type": "document administratif",
-      "date_or_period": "22 décembre 2025"
-    },
-    {
-      "title": "AllAfrica - Article sur le CSPS Secteur 26",
-      "url": "https://fr.allafrica.com/stories/202407180169.html",
-      "source_type": "presse",
-      "date_or_period": "17 juillet 2024"
-    }
-  ],
-  "last_verified": "2027-01-02"
-},
-{
-  "id": "csps-secteur-19-nongr-massom",
-  "name": "CSPS Secteur 19",
-  "aliases": [],
-  "type": "CSPS",
-  "ownership": "public",
-  "city": "Ouagadougou",
-  "district": "Nongr-Massom",
-  "sector": "19",
-  "address": null,
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Établissement répertorié dans le document scientifique Frontiers de 2025 pour le district de Nongr-Massom. Fonctionnement clinique continu, adresse, contacts, GPS et services détaillés non vérifiés.",
-  "sources": [
-    {
-      "title": "Publication scientifique Frontiers - document complémentaire",
-      "url": "https://public-pages-files-2025.frontiersin.org/articles/1551907/file/supplementary_file_1.pdf/1551907_supplementary-file_1/1",
-      "source_type": "publication scientifique",
-      "date_or_period": "2025"
-    }
-  ],
-  "last_verified": "2027-01-02"
-},
-
-  {
-    "id": "csps-boassa",
-    "name": "CSPS de Boassa",
-    "aliases": ["CSPS Boassa"],
-    "type": "CSPS",
-    "ownership": "public",
-    "city": "Ouagadougou",
-    "district": "Boulmiougou",
-    "sector": null,
-    "address": null,
-    "gps": {
-      "lat": 12.29630,
-      "lng": -1.62050
-    },
-    "phones": [],
-    "email": null,
-    "website": null,
-    "services": [],
-    "opening_hours": null,
-    "verification_status": "partial",
-    "verification_note": "Présence documentée dans un marché municipal de gardiennage publié en décembre 2026. Arrondissement 7. District sanitaire actuel, secteur, services et contacts à confirmer. GPS indicatif issu d'OpenStreetMap/GeoView, non vérifié sur le terrain.",
-    "sources": [
-      {
-        "title": "Marché de gardiennage des infrastructures de l'arrondissement n°7",
-        "url": "https://bf.sangobids.com/tenders/cmy1a0urg04mfn501oqzoteqh/gardiennage-des-infrastructures-de-l-arrondissement-n-7-de-la-commune-de-ouagado",
-        "source_type": "marché public",
-        "date_or_period": "21 décembre 2026"
+      "id": "csps-boassa",
+      "name": "CSPS de Boassa",
+      "aliases": [
+        "CSPS Boassa"
+      ],
+      "type": "CSPS",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Boulmiougou",
+      "sector": null,
+      "address": null,
+      "gps": {
+        "lat": 12.2963,
+        "lng": -1.6205
       },
-      {
-        "title": "CSPS de Boassa - GeoView",
-        "url": "https://bf.geoview.info/csps_de_boassa,5107833282n",
-        "source_type": "cartographie",
-        "date_or_period": "Donnée cartographique consultée le 2 janvier 2027"
-      }
-    ],
-    "last_verified": "2027-01-02"
-  },
-  {
-    "id": "csps-sandogo",
-    "name": "CSPS de Sandogo",
-    "aliases": ["CSPS Sandogo", "CSPS de Sondogo"],
-    "type": "CSPS",
-    "ownership": "public",
-    "city": "Ouagadougou",
-    "district": "Boulmiougou",
-    "sector": null,
-    "address": null,
-    "gps": {
-      "lat": 12.31863,
-      "lng": -1.59668
-    },
-    "phones": [],
-    "email": null,
-    "website": null,
-    "services": [],
-    "opening_hours": null,
-    "verification_status": "partial",
-    "verification_note": "Présence documentée dans le Quotidien DGCMEF n°4469 du 19 août 2026 et dans un marché municipal de gardiennage de décembre 2026. Arrondissement 7. District sanitaire actuel, secteur, services et contacts à confirmer. GPS indicatif associé à un arrêt de bus nommé CSPS de Sondogo, non vérifié comme emplacement exact du centre.",
-    "sources": [
-      {
-        "title": "DGCMEF - Quotidien n°4469",
-        "url": "https://www.dgcmef.gov.bf/sites/default/files/2026-08/Quotidien%20N%C2%B04469.pdf",
-        "source_type": "document administratif",
-        "date_or_period": "19 août 2026"
-      },
-      {
-        "title": "Marché de gardiennage des infrastructures de l'arrondissement n°7",
-        "url": "https://bf.sangobids.com/tenders/cmy1a0urg04mfn501oqzoteqh/gardiennage-des-infrastructures-de-l-arrondissement-n-7-de-la-commune-de-ouagado",
-        "source_type": "marché public",
-        "date_or_period": "21 décembre 2026"
-      },
-      {
-        "title": "CSPS de Sondogo - GeoView",
-        "url": "https://bf.geoview.info/csps_de_sondogo,8908471642n",
-        "source_type": "cartographie",
-        "date_or_period": "Donnée cartographique consultée le 2 janvier 2027"
-      }
-    ],
-    "last_verified": "2027-01-02"
-  },
-
-  {
-    "id": "csps-secteur-10-baskuy",
-    "name": "CSPS Secteur 10",
-    "aliases": ["CSPS Secteur 3", "CSPS Secteur 10 (ex-Secteur 3)"],
-    "type": "CSPS",
-    "ownership": "public",
-    "city": "Ouagadougou",
-    "district": "Baskuy",
-    "sector": null,
-    "address": null,
-    "gps": null,
-    "phones": [],
-    "email": null,
-    "website": null,
-    "services": [
-      "Soins de santé primaires",
-      "Dépistage et prise en charge du cancer du col de l'utérus"
-    ],
-    "opening_hours": null,
-    "verification_status": "partial",
-    "verification_note": "Activité documentée en 2025-2026. Ancienne appellation Secteur 3. Coordonnées, contacts et horaires non vérifiés.",
-    "sources": [
-      {
-        "title": "Journées d'excellence du district sanitaire de Baskuy",
-        "url": "https://www.queenmafa.net/2026/06/13/journees-dexcellence-du-district-sanitaire-de-baskuy-une-ceremonie-pour-celebrer-les-heros-de-la-sante/",
-        "source_type": "presse",
-        "date_or_period": "13 juin 2026"
-      },
-      {
-        "title": "Étude sur la pérennité des activités de dépistage au Burkina Faso",
-        "url": "https://www.medecinsdumonde.org/app/uploads/2026/04/Etude_Perennite_Burkina_2025_FR.pdf",
-        "source_type": "rapport",
-        "date_or_period": "avril 2026"
-      }
-    ],
-    "last_verified": "2027-01-02"
-  },
-  {
-    "id": "csps-secteur-8-baskuy",
-    "name": "CSPS Secteur 8",
-    "aliases": ["CSPS Secteur 10 (ex-Secteur 10)", "CSPS Secteur 8 (ex-Secteur 10)"],
-    "type": "CSPS",
-    "ownership": "public",
-    "city": "Ouagadougou",
-    "district": "Baskuy",
-    "sector": null,
-    "address": null,
-    "gps": null,
-    "phones": [],
-    "email": null,
-    "website": null,
-    "services": [
-      "Soins de santé primaires",
-      "Lutte contre le paludisme",
-      "Hygiène et assainissement",
-      "Dépistage et prise en charge du cancer du col de l'utérus"
-    ],
-    "opening_hours": null,
-    "verification_status": "partial",
-    "verification_note": "Activité documentée en 2025-2026. Ancienne appellation Secteur 10. Ne pas confondre avec l'ancien CSPS Secteur 3, devenu CSPS Secteur 10. Coordonnées et contacts non vérifiés.",
-    "sources": [
-      {
-        "title": "Journées d'excellence du district sanitaire de Baskuy",
-        "url": "https://www.queenmafa.net/2026/06/13/journees-dexcellence-du-district-sanitaire-de-baskuy-une-ceremonie-pour-celebrer-les-heros-de-la-sante/",
-        "source_type": "presse",
-        "date_or_period": "13 juin 2026"
-      },
-      {
-        "title": "Étude sur la pérennité des activités de dépistage au Burkina Faso",
-        "url": "https://www.medecinsdumonde.org/app/uploads/2026/04/Etude_Perennite_Burkina_2025_FR.pdf",
-        "source_type": "rapport",
-        "date_or_period": "avril 2026"
-      }
-    ],
-    "last_verified": "2027-01-02"
-  },
-  {
-    "id": "csps-secteur-12-baskuy",
-    "name": "CSPS Secteur 12",
-    "aliases": [],
-    "type": "CSPS",
-    "ownership": "public",
-    "city": "Ouagadougou",
-    "district": "Baskuy",
-    "sector": "12",
-    "address": null,
-    "gps": null,
-    "phones": [],
-    "email": null,
-    "website": null,
-    "services": [
-      "Soins de santé primaires",
-      "Dépistage du cancer du col de l'utérus",
-      "Planification familiale et contraception"
-    ],
-    "opening_hours": null,
-    "verification_status": "partial",
-    "verification_note": "Activité documentée par des sources de 2025-2026. Adresse, contacts, GPS et horaires non vérifiés.",
-    "sources": [
-      {
-        "title": "Étude sur la pérennité des activités de dépistage au Burkina Faso",
-        "url": "https://www.medecinsdumonde.org/app/uploads/2026/04/Etude_Perennite_Burkina_2025_FR.pdf",
-        "source_type": "rapport",
-        "date_or_period": "avril 2026"
-      },
-      {
-        "title": "Étude sur la contraception au Burkina Faso",
-        "url": "https://revuesciences-techniquesburkina.org/index.php/sciences_de_la_sante/article/download/1748/1457/7664",
-        "source_type": "publication scientifique",
-        "date_or_period": "30 juin 2025"
-      }
-    ],
-    "last_verified": "2027-01-02"
-  },
-{
-  "id": "csps-polesgo",
-  "name": "CSPS de Polesgo",
-  "aliases": ["CSPS Polesgo"],
-  "type": "CSPS",
-  "ownership": "public",
-  "city": "Ouagadougou",
-  "district": "Nongr-Massom",
-  "sector": null,
-  "address": null,
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Activité documentée par le DGCMEF Quotidien n°4297 du 22 décembre 2025 et le rapport RAME/OCASS 2025 publié en septembre 2026. Localisation précise, services, contacts et horaires non vérifiés.",
-  "sources": [
-    {
-      "title": "DGCMEF - Quotidien n°4297",
-      "url": "https://www.dgcmef.gov.bf/sites/default/files/2025-12/Quotidien%20N%C2%B04297.pdf",
-      "source_type": "document administratif",
-      "date_or_period": "22 décembre 2025"
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Présence documentée dans un marché municipal de gardiennage publié en décembre 2026. Arrondissement 7. District sanitaire actuel, secteur, services et contacts à confirmer. GPS indicatif issu d'OpenStreetMap/GeoView, non vérifié sur le terrain.",
+      "sources": [
+        {
+          "title": "Marché de gardiennage des infrastructures de l'arrondissement n°7",
+          "url": "https://bf.sangobids.com/tenders/cmy1a0urg04mfn501oqzoteqh/gardiennage-des-infrastructures-de-l-arrondissement-n-7-de-la-commune-de-ouagado",
+          "source_type": "marché public",
+          "date_or_period": "21 décembre 2026"
+        },
+        {
+          "title": "CSPS de Boassa - GeoView",
+          "url": "https://bf.geoview.info/csps_de_boassa,5107833282n",
+          "source_type": "cartographie",
+          "date_or_period": "Donnée cartographique consultée le 2 janvier 2027"
+        }
+      ],
+      "last_verified": "2027-01-02"
     },
     {
-      "title": "Rapport de suivi communautaire RAME/OCASS 2025",
-      "url": "https://www.rame-int.org/wp-content/uploads/2026/09/Rapport_CLM_SUIVI_COMMUNAUTAIRE_OCASS_2025.pdf",
-      "source_type": "rapport",
-      "date_or_period": "septembre 2026"
-    }
-  ],
-  "last_verified": "2027-01-02"
-},
-{
-  "id": "csps-sakoula",
-  "name": "CSPS de Sakoula",
-  "aliases": ["CSPS Sakoula"],
-  "type": "CSPS",
-  "ownership": "public",
-  "city": "Ouagadougou",
-  "district": "Nongr-Massom",
-  "sector": null,
-  "address": null,
-  "gps": null,
-  "phones": [],
-  "email": null,
-  "website": null,
-  "services": [],
-  "opening_hours": null,
-  "verification_status": "partial",
-  "verification_note": "Activité documentée par le rapport RAME/OCASS 2025, avec témoignage de terrain du 27 février 2025. Ne pas confondre avec le Centre Delwendé de Sakoula. Localisation précise, services, contacts et horaires non vérifiés.",
-  "sources": [
+      "id": "csps-sandogo",
+      "name": "CSPS de Sandogo",
+      "aliases": [
+        "CSPS Sandogo",
+        "CSPS de Sondogo"
+      ],
+      "type": "CSPS",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Boulmiougou",
+      "sector": null,
+      "address": null,
+      "gps": {
+        "lat": 12.31863,
+        "lng": -1.59668
+      },
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Présence documentée dans le Quotidien DGCMEF n°4469 du 19 août 2026 et dans un marché municipal de gardiennage de décembre 2026. Arrondissement 7. District sanitaire actuel, secteur, services et contacts à confirmer. GPS indicatif associé à un arrêt de bus nommé CSPS de Sondogo, non vérifié comme emplacement exact du centre.",
+      "sources": [
+        {
+          "title": "DGCMEF - Quotidien n°4469",
+          "url": "https://www.dgcmef.gov.bf/sites/default/files/2026-08/Quotidien%20N%C2%B04469.pdf",
+          "source_type": "document administratif",
+          "date_or_period": "19 août 2026"
+        },
+        {
+          "title": "Marché de gardiennage des infrastructures de l'arrondissement n°7",
+          "url": "https://bf.sangobids.com/tenders/cmy1a0urg04mfn501oqzoteqh/gardiennage-des-infrastructures-de-l-arrondissement-n-7-de-la-commune-de-ouagado",
+          "source_type": "marché public",
+          "date_or_period": "21 décembre 2026"
+        },
+        {
+          "title": "CSPS de Sondogo - GeoView",
+          "url": "https://bf.geoview.info/csps_de_sondogo,8908471642n",
+          "source_type": "cartographie",
+          "date_or_period": "Donnée cartographique consultée le 2 janvier 2027"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
     {
-      "title": "Rapport de suivi communautaire RAME/OCASS 2025",
-      "url": "https://www.rame-int.org/wp-content/uploads/2026/09/Rapport_CLM_SUIVI_COMMUNAUTAIRE_OCASS_2025.pdf",
-      "source_type": "rapport",
-      "date_or_period": "septembre 2026"
-    }
-  ],
-  "last_verified": "2027-01-02"
-},
-
+      "id": "csps-secteur-10-baskuy",
+      "name": "CSPS Secteur 10",
+      "aliases": [
+        "CSPS Secteur 3",
+        "CSPS Secteur 10 (ex-Secteur 3)"
+      ],
+      "type": "CSPS",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Baskuy",
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [
+        "Soins de santé primaires",
+        "Dépistage et prise en charge du cancer du col de l'utérus"
+      ],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Activité documentée en 2025-2026. Ancienne appellation Secteur 3. Coordonnées, contacts et horaires non vérifiés.",
+      "sources": [
+        {
+          "title": "Journées d'excellence du district sanitaire de Baskuy",
+          "url": "https://www.queenmafa.net/2026/06/13/journees-dexcellence-du-district-sanitaire-de-baskuy-une-ceremonie-pour-celebrer-les-heros-de-la-sante/",
+          "source_type": "presse",
+          "date_or_period": "13 juin 2026"
+        },
+        {
+          "title": "Étude sur la pérennité des activités de dépistage au Burkina Faso",
+          "url": "https://www.medecinsdumonde.org/app/uploads/2026/04/Etude_Perennite_Burkina_2025_FR.pdf",
+          "source_type": "rapport",
+          "date_or_period": "avril 2026"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "csps-secteur-8-baskuy",
+      "name": "CSPS Secteur 8",
+      "aliases": [
+        "CSPS Secteur 10 (ex-Secteur 10)",
+        "CSPS Secteur 8 (ex-Secteur 10)"
+      ],
+      "type": "CSPS",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Baskuy",
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [
+        "Soins de santé primaires",
+        "Lutte contre le paludisme",
+        "Hygiène et assainissement",
+        "Dépistage et prise en charge du cancer du col de l'utérus"
+      ],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Activité documentée en 2025-2026. Ancienne appellation Secteur 10. Ne pas confondre avec l'ancien CSPS Secteur 3, devenu CSPS Secteur 10. Coordonnées et contacts non vérifiés.",
+      "sources": [
+        {
+          "title": "Journées d'excellence du district sanitaire de Baskuy",
+          "url": "https://www.queenmafa.net/2026/06/13/journees-dexcellence-du-district-sanitaire-de-baskuy-une-ceremonie-pour-celebrer-les-heros-de-la-sante/",
+          "source_type": "presse",
+          "date_or_period": "13 juin 2026"
+        },
+        {
+          "title": "Étude sur la pérennité des activités de dépistage au Burkina Faso",
+          "url": "https://www.medecinsdumonde.org/app/uploads/2026/04/Etude_Perennite_Burkina_2025_FR.pdf",
+          "source_type": "rapport",
+          "date_or_period": "avril 2026"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "csps-secteur-12-baskuy",
+      "name": "CSPS Secteur 12",
+      "aliases": [],
+      "type": "CSPS",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Baskuy",
+      "sector": "12",
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [
+        "Soins de santé primaires",
+        "Dépistage du cancer du col de l'utérus",
+        "Planification familiale et contraception"
+      ],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Activité documentée par des sources de 2025-2026. Adresse, contacts, GPS et horaires non vérifiés.",
+      "sources": [
+        {
+          "title": "Étude sur la pérennité des activités de dépistage au Burkina Faso",
+          "url": "https://www.medecinsdumonde.org/app/uploads/2026/04/Etude_Perennite_Burkina_2025_FR.pdf",
+          "source_type": "rapport",
+          "date_or_period": "avril 2026"
+        },
+        {
+          "title": "Étude sur la contraception au Burkina Faso",
+          "url": "https://revuesciences-techniquesburkina.org/index.php/sciences_de_la_sante/article/download/1748/1457/7664",
+          "source_type": "publication scientifique",
+          "date_or_period": "30 juin 2025"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "csps-polesgo",
+      "name": "CSPS de Polesgo",
+      "aliases": [
+        "CSPS Polesgo"
+      ],
+      "type": "CSPS",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Nongr-Massom",
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Activité documentée par le DGCMEF Quotidien n°4297 du 22 décembre 2025 et le rapport RAME/OCASS 2025 publié en septembre 2026. Localisation précise, services, contacts et horaires non vérifiés.",
+      "sources": [
+        {
+          "title": "DGCMEF - Quotidien n°4297",
+          "url": "https://www.dgcmef.gov.bf/sites/default/files/2025-12/Quotidien%20N%C2%B04297.pdf",
+          "source_type": "document administratif",
+          "date_or_period": "22 décembre 2025"
+        },
+        {
+          "title": "Rapport de suivi communautaire RAME/OCASS 2025",
+          "url": "https://www.rame-int.org/wp-content/uploads/2026/09/Rapport_CLM_SUIVI_COMMUNAUTAIRE_OCASS_2025.pdf",
+          "source_type": "rapport",
+          "date_or_period": "septembre 2026"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "csps-sakoula",
+      "name": "CSPS de Sakoula",
+      "aliases": [
+        "CSPS Sakoula"
+      ],
+      "type": "CSPS",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Nongr-Massom",
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Activité documentée par le rapport RAME/OCASS 2025, avec témoignage de terrain du 27 février 2025. Ne pas confondre avec le Centre Delwendé de Sakoula. Localisation précise, services, contacts et horaires non vérifiés.",
+      "sources": [
+        {
+          "title": "Rapport de suivi communautaire RAME/OCASS 2025",
+          "url": "https://www.rame-int.org/wp-content/uploads/2026/09/Rapport_CLM_SUIVI_COMMUNAUTAIRE_OCASS_2025.pdf",
+          "source_type": "rapport",
+          "date_or_period": "septembre 2026"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
     {
       "id": "BF-OUA-CSPS-BISSIGHIN",
       "name": "CSPS de Bissighin",
@@ -2285,6 +2303,608 @@
         }
       ],
       "last_verified": "2026-12-31"
+    },
+    {
+      "id": "csps-dagnongo",
+      "name": "CSPS de Dagnongo",
+      "aliases": [
+        "CSPS Dagnongo"
+      ],
+      "type": "CSPS",
+      "ownership": null,
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Existence documentée par des références ONII-BF 2023 et 2025, des documents DGCMEF de 2023 et 2024 et une mention municipale en avril 2026. Arrondissement 11 documenté. District sanitaire, secteur, adresse précise, contacts et GPS restent à confirmer. Le caractère public est probable mais non établi par un acte retrouvé.",
+      "sources": [],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "csps-cissin-17",
+      "name": "CSPS Cissin 17",
+      "aliases": [
+        "CSPS du secteur 17 de Cissin"
+      ],
+      "type": "CSPS",
+      "ownership": null,
+      "city": "Ouagadougou",
+      "district": "Boulmiougou",
+      "sector": "17",
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Présence documentée par des références ONII-BF et des publications relatives aux activités sanitaires de Cissin 17. Arrondissement 6, secteur 17 et district sanitaire de Boulmiougou documentés. Adresse précise, contacts, GPS et code officiel restent à confirmer. Ne pas confondre automatiquement avec d'autres mentions du CSPS de Cissin.",
+      "sources": [],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "csps-secteur-53",
+      "name": "CSPS du secteur 53",
+      "aliases": [
+        "CSPS secteur 53"
+      ],
+      "type": "CSPS",
+      "ownership": null,
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "53",
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Des documents DGCMEF de juillet et août 2026 mentionnent des travaux de construction d'un laboratoire au CSPS du secteur 53, dans l'arrondissement 12, zone de Ouaga 2000. Ces marchés ne prouvent pas l'achèvement du laboratoire ni l'ouverture effective de tous les services. Adresse précise, district sanitaire, contacts et GPS non confirmés.",
+      "sources": [],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "cmu-samandin",
+      "name": "CMU Samandin",
+      "aliases": [
+        "Centre médical urbain de Samandin"
+      ],
+      "type": "CMU",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": "Baskuy",
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Structure mentionnée dans des documents ONII-BF de 2023 et dans une publication de juin 2026 relative à une distinction sanitaire. Le rattachement au district de Baskuy est documenté. Arrondissement, secteur, adresse précise, contacts et GPS restent à confirmer.",
+      "sources": [],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "cmu-boulmiougou",
+      "name": "CMU Boulmiougou",
+      "aliases": [
+        "Centre médical urbain de Boulmiougou"
+      ],
+      "type": "CMU",
+      "ownership": "public",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Existence documentée par un article de presse du 1er août 2025 relatant la réception d'un don par le médecin-chef du centre. L'arrondissement 3 est mentionné dans les éléments de recherche, mais le district sanitaire et le rattachement administratif détaillé restent à confirmer. Ne pas normaliser le nom du médecin-chef à partir des variantes rencontrées.",
+      "sources": [],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "csps-tansega",
+      "name": "CSPS Tansèga",
+      "aliases": [
+        "CSPS Tansega"
+      ],
+      "type": "CSPS",
+      "ownership": null,
+      "city": "Ouagadougou",
+      "district": "Boulmiougou",
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Identité mentionnée dans un programme de travaux de dispensaire daté du 13 août 2025 et dans un document de transfert de crédits de juin 2025. Le district sanitaire de Boulmiougou est documenté. Arrondissement, secteur, quartier et adresse précise non établis. Attention aux homonymes situés hors de Ouagadougou.",
+      "sources": [],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "csps-prive-dakupa",
+      "name": "CSPS privé de Dakupa",
+      "aliases": [
+        "CSPS Dakupa"
+      ],
+      "type": "CSPS",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "49",
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "La qualification de CSPS privé est mentionnée dans une référence ONII-BF de mai 2024. La CNAMU situe le CSPS Dakupa à Ouagadougou, arrondissement 11, secteur 49 dans son communiqué du 27 février 2026. Cette sélection concerne la convention AMU et ne constitue pas à elle seule une preuve d'autorisation sanitaire ou d'ouverture effective. Adresse précise, contacts et GPS non établis.",
+      "sources": [
+        {
+          "title": "CNAMU – Prestataires de soins de santé : listes des structures retenues",
+          "url": "https://cnamu.bf/prestataires-de-soins-de-sante-les-listes-des-structures-retenues/",
+          "source_type": "institutional",
+          "date_or_period": "27 février 2026"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "centre-medical-don-orione",
+      "name": "Centre Médical Don Orione",
+      "aliases": [
+        "Centre médical Don Orione"
+      ],
+      "type": "Centre médical",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [
+        "+226 66 37 40 99",
+        "+226 72 00 09 42",
+        "+226 78 05 07 61"
+      ],
+      "email": null,
+      "website": "https://www.cmdoouaga.org/",
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Existence appuyée par l'annuaire CNAMU et le site de l'établissement. Les sources divergent sur la localisation : secteur 38/Kossoghin ou secteur 39/Som-Maasem. Les numéros proviennent de sources différentes et restent à reconfirmer. Les prestations annoncées sur le site ne sont pas reprises ici comme services vérifiés.",
+      "sources": [
+        {
+          "title": "Centre Médical Don Orione – site officiel",
+          "url": "https://www.cmdoouaga.org/",
+          "source_type": "official",
+          "date_or_period": "consulté le 2 janvier 2027"
+        },
+        {
+          "title": "CNAMU – Annuaire des structures sanitaires conventionnées",
+          "url": "https://cnamu.bf/annuaire/?export=csv&garde=0",
+          "source_type": "institutional",
+          "date_or_period": "27 février 2026"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "centre-medical-kambia",
+      "name": "Centre Médical Kambia",
+      "aliases": [],
+      "type": "Centre médical",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "37",
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Établissement mentionné dans l'annuaire CNAMU et dans des répertoires de structures sanitaires. Secteur 37, Marcoussi, arrondissement 9 mentionnés dans les éléments documentaires. Activité clinique récente, adresse précise, contacts et GPS non confirmés. La catégorie CNAMU est « Autre » ; la désignation Centre médical est conservée avec prudence.",
+      "sources": [
+        {
+          "title": "CNAMU – Annuaire des structures sanitaires conventionnées",
+          "url": "https://cnamu.bf/annuaire/?export=csv&garde=0",
+          "source_type": "institutional",
+          "date_or_period": "27 février 2026"
+        },
+        {
+          "title": "Faso Santé – fiche Centre Médical Kambia",
+          "url": "https://www.fasosante.ytsamy.name/pharmacie/view/centre-medical-kambia-ouagadougou",
+          "source_type": "directory",
+          "date_or_period": "date non précisée"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "centre-medical-lafi-ziiga",
+      "name": "Centre Médical Lafi Ziiga",
+      "aliases": [
+        "Centre médical Lafi-Ziiga"
+      ],
+      "type": "Centre médical",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "38",
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "La CNAMU situe le Centre médical Lafi Ziiga à Ouagadougou, secteur 38 dans son communiqué du 27 février 2026. La source confirme sa présence dans la liste des établissements retenus pour convention AMU, sans constituer à elle seule une preuve d'autorisation sanitaire ou d'ouverture effective. Arrondissement, district, adresse précise, activité actuelle, contacts et GPS non confirmés.",
+      "sources": [
+        {
+          "title": "CNAMU – Prestataires de soins de santé : listes des structures retenues",
+          "url": "https://cnamu.bf/prestataires-de-soins-de-sante-les-listes-des-structures-retenues/",
+          "source_type": "institutional",
+          "date_or_period": "27 février 2026"
+        },
+        {
+          "title": "Fasopharmacies – fiche Centre Médical Lafi Ziiga",
+          "url": "https://www.fasopharmacies.ytsamy.name/pharmacie/view/centre-medical-lafi-ziiga-ouagadougou",
+          "source_type": "directory",
+          "date_or_period": "date non précisée"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "centre-medical-daroul-qur-aan",
+      "name": "Centre Médical Daroul Qur Aan",
+      "aliases": [
+        "Daroul Qur Aan"
+      ],
+      "type": "Clinique",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "38",
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Structure mentionnée dans l'annuaire CNAMU sous la catégorie « Clinique ». Le type Clinique est conservé conformément à cette classification, malgré le nom Centre Médical. Secteur 38 et arrondissement 9 rapportés. Adresse, activité récente, contacts et GPS non confirmés.",
+      "sources": [
+        {
+          "title": "CNAMU – Annuaire des structures sanitaires conventionnées",
+          "url": "https://cnamu.bf/annuaire/?export=csv&garde=0",
+          "source_type": "institutional",
+          "date_or_period": "27 février 2026"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "centre-medical-mutraf",
+      "name": "Centre Médical de la Mutraf",
+      "aliases": [
+        "Centre médical MUTRAF"
+      ],
+      "type": "Centre médical",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "42",
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "La CNAMU situe le Centre médical de la Mutraf à Ouagadougou, arrondissement 10, secteur 42 dans son communiqué du 27 février 2026. Cette sélection concerne la convention AMU et ne constitue pas à elle seule une preuve d'autorisation sanitaire ou d'ouverture effective. Ne pas confondre avec le CSPS du secteur 42 mentionné dans des documents de marchés du district de Nongr-Massom.",
+      "sources": [
+        {
+          "title": "CNAMU – Prestataires de soins de santé : listes des structures retenues",
+          "url": "https://cnamu.bf/prestataires-de-soins-de-sante-les-listes-des-structures-retenues/",
+          "source_type": "institutional",
+          "date_or_period": "27 février 2026"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "cabinet-medical-schebania",
+      "name": "Cabinet Médical Schebania",
+      "aliases": [
+        "Cabinet Schebania"
+      ],
+      "type": "Centre médical",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Structure mentionnée dans le répertoire SIGRAMU/CNAMU. Les localisations rapportées divergent entre secteur 42/Bendogo, secteur 43/Loundogho et Saaba. Aucune adresse précise, aucun téléphone propre à l'établissement et aucune coordonnée GPS suffisamment fiables pour être retenus. Le numéro central CNAMU ne doit pas être attribué au cabinet. Le type Centre médical est utilisé car « Cabinet médical » ne figure pas dans la liste des types autorisés par le fichier.",
+      "sources": [
+        {
+          "title": "CNAMU – Annuaire des structures sanitaires conventionnées",
+          "url": "https://cnamu.bf/annuaire/?export=csv&garde=0",
+          "source_type": "institutional",
+          "date_or_period": "27 février 2026"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "clinique-pingdwinde",
+      "name": "Clinique Médicale Pingdwinde",
+      "aliases": [
+        "Clinique Pingdwinde",
+        "Clinique Pingdwindé"
+      ],
+      "type": "Clinique",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "51",
+      "address": null,
+      "gps": null,
+      "phones": [
+        "+226 75 35 64 72",
+        "+226 70 24 05 83"
+      ],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Établissement mentionné dans des répertoires professionnels et d'assurance. Arrondissement 11 rapporté. Les sources divergent sur la localisation entre Sanyiri et Karpala. Les deux numéros apparaissent dans des sources distinctes et restent à reconfirmer. Adresse précise et GPS non établis.",
+      "sources": [
+        {
+          "title": "APROCCLIB – Liste des membres",
+          "url": "https://aprocclib.com/nos-membres-2/",
+          "source_type": "professional_directory",
+          "date_or_period": "date non précisée"
+        },
+        {
+          "title": "Vista Assurances – Répertoire des prestataires",
+          "url": "https://vista-assurances.com/bf/wp-content/uploads/sites/2/2026/09/13071_VISTA_ASSURANCES_WEBSITE_DEVELOPMENT_2025_Contents-Page_A4_May_P_FR_V7_HR.pdf",
+          "source_type": "insurance_directory",
+          "date_or_period": "septembre 2026"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "clinique-kassam",
+      "name": "Clinique Kassam",
+      "aliases": [],
+      "type": "Clinique",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "50",
+      "address": null,
+      "gps": null,
+      "phones": [
+        "+226 70 92 88 87",
+        "+226 79 02 84 84"
+      ],
+      "email": null,
+      "website": "https://www.facebook.com/cliniquekassam/",
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Localisation Karpala, arrondissement 11, secteur 50 rapportée par des annuaires. Les deux numéros apparaissent dans des répertoires distincts et restent à reconfirmer. Des documents commerciaux mentionnent des références RCCM et d'agrément, mais l'acte d'autorisation sanitaire correspondant n'a pas été obtenu. Les prestations annoncées ne sont pas considérées comme vérifiées.",
+      "sources": [
+        {
+          "title": "VIMSO – Liste des prestataires",
+          "url": "https://www.ga.bf/iard/ban-com/docs/liste-prestataires-VIMSO_sept_2024.pdf",
+          "source_type": "insurance_directory",
+          "date_or_period": "septembre 2024"
+        },
+        {
+          "title": "Facebook – Clinique Kassam",
+          "url": "https://www.facebook.com/cliniquekassam/",
+          "source_type": "social_media",
+          "date_or_period": "date non précisée"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "candaf",
+      "name": "Centre Médical du Centre d'Accueil Notre-Dame de Fadima (CANDAF)",
+      "aliases": [
+        "CANDAF"
+      ],
+      "type": "Centre médical",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": null,
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Structure mentionnée dans des répertoires sanitaires et de conventionnement. Les localisations rapportées divergent entre secteur 51/Sanyiri et Karpala. Les éléments disponibles ne permettent pas de confirmer l'adresse, le secteur exact, les contacts ou une activité clinique récente.",
+      "sources": [
+        {
+          "title": "Laafi – Fiche CANDAF",
+          "url": "https://laafi.faso-rdv.com/cliniques/centre-medical-du-centre-d-accueil-notre-dame-de-fadima-candaf-ouagadougou/",
+          "source_type": "directory",
+          "date_or_period": "date non précisée"
+        },
+        {
+          "title": "CRRAE – Structures de santé conventionnées",
+          "url": "https://www.crrae.org/wp-content/uploads/2025/01/structures-de-sante-conventionnees-1.pdf",
+          "source_type": "institutional",
+          "date_or_period": "janvier 2025"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "clinique-oasis",
+      "name": "Clinique Médicale Oasis",
+      "aliases": [
+        "Clinique Oasis"
+      ],
+      "type": "Clinique",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "54",
+      "address": null,
+      "gps": null,
+      "phones": [
+        "+226 51 64 96 92"
+      ],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "La CNAMU situe la Clinique Médicale Oasis à Ouagadougou, arrondissement 12, secteur 54 dans son communiqué du 27 février 2026. Cette sélection concerne la convention AMU et ne constitue pas à elle seule une preuve d'autorisation sanitaire ou d'ouverture effective. Le numéro est issu d'une fiche Laafi et reste à confirmer. D'autres numéros d'un répertoire d'assurance ne sont pas attribués à cette clinique. Ne pas confondre avec le site Oasis Médicale de Côte d'Ivoire.",
+      "sources": [
+        {
+          "title": "CNAMU – Prestataires de soins de santé : listes des structures retenues",
+          "url": "https://cnamu.bf/prestataires-de-soins-de-sante-les-listes-des-structures-retenues/",
+          "source_type": "institutional",
+          "date_or_period": "27 février 2026"
+        },
+        {
+          "title": "Laafi – Répertoire des structures sanitaires",
+          "url": "https://laafi.faso-rdv.com/",
+          "source_type": "directory",
+          "date_or_period": "date non précisée"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "clinique-princesse-sarah",
+      "name": "Clinique Princesse Sarah",
+      "aliases": [
+        "Princess Sarah Clinic"
+      ],
+      "type": "Clinique",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "54",
+      "address": null,
+      "gps": null,
+      "phones": [],
+      "email": null,
+      "website": "https://cliniqueprincessesarah.com/",
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Ouverture annoncée en janvier 2024 et localisation Ouaga 2000, arrondissement 12, secteur 54 rapportées dans les sources. Des mentions organisationnelles et de recrutement ultérieures existent, mais elles ne suffisent pas à confirmer l'ensemble des activités cliniques actuelles. Coordonnées GPS issues d'un annuaire non vérifiées et donc non reprises.",
+      "sources": [
+        {
+          "title": "Clinique Princesse Sarah – site officiel",
+          "url": "https://cliniqueprincessesarah.com/",
+          "source_type": "official",
+          "date_or_period": "consulté le 2 janvier 2027"
+        },
+        {
+          "title": "Sidwaya – La Clinique Princesse Sarah ouvre ses portes",
+          "url": "https://www.sidwaya.info/offre-de-soins-au-burkina-la-clinique-princesse-sarah-ouvre-ses-portes/",
+          "source_type": "press",
+          "date_or_period": "janvier 2024"
+        }
+      ],
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "clinique-les-tisserins",
+      "name": "Clinique Les Tisserins",
+      "aliases": [
+        "Les Tisserins"
+      ],
+      "type": "Clinique",
+      "ownership": "private",
+      "city": "Ouagadougou",
+      "district": null,
+      "sector": "53",
+      "address": null,
+      "gps": null,
+      "phones": [
+        "+226 25 39 32 20",
+        "+226 72 25 45 45",
+        "+226 25 36 97 79",
+        "+226 78 18 00 35"
+      ],
+      "email": null,
+      "website": null,
+      "services": [],
+      "opening_hours": null,
+      "verification_status": "partial",
+      "verification_note": "Établissement mentionné dans plusieurs répertoires professionnels et d'assurance. Arrondissement 12, secteur 53 et zone de Ouaga 2000 rapportés. Les sources donnent des localisations plus précises divergentes, notamment Trame d'accueil, Wemtenga et Dassasgho : aucune adresse n'est retenue. Les numéros sont issus de sources différentes et doivent être reconfirmés ; une divergence de transcription existe pour le numéro se terminant par 00 35.",
+      "sources": [
+        {
+          "title": "VIMSO – Liste des prestataires",
+          "url": "https://www.ga.bf/iard/ban-com/docs/liste-prestataires-VIMSO_sept_2024.pdf",
+          "source_type": "insurance_directory",
+          "date_or_period": "septembre 2024"
+        },
+        {
+          "title": "Vista Assurances – Répertoire des prestataires",
+          "url": "https://vista-assurances.com/bf/wp-content/uploads/sites/2/2026/09/13071_VISTA_ASSURANCES_WEBSITE_DEVELOPMENT_2025_Contents-Page_A4_May_P_FR_V7_HR.pdf",
+          "source_type": "insurance_directory",
+          "date_or_period": "septembre 2026"
+        },
+        {
+          "title": "Kinamap – Clinique Les Tisserins",
+          "url": "https://www.kinamap.com/burkina-faso/ouagadougou/clinique-les-tisserins",
+          "source_type": "directory",
+          "date_or_period": "date non précisée"
+        }
+      ],
+      "last_verified": "2027-01-02"
     }
   ]
 }
