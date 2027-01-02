@@ -1817,6 +1817,34 @@
   "last_verified": "2027-01-02"
 },
 {
+  "id": "csps-zongo-ouagadougou",
+  "name": "CSPS de Zongo",
+  "aliases": ["CSPS Zongo"],
+  "type": "CSPS",
+  "ownership": "public",
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": null,
+  "address": null,
+  "gps": null,
+  "phones": [],
+  "email": null,
+  "website": null,
+  "services": [],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Présence du CSPS documentée lors d'une cérémonie de dotation en eau et de reboisement le 1er août 2026, dans l'arrondissement 12. Rattachement au district sanitaire actuel non établi. Adresse précise, contacts, GPS et services médicaux non vérifiés.",
+  "sources": [
+    {
+      "title": "Cérémonie de dotation en eau et de reboisement au CSPS de Zongo",
+      "url": null,
+      "source_type": "vidéo / événement communautaire",
+      "date_or_period": "1er août 2026 (vidéo publiée le 2 août 2026)"
+    }
+  ],
+  "last_verified": "2027-01-02"
+},
+{
   "id": "csps-bassinko-iii",
   "name": "CSPS Bassinko III",
   "aliases": [
