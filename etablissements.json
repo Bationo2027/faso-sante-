@@ -1747,6 +1747,73 @@
   "last_verified": "2027-01-02"
 },
 {
+  "id": "csps-bassinko-iii",
+  "name": "CSPS Bassinko III",
+  "aliases": [
+    "CSPS Bassinko 03",
+    "CSPS Bassinko 3"
+  ],
+  "type": "CSPS",
+  "ownership": "public",
+  "city": "Ouagadougou",
+  "district": "Sig-Noghin",
+  "sector": null,
+  "address": null,
+  "gps": null,
+  "phones": [],
+  "email": null,
+  "website": null,
+  "services": [],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Activité documentée par Sidwaya le 13 avril 2025, qui cite le responsable du CSPS Bassinko 3, et par OCADES Ouaga le 4 mars 2026, dans le cadre du renforcement des ASBC en nutrition sous encadrement du district sanitaire de Sig-Noghin. Distinct du CSPS Bassinko Cité. Adresse, contacts, GPS et services détaillés non vérifiés.",
+  "sources": [
+    {
+      "title": "Journées nationales d'engagement patriotique et de participation citoyenne",
+      "url": "https://www.sidwaya.info/2025/04/13/journees-nationales-dengagement-patriotique-et-de-participation-citoyenne-le-ministre-mathias-traore-donne-lexemple-au-quartier-bassinko/",
+      "source_type": "presse",
+      "date_or_period": "13 avril 2025"
+    },
+    {
+      "title": "Renforcement des ASBC en nutrition",
+      "url": "https://ocadesouaga.org/2026/03/04/12452/",
+      "source_type": "organisation sanitaire",
+      "date_or_period": "4 mars 2026"
+    }
+  ],
+  "last_verified": "2027-01-02"
+},
+{
+  "id": "csps-bassinko-cite",
+  "name": "CSPS de Bassinko Cité",
+  "aliases": [
+    "CSPS Bassinko Cité"
+  ],
+  "type": "CSPS",
+  "ownership": "public",
+  "city": "Ouagadougou",
+  "district": "Sig-Noghin",
+  "sector": null,
+  "address": null,
+  "gps": null,
+  "phones": [],
+  "email": null,
+  "website": null,
+  "services": [],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Structure citée séparément du CSPS Bassinko III dans l'étude sur l'utilisation de la contraception moderne chez les jeunes mères à Ouagadougou, publiée sur ResearchGate le 21 novembre 2026. Existence distincte documentée, mais fonctionnement clinique récent, adresse, contacts, GPS et services à confirmer.",
+  "sources": [
+    {
+      "title": "Prévalence et facteurs associés à l'utilisation de la contraception moderne chez les jeunes mères dans un contexte de gratuité des services de planification familiale de la ville de Ouagadougou",
+      "url": "https://www.researchgate.net/publication/395888458_Prevalence_et_facteurs_associes_a_l'utilisation_de_la_contraception_moderne_chez_les_jeunes_meres_dans_un_contexte_de_gratuite_des_services_de_planification_familiale_de_la_ville_de_Ouagadougou",
+      "source_type": "publication scientifique",
+      "date_or_period": "21 novembre 2026"
+    }
+  ],
+  "last_verified": "2027-01-02"
+},
+{
   "id": "csps-secteur-42-nongr-massom",
   "name": "CSPS Secteur 42",
   "aliases": [
