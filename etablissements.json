@@ -1597,6 +1597,82 @@
       ],
       "last_verified": "2027-01-01"
     },
+{
+  "id": "BF-OUA-CM-AGIR",
+  "name": "Centre Médical Agir",
+  "aliases": [
+    "Agir",
+    "Clinique Agir"
+  ],
+  "type": "Centre médical",
+  "ownership": "private",
+  "city": "Ouagadougou",
+  "district": "Arrondissement 5",
+  "sector": "Secteur 22",
+  "address": "Zogona, secteur 22, arrondissement 5, en face du Lycée Technique de Ouagadougou (LTO).",
+  "gps": null,
+  "phones": [
+    "25 36 34 85",
+    "79 09 23 09"
+  ],
+  "email": null,
+  "website": null,
+  "services": [
+    "Exploration neurologique (ENMG)",
+    "Examens ophtalmologiques",
+    "Examens ORL",
+    "Examens gynécologiques",
+    "Laboratoire d'analyses médicales"
+  ],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Nom, localisation (arrondissement 5, secteur 22, Zogona), téléphone fixe et référencement CNAMU documentés par plusieurs sources. Téléphone mobile et repère LTO partiellement confirmés. Les services mentionnés comprennent des observations directes d'un usager, notamment la réalisation d'un ENMG et la présence d'autres activités médicales et d'un laboratoire ; leur disponibilité actuelle et leur liste exhaustive restent à confirmer auprès de l'établissement. Horaires, urgences 24h/24, GPS et agrément ministériel non vérifiés. La mention CNAMU ne constitue pas une preuve d'agrément.",
+  "sources": [
+    {
+      "title": "Annuaire CNAMU",
+      "url": "https://cnamu.bf/annuaire/",
+      "source_type": "institutional_directory",
+      "date_or_period": "17 août 2026"
+    },
+    {
+      "title": "Contacts utiles - Gouvernement français",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/burkina-faso/conseils-aux-voyageurs-contacts-utiles",
+      "source_type": "institutional_directory",
+      "date_or_period": "Environ avril 2026"
+    },
+    {
+      "title": "Liste des médecins et établissements de santé - Ambassade de France",
+      "url": "https://bf.ambafrance.org/Liste-des-medecins-et-etablissements-de-sante",
+      "source_type": "institutional_directory",
+      "date_or_period": "Environ 2025"
+    },
+    {
+      "title": "Liste des prestataires Vista Assurances",
+      "url": "https://vista-assurances.com/bf/wp-content/uploads/sites/2/2026/09/13071_VISTA_ASSURANCES_WEBSITE_DEVELOPMENT_2025_Contents-Page_A4_May_P_FR_V7_HR.pdf",
+      "source_type": "insurance_directory",
+      "date_or_period": "Septembre 2026"
+    },
+    {
+      "title": "Liste des prestataires VIMSO",
+      "url": "https://www.ga.bf/iard/ban-com/docs/liste-prestataires-VIMSO_sept_2024.pdf",
+      "source_type": "insurance_directory",
+      "date_or_period": "Septembre 2024"
+    },
+    {
+      "title": "Annuaire GoAfrica",
+      "url": "https://www.goafricaonline.com/bf/563385-centre-medical-agir-ouagadougou-burkina-faso",
+      "source_type": "business_directory",
+      "date_or_period": "Non daté"
+    },
+    {
+      "title": "Annuaire Kinamap",
+      "url": "https://www.kinamap.com/burkina-faso/ouagadougou/centre-medical-agir-et-optique",
+      "source_type": "business_directory",
+      "date_or_period": "Non daté"
+    }
+  ],
+  "last_verified": "2027-01-02"
+},
     {
       "id": "BF-OUA-CSPS-BISSIGHIN",
       "name": "CSPS de Bissighin",
