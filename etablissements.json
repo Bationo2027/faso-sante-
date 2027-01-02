@@ -894,6 +894,79 @@
       ],
       "last_verified": "2026-12-31"
     },
+{
+  "id": "BF-OUA-HOPITAL-MILITAIRE-CHC",
+  "name": "Hôpital militaire Capitaine Halassane Coulibaly",
+  "aliases": [
+    "HM-CHC",
+    "Hôpital militaire de Ouagadougou",
+    "Hôpital militaire Capitaine Halassane COULIBALY"
+  ],
+  "type": "Hôpital",
+  "ownership": "public",
+  "city": "Ouagadougou",
+  "district": null,
+  "sector": null,
+  "address": "Camp militaire Général Sangoulé Lamizana, Ouagadougou. Quartier Gounghin signalé, à confirmer.",
+  "gps": null,
+  "phones": [],
+  "email": null,
+  "website": null,
+  "services": [
+    "Orthopédie",
+    "Chirurgie maxillo-faciale",
+    "Stomatologie",
+    "Hospitalisation"
+  ],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Nom officiel et création documentés par décret de 2023. Localisation au camp militaire Général Sangoulé Lamizana corroborée par des publications de 2026. Activités d'orthopédie et de chirurgie maxillo-faciale documentées en 2026 ; spécialiste en stomatologie signalé. Hospitalisation de patients documentée. Accueil de civils observé lors d'activités ponctuelles, mais conditions habituelles d'admission non établies. Ne pas confondre avec le Centre médical Général Aboubacar Sangoulé Lamizana ni avec le projet d'Hôpital d'instruction des Armées. Téléphone, adresse détaillée, arrondissement, secteur, GPS, horaires, urgences permanentes, capacité en lits et agrément non vérifiés. Référencement CNAMU non retrouvé.",
+  "sources": [
+    {
+      "title": "LégiBurkina - Décret de création",
+      "url": "https://legiburkina.gov.bf/documents-publics?page=72",
+      "source_type": "official_government_document",
+      "date_or_period": "2023"
+    },
+    {
+      "title": "CNAMU - Annuaire des prestataires",
+      "url": "https://cnamu.bf/annuaire/?q&type&region&commune&statut&garde=0&export=csv",
+      "source_type": "institutional_directory",
+      "date_or_period": "17 août 2026"
+    },
+    {
+      "title": "Minute.bf - Campagne de dépistage des cancers féminins",
+      "url": "https://www.minute.bf/66e-anniversaire-des-forces-armees-une-campagne-de-depistage-gratuit-des-cancers-feminins-a-lhopital-militaire/",
+      "source_type": "news",
+      "date_or_period": "Octobre-novembre 2026"
+    },
+    {
+      "title": "Faso7 - Visite aux soldats et VDP blessés",
+      "url": "https://faso7.com/2026/11/01/66e-anniversaire-des-fan-ousmane-bougouma-au-chevet-des-soldats-et-vdp-blesses/",
+      "source_type": "news",
+      "date_or_period": "1er novembre 2026"
+    },
+    {
+      "title": "Burkina24 - Chirurgie maxillo-faciale",
+      "url": "https://burkina24.com/2026/11/21/chirurgie-maxillo-faciale-le-burkina-faso-renforce-son-expertise-pour-soigner-sur-place-les-blesses-autrefois-evacues-a-letranger/",
+      "source_type": "news",
+      "date_or_period": "21 novembre 2026"
+    },
+    {
+      "title": "Mousso News - Prothèse totale de genou",
+      "url": "https://www.moussonews.com/sante-une-nouvelle-prothese-totale-de-genou-realisee-avec-succes-a-lhopital-militaire-de-ouagadougou/",
+      "source_type": "news",
+      "date_or_period": "20 octobre 2026"
+    },
+    {
+      "title": "Libreinfo - Prise en charge des blessés",
+      "url": "https://libreinfo.net/hopital-militaire-de-ouagadougou-le-cimdh-et-long-pax-au-chevet-des-blesses-de-guerre/",
+      "source_type": "news",
+      "date_or_period": "Décembre 2025"
+    }
+  ],
+  "last_verified": "2027-01-02"
+},
     {
       "id": "BF-OUA-CSPS-WAYALGHIN",
       "name": "CSPS de Wayalghin",
