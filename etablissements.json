@@ -1746,6 +1746,88 @@
   ],
   "last_verified": "2027-01-02"
 },
+
+  {
+    "id": "csps-boassa",
+    "name": "CSPS de Boassa",
+    "aliases": ["CSPS Boassa"],
+    "type": "CSPS",
+    "ownership": "public",
+    "city": "Ouagadougou",
+    "district": "Boulmiougou",
+    "sector": null,
+    "address": null,
+    "gps": {
+      "lat": 12.29630,
+      "lng": -1.62050
+    },
+    "phones": [],
+    "email": null,
+    "website": null,
+    "services": [],
+    "opening_hours": null,
+    "verification_status": "partial",
+    "verification_note": "Présence documentée dans un marché municipal de gardiennage publié en décembre 2026. Arrondissement 7. District sanitaire actuel, secteur, services et contacts à confirmer. GPS indicatif issu d'OpenStreetMap/GeoView, non vérifié sur le terrain.",
+    "sources": [
+      {
+        "title": "Marché de gardiennage des infrastructures de l'arrondissement n°7",
+        "url": "https://bf.sangobids.com/tenders/cmy1a0urg04mfn501oqzoteqh/gardiennage-des-infrastructures-de-l-arrondissement-n-7-de-la-commune-de-ouagado",
+        "source_type": "marché public",
+        "date_or_period": "21 décembre 2026"
+      },
+      {
+        "title": "CSPS de Boassa - GeoView",
+        "url": "https://bf.geoview.info/csps_de_boassa,5107833282n",
+        "source_type": "cartographie",
+        "date_or_period": "Donnée cartographique consultée le 2 janvier 2027"
+      }
+    ],
+    "last_verified": "2027-01-02"
+  },
+  {
+    "id": "csps-sandogo",
+    "name": "CSPS de Sandogo",
+    "aliases": ["CSPS Sandogo", "CSPS de Sondogo"],
+    "type": "CSPS",
+    "ownership": "public",
+    "city": "Ouagadougou",
+    "district": "Boulmiougou",
+    "sector": null,
+    "address": null,
+    "gps": {
+      "lat": 12.31863,
+      "lng": -1.59668
+    },
+    "phones": [],
+    "email": null,
+    "website": null,
+    "services": [],
+    "opening_hours": null,
+    "verification_status": "partial",
+    "verification_note": "Présence documentée dans le Quotidien DGCMEF n°4469 du 19 août 2026 et dans un marché municipal de gardiennage de décembre 2026. Arrondissement 7. District sanitaire actuel, secteur, services et contacts à confirmer. GPS indicatif associé à un arrêt de bus nommé CSPS de Sondogo, non vérifié comme emplacement exact du centre.",
+    "sources": [
+      {
+        "title": "DGCMEF - Quotidien n°4469",
+        "url": "https://www.dgcmef.gov.bf/sites/default/files/2026-08/Quotidien%20N%C2%B04469.pdf",
+        "source_type": "document administratif",
+        "date_or_period": "19 août 2026"
+      },
+      {
+        "title": "Marché de gardiennage des infrastructures de l'arrondissement n°7",
+        "url": "https://bf.sangobids.com/tenders/cmy1a0urg04mfn501oqzoteqh/gardiennage-des-infrastructures-de-l-arrondissement-n-7-de-la-commune-de-ouagado",
+        "source_type": "marché public",
+        "date_or_period": "21 décembre 2026"
+      },
+      {
+        "title": "CSPS de Sondogo - GeoView",
+        "url": "https://bf.geoview.info/csps_de_sondogo,8908471642n",
+        "source_type": "cartographie",
+        "date_or_period": "Donnée cartographique consultée le 2 janvier 2027"
+      }
+    ],
+    "last_verified": "2027-01-02"
+  },
+
   {
     "id": "csps-secteur-10-baskuy",
     "name": "CSPS Secteur 10",
