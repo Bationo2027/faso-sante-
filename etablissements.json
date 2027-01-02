@@ -1746,6 +1746,71 @@
   ],
   "last_verified": "2027-01-02"
 },
+{
+  "id": "csps-secteur-42-nongr-massom",
+  "name": "CSPS Secteur 42",
+  "aliases": [
+    "CSPS Secteur 26",
+    "CSPS Secteur 42 (ex-Secteur 26)"
+  ],
+  "type": "CSPS",
+  "ownership": "public",
+  "city": "Ouagadougou",
+  "district": "Nongr-Massom",
+  "sector": "42",
+  "address": null,
+  "gps": null,
+  "phones": [],
+  "email": null,
+  "website": null,
+  "services": [],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Présence documentée dans le DGCMEF Quotidien n°4297 du 22 décembre 2025 sous l'appellation CSPS du Secteur 42, district de Nongr-Massom. L'ancienne appellation Secteur 26 est documentée par AllAfrica en juillet 2024. Adresse, contacts, GPS et services non vérifiés.",
+  "sources": [
+    {
+      "title": "DGCMEF - Quotidien n°4297",
+      "url": "https://www.dgcmef.gov.bf/sites/default/files/2025-12/Quotidien%20N%C2%B04297.pdf",
+      "source_type": "document administratif",
+      "date_or_period": "22 décembre 2025"
+    },
+    {
+      "title": "AllAfrica - Article sur le CSPS Secteur 26",
+      "url": "https://fr.allafrica.com/stories/202407180169.html",
+      "source_type": "presse",
+      "date_or_period": "17 juillet 2024"
+    }
+  ],
+  "last_verified": "2027-01-02"
+},
+{
+  "id": "csps-secteur-19-nongr-massom",
+  "name": "CSPS Secteur 19",
+  "aliases": [],
+  "type": "CSPS",
+  "ownership": "public",
+  "city": "Ouagadougou",
+  "district": "Nongr-Massom",
+  "sector": "19",
+  "address": null,
+  "gps": null,
+  "phones": [],
+  "email": null,
+  "website": null,
+  "services": [],
+  "opening_hours": null,
+  "verification_status": "partial",
+  "verification_note": "Établissement répertorié dans le document scientifique Frontiers de 2025 pour le district de Nongr-Massom. Fonctionnement clinique continu, adresse, contacts, GPS et services détaillés non vérifiés.",
+  "sources": [
+    {
+      "title": "Publication scientifique Frontiers - document complémentaire",
+      "url": "https://public-pages-files-2025.frontiersin.org/articles/1551907/file/supplementary_file_1.pdf/1551907_supplementary-file_1/1",
+      "source_type": "publication scientifique",
+      "date_or_period": "2025"
+    }
+  ],
+  "last_verified": "2027-01-02"
+},
 
   {
     "id": "csps-boassa",
